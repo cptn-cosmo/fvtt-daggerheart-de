@@ -1,0 +1,45 @@
+{
+	"label": "Klassen",
+	"folders": {
+		"Class Features": "Klassenmerkmale",
+		"Class Items": "Klassenobjekte",
+		"Seraph": "Seraph",
+		"Bard": "Barde",
+		"Druid": "Druide",
+		"Guardian": "Wächter",
+		"Ranger": "Waldläufer",
+		"Rogue": "Schurke",
+		"Warrior": "Krieger",
+		"Wizard": "Magier",
+		"Sorcerer": "Beschwörer"
+	},
+	"entries": {
+		"Seraph": {
+			"name": "Seraph"
+		},
+		"Bard": {
+			"name": "Barde"
+		},
+		"Druid": {
+			"name": "Druide"
+		},
+		"Guardian": {
+			"name": "Wächter"
+		},
+		"Ranger": {
+			"name": "Waldläufer"
+		},
+		"Rogue": {
+			"name": "Schurke"
+		},
+		"Warrior": {
+			"name": "Krieger"
+		},
+		"Wizard": {
+			"name": "Magier"
+		},
+		"Sorcerer": {
+			"name": "Beschwörer"
+		}
+	}
+}

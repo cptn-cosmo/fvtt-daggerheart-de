@@ -1,0 +1,54 @@
+{
+  "id": "daggerheart-de",
+  "title": "Translation: Deutsches [Daggerheart]",
+  "description": "Unofficial German translation of the Foundryborne Daggerheart system for FoundryVTT",
+  "version": "0.0.1",
+  "compatibility": {
+    "minimum": "13",
+    "verified": "13"
+  },
+  "authors": [
+    {
+      "name": "CPTN_Cosmo",
+      "email": "cptn_cosmo@gmail.com",
+      "discord": "cptn_cosmo",
+      "flags": {}
+	}
+  ],
+  "esmodules": ["module.js"],
+  "relationships": {
+    "systems": [
+      {
+        "id": "daggerheart",
+        "manifest": "https://github.com/Foundryborne/daggerheart/releases/latest/download/system.json",
+        "compatibility": {
+          "minimum": "1.0.0",
+          "verified": "1.0.5"
+        },
+        "type": "system"
+      }
+    ],
+	"requires": [
+      {
+        "id": "babele",
+        "type": "module",
+        "manifest": "https://gitlab.com/riccisi/foundryvtt-babele/raw/master/module/module.json",
+        "compatibility": {
+          "minimum": "2.5.5",
+          "verified": "2"
+        }
+      }
+    ]
+  },
+  "languages": [
+    {
+      "lang": "de",
+      "name": "Deutsch",
+      "path": "lang/de.json",
+      "flags": {}
+    }
+  ],
+  "url": "https://github.com/cptn-cosmo/fvtt-daggerheart-de",
+  "manifest": "https://raw.githubusercontent.com/cptn-cosmo/fvtt-daggerheart-de/main/module.json",
+  "download": "https://github.com/cptn-cosmo/fvtt-daggerheart-de/archive/refs/heads/main.zip"
+}

@@ -1,0 +1,21 @@
+{
+  "name": "fvtt-daggerheart-de",
+  "version": "1.0.0",
+  "description": "Unofficial German translation of the Foundryborne Daggerheart system for FoundryVTT",
+  "homepage": "https://github.com/cptn-cosmo/fvtt-daggerheart-de#readme",
+  "bugs": {
+    "url": "https://github.com/cptn-cosmo/fvtt-daggerheart-de/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/cptn-cosmo/fvtt-daggerheart-de.git"
+  },
+  "license": "MIT",
+  "author": "CPTN_Cosmo",
+  "type": "commonjs",
+  "main": "module.js",
+  "scripts": {
+    "update": "node ./tools/update.mjs",
+    "sync": "node ./tools/sync.mjs"
+  }
+}

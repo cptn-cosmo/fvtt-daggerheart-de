@@ -1,0 +1,71 @@
+{
+	"label": "Subklassen",
+	"folders": {
+		"Subclass Features": "Subklassen Features",
+		"Seraph": "Seraph",
+		"Bard": "Barde",
+		"Druid": "Druide",
+		"Guardian": "Wächter",
+		"Ranger": "Jäger",
+		"Rogue": "Schurke",
+		"Warrior": "Krieger",
+		"Wizard": "Magier",
+		"Sorcerer": "Beschwörer"
+	},
+	"entries": {
+		"Troubadour": {
+			"name": "Troubadur"
+		},
+		"Wordsmith": {
+			"name": "Wortschmied"
+		},
+		"Warden of the Elements": {
+			"name": "Wächter der Elemente"
+		},
+		"Warden of Renewal": {
+			"name": "Wächter der Regeneration"
+		},
+		"Vengeance": {
+			"name": "Rache"
+		},
+		"Stalwart": {
+			"name": "Standhaft"
+		},
+		"Beastbound": {
+			"name": "Bestiengebundener"
+		},
+		"Wayfinder": {
+			"name": "Wegfinder"
+		},
+		"Syndicate": {
+			"name": "Syndikat"
+		},
+		"Nightwalker": {
+			"name": "Nachtwandler"
+		},
+		"Divine Wielder": {
+			"name": "Göttlicher Waffenträger"
+		},
+		"Winged Sentinel": {
+			"name": "Geflügelter Wächter"
+		},
+		"Elemental Origin": {
+			"name": "Elementarer Ursprung"
+		},
+		"Primal Origin": {
+			"name": "Ursprünglicher Ursprung"
+		},
+		"Call Of The Brave": {
+			"name": "Ruf der Tapferen"
+		},
+		"Call Of The Slayer": {
+			"name": "Ruf des Schlächter"
+		},
+		"School Of Knowledge": {
+			"name": "Schule des Wissens"
+		},
+		"School of War": {
+			"name": "Schule des Krieges"
+		}
+	}
+}

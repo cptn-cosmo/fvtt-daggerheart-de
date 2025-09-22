@@ -1,0 +1,44 @@
+{
+	"label": "Abstammung",
+	"folders": {
+		"Ancestry Features": "Abstammungs-Features"
+	},
+	"mapping": {
+    	"description": "system.description",
+		"adaptability_action": "system.actions.D7EE2L2Y96nfrfTW.name"
+	},
+	"entries": {
+		"Clank": {
+			"description": "<p>Die Clanks sind mechanische Wesen, die aus den unterschiedlichsten Materialien wie Metall, Holz oder Stein gefertigt werden.<br><br><p class=\"green Body-Styles_Body\">Ihr Erscheinungsbild reicht von humanoid über tierähnlich bis hin zu an Gegenstände erinnernd. Wie organische Wesen gibt es sie in vielen Größen. Durch ihre Konstruktion besitzen viele Clanks hochspezialisierte Konfigurationen – etwa Klauenhände zum Greifen, Räder zur Fortbewegung oder integrierte Waffen.</p>\n<p class=\"green Body-Styles_Body\">Viele Clanks modifizieren ihren Körper aus ästhetischen oder funktionalen Gründen. Mitglieder anderer Linien wenden sich oft an Clank-Handwerker, um maßgeschneiderte Hilfen zur Fortbewegung oder Verzierungen fertigen zu lassen. Auch andere Linien können Clanks erschaffen, oft inspiriert von eigenen Merkmalen. Ebenso ist es üblich, dass Clanks einander bauen. Die Lebensspanne eines Clanks verlängert sich, solange er neue Teile erhält, wodurch seine physische Form praktisch unsterblich ist. Doch ihr Geist unterliegt der Zeit und zerfällt, wenn die Magie, die sie antreibt, nachlässt.</p></p>"
+		},
+		"Drakona": {
+			"description": "<p>Die Drakonas ähneln flügellosen, humanoiden Drachen und verfügen über einen mächtigen elementaren Atem.<br><br><p>Sie besitzen dicke Schuppen, die als natürliche Rüstung gegen Angriffe und Naturgewalten dienen. Mit einer Größe von etwa 1,50 bis 2,10 Metern und scharfen, langen Zähnen sind sie imposant. Ihre Zähne wachsen ihr ganzes Leben lang nach, sodass sie nie dauerhaft Zähne verlieren. Anders als ihre Drachenvorfahren haben Drakonas keine Flügel und können nur mit Magie fliegen. Das Element ihres Atems wird meist von Generation zu Generation weitergegeben, auch wenn es selten vorkommt, dass es von der Familienlinie abweicht.</p></p>"
+		},
+		"Dwarf": {
+			"name": "Zwerg",
+			"description": "<p>Zwerge sind leicht zu erkennen: gedrungen, muskulös, von breiter Statur und mit dichtem Haarwuchs.<br><br><p>Sie werden zwischen 1,20 und 1,65 Meter groß und wirken oft breiter als ihre Körpergröße vermuten lässt. Ihre Haut und Nägel enthalten viel Keratin, was sie widerstandsfähig macht. Manche verzieren ihren Körper mit Edelsteinen, Tattoos oder Piercings. Ihr Haar wächst üppig, oft am Kopf, manchmal am ganzen Körper. Zwerge aller Geschlechter können Bart tragen, den sie meist kunstvoll pflegen. Sie werden bis zu 250 Jahre alt und behalten ihre Muskelkraft bis ins hohe Alter.</p></p>"
+		},
+		"Elf": {
+			"name": "Elf",
+			"description": "<p>Elfen sind hochgewachsene Humanoide mit spitzen Ohren und geschärften Sinnen.<br><br><p class=\"green Body-Styles_Body\">Ihre Ohren variieren in Größe und Form, im Alter neigen die Spitzen oft nach unten. Elfen sind in der Regel 1,80 bis 1,90 Meter groß. Statt zu schlafen können sie in einen himmlischen Trancezustand eintreten, der ihnen in kurzer Zeit effektive Ruhe verschafft.</p>\n<p class=\"green Body-Styles_Body\">Manche Elfen entwickeln eine sogenannte „mystische Form“, wenn sie sich besonders tief der Natur oder Magie verschreiben. Dies kann sich in himmlischen Sommersprossen, Blättern oder Blüten im Haar, feurigen Augen oder anderen Erscheinungen zeigen. Diese Merkmale können vererbt werden oder sich mit ihrer Lebensumgebung wandeln. Da Elfen rund 350 Jahre alt werden, verändert sich ihr Aussehen im Laufe ihres Lebens oft mehrfach.</p></p>"
+		},
+		...
+		"Adaptability": {
+			"name": "Anpassungsfähigkeit",
+			"description": "<p>Wenn du bei einem Wurf versagst, bei dem du eine deiner Erfahrungen eingesetzt hast, kannst du <strong>1 Stress markieren</strong>, um neu zu würfeln.</p></p>",
+			"adaptability_action": "Stress markieren"
+		},
+		"Amphibious": {
+			"name": "Amphibisch",
+			"description": "<p>Du kannst unter Wasser normal atmen und dich bewegen.</p>"
+		},
+		"Caprine Leap": {
+			"name": "Bocksprung",
+			"description": "<p>Du kannst in Reichweite nahe Ziele anspringen, als wäre es eine normale Bewegung. So kannst du Hindernisse überwinden, Lücken überspringen oder Barrieren erklimmen.</p>"
+		},
+		"Celestial Trance": {
+			"name": "Himmlischer Trance",
+			"description": "<p>Während einer Rast kannst du in Trance gehen, um eine zusätzliche Bewegung zu wählen.</p>"
+		}
+	}
+}

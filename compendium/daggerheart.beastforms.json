@@ -1,0 +1,84 @@
+{
+	"label": "Tiergestalten",
+	"folders": {
+		"Beastform Features": "Tiergestalten-Merkmale",
+		"Tier 1": "Rang 1",
+		"Tier 2": "Rang 2",
+		"Tier 3": "Rang 3",
+		"Tier 4": "Rang 4"
+	},
+	"entries": {
+		"Agile Scout": {
+			"name": "Behänder Späher"
+		},
+		"Aquatic Scout": {
+			"name": "Wasserspäher"
+		},
+		"Household Friend": {
+			"name": "Haustierfreund"
+		},
+		"Nimble Grazer": {
+			"name": "Flinker Weidegänger"
+		},
+		"Pack Predator": {
+			"name": "Rudeljäger"
+		},
+		"Stalking Arachnid": {
+			"name": "Schleichende Spinne"
+		},
+		"Armored Sentry": {
+			"name": "Gepanzerter Wächter"
+		},
+		"Mighty Strider": {
+			"name": "Mächtiger Schreiter"
+		},
+		"Pouncing Predator": {
+			"name": "Anspringender Jäger"
+		},
+		"Powerful Beast": {
+			"name": "Mächtige Bestie"
+		},
+		"Striking Serpent": {
+			"name": "Zuschlagende Schlange"
+		},
+		"Winged Beast": {
+			"name": "Geflügelte Bestie"
+		},
+		"Aquatic Predator": {
+			"name": "Wasserjäger"
+		},
+		"Great Predator": {
+			"name": "Großer Jäger"
+		},
+		"Great Winged Beast": {
+			"name": "Große geflügelte Bestie"
+		},
+		"Legendary Beast": {
+			"name": "Legendäre Bestie"
+		},
+		"Legendary Hybrid": {
+			"name": "Legendärer Hybrid"
+		},
+		"Mighty Lizard": {
+			"name": "Mächtige Echse"
+		},
+		"Epic Aquatic Beast": {
+			"name": "Epische Wasserbestie"
+		},
+		"Massive Behemoth": {
+			"name": "Gigantischer Koloss"
+		},
+		"Mythic Aerial Hunter": {
+			"name": "Mythischer Lufträuber"
+		},
+		"Mythic Beast": {
+			"name": "Mythische Bestie"
+		},
+		"Mythic Hybrid": {
+			"name": "Mythischer Hybrid"
+		},
+		"Terrible Lizard": {
+			"name": "Schreckliche Echse"
+		}
+	}
+}

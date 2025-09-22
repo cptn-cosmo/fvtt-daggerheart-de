@@ -1,0 +1,35 @@
+{
+	"label": "Gemeinschaften",
+	"folders": {
+		"Community Features": "Gemeinschaftsmerkmale"
+	},
+	"entries": {
+		"Highborne": {
+			"name": "Hochgeboren"
+		},
+		"Loreborne": {
+			"name": "Wissensgeboren"
+		},
+		"Orderborne": {
+			"name": "Ordensgeboren"
+		},
+		"Ridgeborne": {
+			"name": "Berggeboren"
+		},
+		"Seaborne": {
+			"name": "Meeresgeboren"
+		},
+		"Slyborne": {
+			"name": "Listgeboren"
+		},
+		"Underborne": {
+			"name": "Untergeboren"
+		},
+		"Wanderborne": {
+			"name": "Wandergeboren"
+		},
+		"Wildborne": {
+			"name": "Wildgeboren"
+		}
+	}
+}

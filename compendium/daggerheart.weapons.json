@@ -1,0 +1,15 @@
+{
+	"label": "Waffen",
+	"folders": {
+		"Combat Wheelchairs": "Kampfrollstuhl",
+		"Primary Weapons": "Hauptwaffen",
+		"Secondary Weapons": "Sekundäre Waffen",
+		"Magical Weapons": "Magische Waffen",
+		"Physical Weapons": "Physikalische Waffen",
+		"Tier 1": "Tier 1",
+		"Tier 2": "Tier 2",
+		"Tier 3": "Tier 3",
+		"Tier 4": "Tier 4"
+	},
+	"entries": {}
+}

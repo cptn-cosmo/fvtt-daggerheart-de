@@ -1,0 +1,115 @@
+{
+	"label": "Rüstungen",
+	"folders": {
+		"Special": "Spezial",
+		"Tier 1": "Rang 1",
+		"Tier 2": "Rang 2",
+		"Tier 3": "Rang 3",
+		"Tier 4": "Rang 4"
+	},
+	"entries": {
+		"Bare Bones": {
+			"name": "Ohne Rüstung",
+			"description": "<p></p><p class=\"Body-Foundation\">Wenn du dich entscheidest, keine Rüstung zu tragen, beträgt dein Grund-Rüstwert 3 + deine Stärke, und du verwendest die folgenden Werte als deine Basis-Schadensgrenzen:</p><ul><li class=\"vertical-card-list-found\"><em><strong>Rang 1:</strong></em> 9/19</li><li class=\"vertical-card-list-found\"><em><strong>Rang 2:</strong></em> 11/24</li><li class=\"vertical-card-list-found\"><em><strong>Rang 3:</strong></em> 13/31</li><li class=\"vertical-card-list-found\"><em><strong>Rang 4:</strong></em> 15/38</li></ul>"
+		},
+		"Chaimail Armor": {
+			"name": "Kettenhemd"
+		},
+		"Full Plate Armor": {
+			"name": "Plattenrüstung"
+		},
+		"Gambeson Armor": {
+			"name": "Gambeson"
+		},
+		"Leather Armor": {
+			"name": "Lederrüstung"
+		},
+		"Elundrian Chain Mail": {
+			"name": "Elundrianisches Kettenhemd"
+		},
+		"Harrowbone Armor": {
+			"name": "Geschnitzte Knochenrüstung"
+		},
+		"Improved Chainmail Armor": {
+			"name": "Verbessertes Kettenhemd"
+		},
+		"Improved Full Plate Armor": {
+			"name": "Verbesserte Plattenrüstung"
+		},
+		"Improved Gambeson Armor": {
+			"name": "Verbesserter Gambeson"
+		},
+		"Improved Leather Armor": {
+			"name": "Verbesserte Lederrüstung"
+		},
+		"Irontree Breastplate Armor": {
+			"name": "Brustpanzer aus Eisenholz"
+		},
+		"Rosewild Armor": {
+			"name": "Rosenwild-Rüstung"
+		},
+		"Runetan Floating Armor": {
+			"name": "Schwebende Runetan-Rüstung"
+		},
+		"Tyris Soft Armor": {
+			"name": "Weiche Tyris-Rüstung"
+		},
+		"Advanced Chainmail Armor": {
+			"name": "Fortgeschrittenes Kettenhemd"
+		},
+		"Advanced Full Plate Armor": {
+			"name": "Fortgeschrittene Plattenrüstung"
+		},
+		"Advanced Gambeson Armor": {
+			"name": "Fortgeschrittener Gambeson"
+		},
+		"Bellamoi Fine Armor": {
+			"name": "Feine Bellamoi-Rüstung"
+		},
+		"Bladefare Armor": {
+			"name": "Bladefare-Rüstung"
+		},
+		"Dragonscale Armor": {
+			"name": "Drachenschuppenrüstung"
+		},
+		"Monett's Cloak": {
+			"name": "Monetts Umhang"
+		},
+		"Runes of Fortification": {
+			"name": "Runen der Befestigung"
+		},
+		"Spiked Plate Armor": {
+			"name": "Stachel-Plattenrüstung"
+		},
+		"Channeling Armor": {
+			"name": "Kanaliserende Rüstung"
+		},
+		"Dunamis Silkchain": {
+			"name": "Dunamis-Seidenpanzer"
+		},
+		"Full Fortified Armor": {
+			"name": "Vollständig befestigte Rüstung"
+		},
+		"Emberwoven Armor": {
+			"name": "Glutgewebte Rüstung"
+		},
+		"Legendary Chainmail Armor": {
+			"name": "Legendäres Kettenhemd"
+		},
+		"Legendary Full Plate Armor": {
+			"name": "Legendäre Plattenrüstung"
+		},
+		"Legendary Gambeson Armor": {
+			"name": "Legendärer Gambeson"
+		},
+		"Legendary Leather Armor": {
+			"name": "Legendäre Lederrüstung"
+		},
+		"Savior Chainmail": {
+			"name": "Retter-Kettenhemd"
+		},
+		"Veritas Opal Armor": {
+			"name": "Veritas-Opalrüstung"
+		}
+	}
+}
