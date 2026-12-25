@@ -42,17 +42,6 @@ npm run update -- ../daggerheart --apply   # übernimmt die ausgefüllten Texte
 npm run build -- ../daggerheart && npm test
 ```
 
-## Release erstellen
-
-Ein Versions-Tag startet den Workflow `Release`. Er führt die Tests aus und veröffentlicht `daggerheart-de.zip` und `module.json` als Release. Die Version im Manifest kommt aus dem Tag.
-
-```sh
-git tag v1.0.0
-git push origin v1.0.0
-```
-
-Von Hand gestartet (Actions → Release → Run workflow) baut er beide Dateien nur als Download des Laufs, ohne Release.
-
 ## Lizenz und Rechte
 
 Der Programmcode steht unter der [MIT-Lizenz](LICENSE). Sie gilt nicht für Spieltexte und deren Übersetzungen.
