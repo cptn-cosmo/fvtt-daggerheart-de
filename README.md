@@ -13,16 +13,6 @@ Deutsche Übersetzung für das [Foundryborne-Daggerheart-System](https://github.
 | Daggerheart-System | 2.14.1 |
 | Babele (benötigt libWrapper) | ab 2.9 |
 
-## Installation
-
-Weil das Repository privat ist, kann Foundry das Modul nicht über eine Manifest-URL installieren.
-
-1. `daggerheart-de.zip` aus dem neuesten [Release](https://github.com/cptn-cosmo/fvtt-daggerheart-de/releases) herunterladen (mit GitHub-Anmeldung) oder mit `npm run pack` unter `dist/` selbst erzeugen.
-2. Das Archiv in den Ordner `Data/modules/` von Foundry entpacken. Es enthält bereits den Ordner `daggerheart-de`.
-3. In der Welt „Babele“, „libWrapper“ und dieses Modul aktivieren und als Sprache **Deutsch** einstellen.
-
-Bereits in der Welt vorhandene Akteure und Gegenstände bleiben unverändert. Erst neu aus dem Kompendium gezogene Einträge sind deutsch.
-
 ## Aufbau
 
 | Pfad | Inhalt |
