@@ -5,9 +5,6 @@ Deutsche Übersetzung für das [Foundryborne-Daggerheart-System](https://github.
 > [!IMPORTANT]
 > **Hope & Fear ist inoffiziell übersetzt.** Für die Inhalte aus „Hope & Fear“ gibt es noch keine offizielle deutsche Fassung. Namen, Begriffe und Regeltexte daraus sind eigene Übersetzungen und werden ersetzt, sobald offizielle Texte verfügbar sind. Darauf weist auch eine einmalige Chatnachricht an die SL beim ersten Start hin.
 
-> [!WARNING]
-> **Dieses Repository muss privat bleiben.** Die Grundregeln verwenden den Wortlaut des deutschen Regelwerks. Vor einer Veröffentlichung müssen diese Texte entfernt werden, und zwar auch aus der Git-Historie. Sie liegen in `translations/*.json`, `compendium/`, `lang/de.json` und `glossary/`.
-
 ## Voraussetzungen
 
 | | Version |
