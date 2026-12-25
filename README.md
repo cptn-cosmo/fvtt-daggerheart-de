@@ -20,7 +20,7 @@ Deutsche Übersetzung für das [Foundryborne-Daggerheart-System](https://github.
 
 Weil das Repository privat ist, kann Foundry das Modul nicht über eine Manifest-URL installieren.
 
-1. `npm run pack` erzeugt `daggerheart-de.zip`.
+1. `daggerheart-de.zip` aus dem neuesten [Release](https://github.com/cptn-cosmo/fvtt-daggerheart-de/releases) herunterladen (mit GitHub-Anmeldung) oder mit `npm run pack` unter `dist/` selbst erzeugen.
 2. Das Archiv in den Ordner `Data/modules/` von Foundry entpacken. Es enthält bereits den Ordner `daggerheart-de`.
 3. In der Welt „Babele“, „libWrapper“ und dieses Modul aktivieren und als Sprache **Deutsch** einstellen.
 
@@ -55,6 +55,17 @@ npm run update -- ../daggerheart           # schreibt alle neuen oder geänderte
 npm run update -- ../daggerheart --apply   # übernimmt die ausgefüllten Texte
 npm run build -- ../daggerheart && npm test
 ```
+
+## Release erstellen
+
+Ein Versions-Tag startet den Workflow `Release`. Er führt die Tests aus und veröffentlicht `daggerheart-de.zip` und `module.json` als Release. Die Version im Manifest kommt aus dem Tag.
+
+```sh
+git tag v1.0.0
+git push origin v1.0.0
+```
+
+Von Hand gestartet (Actions → Release → Run workflow) baut er beide Dateien nur als Download des Laufs, ohne Release.
 
 ## Lizenz und Rechte
 

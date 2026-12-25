@@ -1,0 +1,39 @@
+name: Release
+
+# Tag v1.2.3 pushed: tests, builds and publishes a release with daggerheart-de.zip and module.json.
+# Started by hand: tests and builds only; both files are attached to the run.
+on:
+  push:
+    tags: ['v*']
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      TAG: ${{ github.ref_type == 'tag' && github.ref_name || '' }}
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+      - run: npm test
+      - name: Build zip and manifest
+        run: python3 tools/pack.py ${TAG:+"$TAG"}
+      - uses: actions/upload-artifact@v7
+        with:
+          name: daggerheart-de
+          path: dist/
+          if-no-files-found: error
+      - name: Publish release
+        if: github.event_name == 'push'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          prerelease=()
+          [[ "$TAG" == *-* ]] && prerelease=(--prerelease)
+          gh release create "$TAG" dist/daggerheart-de.zip dist/module.json --verify-tag --title "$TAG" --generate-notes "${prerelease[@]}"

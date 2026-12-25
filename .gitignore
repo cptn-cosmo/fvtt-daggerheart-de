@@ -4,3 +4,4 @@ SRC/
 node_modules/
 *.zip
 todo.json
+dist/
