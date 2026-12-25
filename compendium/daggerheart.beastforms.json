@@ -1,84 +1,1058 @@
 {
-	"label": "Tiergestalten",
-	"folders": {
-		"Beastform Features": "Tiergestalten-Merkmale",
-		"Tier 1": "Rang 1",
-		"Tier 2": "Rang 2",
-		"Tier 3": "Rang 3",
-		"Tier 4": "Rang 4"
-	},
-	"entries": {
-		"Agile Scout": {
-			"name": "Behänder Späher"
-		},
-		"Aquatic Scout": {
-			"name": "Wasserspäher"
-		},
-		"Household Friend": {
-			"name": "Haustierfreund"
-		},
-		"Nimble Grazer": {
-			"name": "Flinker Weidegänger"
-		},
-		"Pack Predator": {
-			"name": "Rudeljäger"
-		},
-		"Stalking Arachnid": {
-			"name": "Schleichende Spinne"
-		},
-		"Armored Sentry": {
-			"name": "Gepanzerter Wächter"
-		},
-		"Mighty Strider": {
-			"name": "Mächtiger Schreiter"
-		},
-		"Pouncing Predator": {
-			"name": "Anspringender Jäger"
-		},
-		"Powerful Beast": {
-			"name": "Mächtige Bestie"
-		},
-		"Striking Serpent": {
-			"name": "Zuschlagende Schlange"
-		},
-		"Winged Beast": {
-			"name": "Geflügelte Bestie"
-		},
-		"Aquatic Predator": {
-			"name": "Wasserjäger"
-		},
-		"Great Predator": {
-			"name": "Großer Jäger"
-		},
-		"Great Winged Beast": {
-			"name": "Große geflügelte Bestie"
-		},
-		"Legendary Beast": {
-			"name": "Legendäre Bestie"
-		},
-		"Legendary Hybrid": {
-			"name": "Legendärer Hybrid"
-		},
-		"Mighty Lizard": {
-			"name": "Mächtige Echse"
-		},
-		"Epic Aquatic Beast": {
-			"name": "Epische Wasserbestie"
-		},
-		"Massive Behemoth": {
-			"name": "Gigantischer Koloss"
-		},
-		"Mythic Aerial Hunter": {
-			"name": "Mythischer Lufträuber"
-		},
-		"Mythic Beast": {
-			"name": "Mythische Bestie"
-		},
-		"Mythic Hybrid": {
-			"name": "Mythischer Hybrid"
-		},
-		"Terrible Lizard": {
-			"name": "Schreckliche Echse"
-		}
-	}
+    "label": "Bestiengestalten",
+    "folders": {
+        "Beastform Features": "Merkmale der Bestiengestalten",
+        "Tier 1": "Rang 1",
+        "Tier 2": "Rang 2",
+        "Tier 3": "Rang 3",
+        "Tier 4": "Rang 4"
+    },
+    "mapping": {
+        "name": "name",
+        "description": "system.description",
+        "gmNotes": "system.gmNotes",
+        "examples": "system.examples",
+        "questions": "system.questions",
+        "attack": "system.attack.name",
+        "backgroundQuestions": {
+            "path": "system.backgroundQuestions",
+            "converter": "daggerheartDe"
+        },
+        "connections": {
+            "path": "system.connections",
+            "converter": "daggerheartDe"
+        },
+        "advantageOn": {
+            "path": "system.advantageOn",
+            "converter": "daggerheartDe"
+        },
+        "actions": {
+            "path": "system.actions",
+            "converter": "daggerheartDe"
+        },
+        "effects": {
+            "path": "effects",
+            "converter": "daggerheartDe"
+        }
+    },
+    "entries": {
+        "a9UoCwtrbgKk02mK": {
+            "name": "Flinke Nase",
+            "examples": "Fuchs, Maus, Wiesel usw.",
+            "advantageOn": {
+                "mtep5GS5Ruj6ZXk1": {
+                    "value": "Täuschen"
+                },
+                "HtQHzK88eiFGP1sW": {
+                    "value": "Finden"
+                },
+                "pq2OXeTmvgRVWTnM": {
+                    "value": "Schleichen"
+                }
+            },
+            "effects": {
+                "ehfx2SUKMiM6f5Pd": {
+                    "name": "Bestiengestalt-Verwandlung",
+                    "system": {
+                        "changes": {
+                            "2": {
+                                "value": {
+                                    "name": "DAGGERHEART.ITEMS.Beastform.attackName"
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        },
+        "ItBVeCl2u5uetgy7": {
+            "name": "Meeresraubtier",
+            "examples": "Delfin, Orca, Hai usw.",
+            "advantageOn": {
+                "1AcQrnvX9BKAWb0Y": {
+                    "value": "Angriff"
+                },
+                "BY5ht3SqyKw0dBr1": {
+                    "value": "Schwimmen"
+                },
+                "4OW2JewIhcKpwzVE": {
+                    "value": "Spuren suchen"
+                }
+            },
+            "effects": {
+                "7OTbmhQNtKhRAl59": {
+                    "name": "Bestiengestalt-Verwandlung",
+                    "system": {
+                        "changes": {
+                            "2": {
+                                "value": {
+                                    "name": "DAGGERHEART.ITEMS.Beastform.attackName"
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        },
+        "qqzdFCxyYupWZK23": {
+            "name": "Schlüpfriges Wasserwesen",
+            "examples": "Aal, Fisch, Oktopus usw.",
+            "advantageOn": {
+                "OG0TnlIP9lKye1e9": {
+                    "value": "Navigieren"
+                },
+                "q3yvEjEGqK6o4AYw": {
+                    "value": "Schleichen"
+                },
+                "RWK8rni8s7nYVP7I": {
+                    "value": "Schwimmen"
+                }
+            },
+            "effects": {
+                "TsXyfEOCk0ma5tp9": {
+                    "name": "Bestiengestalt-Verwandlung",
+                    "system": {
+                        "changes": {
+                            "2": {
+                                "value": {
+                                    "name": "DAGGERHEART.ITEMS.Beastform.attackName"
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        },
+        "8pUHJv3BYdjA4Qdf": {
+            "name": "Gepanzerte Schildwache",
+            "examples": "Gürteltier, Schuppentier, Schildkröte usw.",
+            "advantageOn": {
+                "4AbCgOZvyUFH9Pug": {
+                    "value": "Graben"
+                },
+                "8GsRyXaQnfsGNGW6": {
+                    "value": "Finden"
+                },
+                "0ut15QizNIG254Vw": {
+                    "value": "Beschützen"
+                }
+            },
+            "effects": {
+                "hd0uVl6ZZeyPJn9O": {
+                    "name": "Bestiengestalt-Verwandlung",
+                    "system": {
+                        "changes": {
+                            "2": {
+                                "value": {
+                                    "name": "DAGGERHEART.ITEMS.Beastform.attackName"
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        },
+        "wT4xbF99I55yjKZV": {
+            "name": "Episches Wasserwesen",
+            "examples": "Riesentintenfisch, Wal usw.",
+            "advantageOn": {
+                "DzjyAaegBTZSxhT4": {
+                    "value": "Finden"
+                },
+                "rRDzTGkLNCbStmih": {
+                    "value": "Beschützen"
+                },
+                "0k26pAQLTjfEfviV": {
+                    "value": "Angst einjagen"
+                },
+                "zkEFnEqpAf4lqy5W": {
+                    "value": "Spuren suchen"
+                }
+            },
+            "effects": {
+                "zYUexUr2e3k4kzhw": {
+                    "name": "Bestiengestalt-Verwandlung",
+                    "system": {
+                        "changes": {
+                            "2": {
+                                "value": {
+                                    "name": "DAGGERHEART.ITEMS.Beastform.attackName"
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        },
+        "afbMt4Ld6nY3mw0N": {
+            "name": "Großraubtier",
+            "examples": "Schattenwolf, Velociraptor, Säbelzahntiger usw.",
+            "advantageOn": {
+                "WvQYbcASMk0IwESy": {
+                    "value": "Angriff"
+                },
+                "Hzr7zL547nyrZyZK": {
+                    "value": "Schleichen"
+                },
+                "3wDuhdlzs3gOJ9l9": {
+                    "value": "Rennen"
+                }
+            },
+            "effects": {
+                "TFzvHClwIAQUFxyP": {
+                    "name": "Bestiengestalt-Verwandlung",
+                    "system": {
+                        "changes": {
+                            "2": {
+                                "value": {
+                                    "name": "DAGGERHEART.ITEMS.Beastform.attackName"
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        },
+        "b4BMnTbJ3iPPidSb": {
+            "name": "Riesiger Raubvogel",
+            "examples": "Riesenadler, Riesenfalke usw.",
+            "advantageOn": {
+                "9J8GmsoqjBiXJLKE": {
+                    "value": "Täuschen"
+                },
+                "MkD8mmiirYPqs0oA": {
+                    "value": "Ablenken"
+                },
+                "qzud50ZkqNJgYhRH": {
+                    "value": "Finden"
+                }
+            },
+            "effects": {
+                "qGSm1QpICpxRZxLn": {
+                    "name": "Bestiengestalt-Verwandlung",
+                    "system": {
+                        "changes": {
+                            "2": {
+                                "value": {
+                                    "name": "DAGGERHEART.ITEMS.Beastform.attackName"
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        },
+        "iDmOtiHJJ80AIAVT": {
+            "name": "Treues Haustier",
+            "examples": "Katze, Hund, Kaninchen usw.",
+            "advantageOn": {
+                "CXfEZDZ96ajdn5aU": {
+                    "value": "Klettern"
+                },
+                "IojJaTrMIkT4xFSN": {
+                    "value": "Finden"
+                },
+                "IwwGzrAig49bAy8y": {
+                    "value": "Beschützen"
+                }
+            },
+            "effects": {
+                "CzMAMg2q5gL15JrZ": {
+                    "name": "Bestiengestalt-Verwandlung",
+                    "system": {
+                        "changes": {
+                            "2": {
+                                "value": {
+                                    "name": "DAGGERHEART.ITEMS.Beastform.attackName"
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        },
+        "mqP6z4Wg4K3oDAom": {
+            "name": "Legendäres Tier",
+            "examples": "Verbesserte Rang-1-Optionen",
+            "effects": {
+                "cL4kH57pf2nGIxaK": {
+                    "name": "Bestiengestalt-Verwandlung",
+                    "description": "<p>Wähle eine Bestiengestalt-Option aus Rang 1 und werde zu einer größeren, mächtigeren Version dieser Kreatur. Während du die Gestalt angenommen hast, besitzt du alle Attribute und Merkmale der Originalgestalt und zusätzlich die folgenden Boni:</p><ul><li><p>+6 auf Schadenswürfe</p></li><li><p>+1 auf das von dieser Gestalt verwendete Attribut</p></li><li><p>+2 auf Ausweichen</p></li></ul>"
+                }
+            }
+        },
+        "rRUtgcUjimlpPhnn": {
+            "name": "Legendäres Hybridwesen",
+            "examples": "Greif, Sphinx usw.",
+            "effects": {
+                "RbZKFWATkfLZm67j": {
+                    "name": "Bestiengestalt-Verwandlung",
+                    "description": "<p>Um dich in diese Gestalt zu verwandeln, musst du <strong>1 Stress zusätzlich markieren</strong>. Wähle zwei Bestiengestalt-Optionen aus den Rängen 1–2. Wähle aus diesen Optionen insgesamt vier Vorteile und zwei Merkmale.</p>",
+                    "system": {
+                        "changes": {
+                            "2": {
+                                "value": {
+                                    "name": "DAGGERHEART.ITEMS.Beastform.attackName"
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        },
+        "qjwMzPn33aKZACkv": {
+            "name": "Gewaltiger Koloss",
+            "examples": "Elefant, Mammut, Nashorn usw.",
+            "advantageOn": {
+                "4dxvlv6F3kjurgJg": {
+                    "value": "Finden"
+                },
+                "WiskYFviMDpdKcR6": {
+                    "value": "Beschützen"
+                },
+                "AoFiYKVbPxGalK8Y": {
+                    "value": "Angst einjagen"
+                },
+                "TMzWo667tWr355c9": {
+                    "value": "Rennen"
+                }
+            },
+            "effects": {
+                "RR6ySJU5zaC7ws6A": {
+                    "name": "Bestiengestalt-Verwandlung",
+                    "system": {
+                        "changes": {
+                            "2": {
+                                "value": {
+                                    "name": "DAGGERHEART.ITEMS.Beastform.attackName"
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        },
+        "94tvcC3D5Kp4lzuN": {
+            "name": "Mächtige Echse",
+            "examples": "Alligator, Krokodil, Gila-Krustenechse usw.",
+            "advantageOn": {
+                "f5tUBKOfwDQKPrYP": {
+                    "value": "Angriff"
+                },
+                "XS1zEu9IJ6ec0mZ0": {
+                    "value": "Schleichen"
+                },
+                "K0hUzxErOc7t0myx": {
+                    "value": "Spuren suchen"
+                }
+            },
+            "effects": {
+                "d13EzuP8Co04Jk8K": {
+                    "name": "Bestiengestalt-Verwandlung",
+                    "system": {
+                        "changes": {
+                            "2": {
+                                "value": {
+                                    "name": "DAGGERHEART.ITEMS.Beastform.attackName"
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        },
+        "zRLjqKx4Rn2TjivL": {
+            "name": "Stattliches Huftier",
+            "examples": "Kamel, Pferd, Zebra usw.",
+            "advantageOn": {
+                "Az0LCAgV6NQMddlz": {
+                    "value": "Springen"
+                },
+                "6Povd6wfN4USSgbL": {
+                    "value": "Navigieren"
+                },
+                "wnHlu70U2vvDKNIo": {
+                    "value": "Rennen"
+                }
+            },
+            "effects": {
+                "IWg2cWUdvucUOLAL": {
+                    "name": "Bestiengestalt-Verwandlung",
+                    "system": {
+                        "changes": {
+                            "2": {
+                                "value": {
+                                    "name": "DAGGERHEART.ITEMS.Beastform.attackName"
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        },
+        "jV6EuEacyQlHW4SN": {
+            "name": "Mythisches Flugraubtier",
+            "examples": "Drache, Pterodaktylus, Rock, Lindwurm usw.",
+            "advantageOn": {
+                "wqIBmWSIbwwJdB07": {
+                    "value": "Angriff"
+                },
+                "wUjIM4ohI1309Qmy": {
+                    "value": "Täuschen"
+                },
+                "7YTz0VSytRCmpn3Y": {
+                    "value": "Finden"
+                },
+                "YyyzVE5FOevDKvAP": {
+                    "value": "Navigieren"
+                }
+            },
+            "effects": {
+                "hnKnaOaswWJdaYmf": {
+                    "name": "Bestiengestalt-Verwandlung",
+                    "system": {
+                        "changes": {
+                            "2": {
+                                "value": {
+                                    "name": "DAGGERHEART.ITEMS.Beastform.attackName"
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        },
+        "kObobka52JdpWBSu": {
+            "name": "Mythisches Tier",
+            "examples": "Verbesserte Rang-1- oder Rang-2-Optionen",
+            "effects": {
+                "vhwbPQ2YT64qD1t1": {
+                    "name": "Bestiengestalt-Verwandlung",
+                    "description": "<p>Wähle eine Bestiengestalt-Option aus Rang 1 oder 2 und werde zu einer größeren, mächtigeren Version dieser Kreatur. Während du die Gestalt angenommen hast, besitzt du alle Attribute und Merkmale der Originalgestalt und zusätzlich die folgenden Boni:</p><ul><li><p>+9 auf Schadenswürfe</p></li><li><p>+2 auf das von dieser Gestalt verwendete Attribut</p></li><li><p>+3 auf Ausweichen</p></li><li><p>Dein Schadenswürfel erhöht sich um eine Größe (W6 wird W8, W8 wird W10 usw.)</p></li></ul>"
+                }
+            }
+        },
+        "WAbxCf2An8qmxyJ1": {
+            "name": "Mythisches Hybridwesen",
+            "examples": "Chimäre, Basilisk, Mantikor usw.",
+            "effects": {
+                "HutJQ9HGtr1Eoibp": {
+                    "name": "Bestiengestalt-Verwandlung",
+                    "description": "<p>Um dich in diese Gestalt zu verwandeln, musst du <strong>2 Stress zusätzlich markieren</strong>. Wähle drei Bestiengestalt-Optionen aus den Rängen 1–3. Wähle aus diesen Optionen insgesamt fünf Vorteile und drei Merkmale.</p>",
+                    "system": {
+                        "changes": {
+                            "2": {
+                                "value": {
+                                    "name": "DAGGERHEART.ITEMS.Beastform.attackName"
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        },
+        "CItO8yX6amQaqyk7": {
+            "name": "Wendiges Weidetier",
+            "examples": "Reh, Gazelle, Ziege usw.",
+            "advantageOn": {
+                "pZh7UYwWgdddKX77": {
+                    "value": "Springen"
+                },
+                "MVO36LtrjuSU4cAv": {
+                    "value": "Schleichen"
+                },
+                "P9W2JIx0FJgQf6b6": {
+                    "value": "Rennen"
+                }
+            },
+            "effects": {
+                "lIbJFb5XQ98Eaauu": {
+                    "name": "Bestiengestalt-Verwandlung",
+                    "system": {
+                        "changes": {
+                            "2": {
+                                "value": {
+                                    "name": "DAGGERHEART.ITEMS.Beastform.attackName"
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        },
+        "YLisKYYhAGca50WM": {
+            "name": "Rudelraubtier",
+            "examples": "Kojote, Hyäne, Wolf usw.",
+            "advantageOn": {
+                "WwCjWpa7n6KcP3kY": {
+                    "value": "Angriff"
+                },
+                "oNzBOc2bkcb7CrQk": {
+                    "value": "Rennen"
+                },
+                "wtz5CPetdNzXTyBA": {
+                    "value": "Spuren suchen"
+                }
+            },
+            "effects": {
+                "amuFS9LlEnzZnaIN": {
+                    "name": "Bestiengestalt-Verwandlung",
+                    "system": {
+                        "changes": {
+                            "2": {
+                                "value": {
+                                    "name": "DAGGERHEART.ITEMS.Beastform.attackName"
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        },
+        "33oFSZ1PwFqInHPe": {
+            "name": "Geschmeidiges Raubtier",
+            "examples": "Gepard, Löwe, Panther usw.",
+            "advantageOn": {
+                "q5bjThxdJ1JAuX2r": {
+                    "value": "Angriff"
+                },
+                "paOxE0DUkqKYVbss": {
+                    "value": "Klettern"
+                },
+                "nDnJf1tiImA6ryyy": {
+                    "value": "Schleichen"
+                }
+            },
+            "effects": {
+                "GSmW6nJ3kyIoEK2H": {
+                    "name": "Bestiengestalt-Verwandlung",
+                    "system": {
+                        "changes": {
+                            "2": {
+                                "value": {
+                                    "name": "DAGGERHEART.ITEMS.Beastform.attackName"
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        },
+        "m8BVTuJI1wCvzTcf": {
+            "name": "Mächtige Bestie",
+            "examples": "Bär, Stier, Elch usw.",
+            "advantageOn": {
+                "LhmE20iV5HBExx0A": {
+                    "value": "Navigieren"
+                },
+                "EP4KQJfmXWGomsVC": {
+                    "value": "Beschützen"
+                },
+                "lMMv1eTry3N6rZCx": {
+                    "value": "Angst einjagen"
+                }
+            },
+            "effects": {
+                "AZGTvqzFVHa4wS1a": {
+                    "name": "Bestiengestalt-Verwandlung",
+                    "system": {
+                        "changes": {
+                            "2": {
+                                "value": {
+                                    "name": "DAGGERHEART.ITEMS.Beastform.attackName"
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        },
+        "A4TVRY0D5r9EiVwA": {
+            "name": "Staksendes Spinnentier",
+            "examples": "Tarantel, Wolfsspinne usw.",
+            "advantageOn": {
+                "udIR54Etg9sx2XbM": {
+                    "value": "Angriff"
+                },
+                "6On5GDzLxq6bao36": {
+                    "value": "Klettern"
+                },
+                "IZjCaeEmcRBzGeDn": {
+                    "value": "Schleichen"
+                }
+            },
+            "effects": {
+                "YkZX2yc2X0QDFPBG": {
+                    "name": "Bestiengestalt-Verwandlung",
+                    "system": {
+                        "changes": {
+                            "2": {
+                                "value": {
+                                    "name": "DAGGERHEART.ITEMS.Beastform.attackName"
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        },
+        "1XrZWGDttBAAUxR1": {
+            "name": "Zischelnde Schlange",
+            "examples": "Kobra, Klapperschlange, Viper usw.",
+            "advantageOn": {
+                "5bQks8eptInw0g9i": {
+                    "value": "Klettern"
+                },
+                "j0mztP3MfVkA8KVL": {
+                    "value": "Täuschen"
+                },
+                "yuIbmhAqfJmtzE6x": {
+                    "value": "Rennen"
+                }
+            },
+            "effects": {
+                "qGhLojWa5430zRd1": {
+                    "name": "Bestiengestalt-Verwandlung",
+                    "system": {
+                        "changes": {
+                            "2": {
+                                "value": {
+                                    "name": "DAGGERHEART.ITEMS.Beastform.attackName"
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        },
+        "5BABxRe2XVrYTj8N": {
+            "name": "Schreckliche Echse",
+            "examples": "Brachiosaurus, Tyrannosaurus usw.",
+            "advantageOn": {
+                "onvcDZ0vtg88AjUn": {
+                    "value": "Angriff"
+                },
+                "poo5ToKvpeI1Kvr3": {
+                    "value": "Täuschen"
+                },
+                "oPA8ogGHNDvxrJps": {
+                    "value": "Angst einjagen"
+                },
+                "BIdGziN8wJX0iaHQ": {
+                    "value": "Spuren suchen"
+                }
+            },
+            "effects": {
+                "qPtjZIkRVm68TGHN": {
+                    "name": "Bestiengestalt-Verwandlung",
+                    "system": {
+                        "changes": {
+                            "2": {
+                                "value": {
+                                    "name": "DAGGERHEART.ITEMS.Beastform.attackName"
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        },
+        "mZ4Wlqtss2FlNNvL": {
+            "name": "Schnelle Schwinge",
+            "examples": "Habicht, Eule, Rabe usw.",
+            "advantageOn": {
+                "DgZ77yPVJqNq7rxY": {
+                    "value": "Täuschen"
+                },
+                "HCH9ogsxcP0r3fU2": {
+                    "value": "Finden"
+                },
+                "WST3bOmxoIeSHYqX": {
+                    "value": "Angst einjagen"
+                }
+            },
+            "effects": {
+                "Ln3atrxiqtPA0Wi6": {
+                    "name": "Bestiengestalt-Verwandlung",
+                    "system": {
+                        "changes": {
+                            "2": {
+                                "value": {
+                                    "name": "DAGGERHEART.ITEMS.Beastform.attackName"
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        },
+        "xLS5YT1B6yeCiNTg": {
+            "name": "Flink",
+            "description": "<p>Du bewegst dich leise und darfst <strong>1 Hoffnung einsetzen</strong>, um dich bis in weite Distanz zu bewegen, ohne zu würfeln.</p>",
+            "actions": {
+                "4yQ56hSL5LBkzrV6": {
+                    "name": "Hoffnung einsetzen",
+                    "description": "<p><strong>Setze 1 Hoffnung ein</strong>, um dich bis in weite Distanz zu bewegen, ohne zu würfeln.</p>"
+                }
+            }
+        },
+        "kQWWx9P3fCyGSVOI": {
+            "name": "Aquatisch",
+            "description": "<p>Du kannst unter Wasser atmen und dich ungehindert bewegen.</p>"
+        },
+        "nDQZdIF2epKlhauX": {
+            "name": "Harte Schale",
+            "description": "<p>Dein hartes Äußeres verleiht dir Resistenz gegen physischen Schaden. Zusätzlich darfst du <strong>1 Rüstungsfeld markieren</strong>, um dich in deinen Panzer zurückzuziehen. Solange du dich in deinem Panzer befindest, wird jeder physische Schaden um die Höhe deines Rüstungswertes reduziert (nachdem eine eventuelle Resistenz angewendet wurde), aber du kannst keine anderen Aktionen ausführen, ohne diese Form zu verlassen.</p>",
+            "actions": {
+                "15XSCpCAZ2JLspmN": {
+                    "name": "In den Panzer zurückziehen",
+                    "description": "<p><strong>Markiere 1 Rüstungsfeld</strong>, um dich in deinen Panzer zurückzuziehen. Solange du dich in deinem Panzer befindest, wird jeder physische Schaden um die Höhe deines Rüstungswertes reduziert (nachdem eine eventuelle Resistenz angewendet wurde), aber du kannst keine anderen Aktionen ausführen, ohne diese Form zu verlassen.</p>"
+                }
+            },
+            "effects": {
+                "XFmEC0kDQJNrGbtr": {
+                    "name": "Harte Schale",
+                    "description": "<p>Dein hartes Äußeres verleiht dir Resistenz gegen physischen Schaden.</p>"
+                },
+                "OY3lEB3vuDKNLzxv": {
+                    "name": "In den Panzer zurückgezogen",
+                    "description": "<p>Solange du dich in deinem Panzer befindest, wird jeder physische Schaden um die Höhe deines Rüstungswertes reduziert (nachdem eine eventuelle Resistenz angewendet wurde), aber du kannst keine anderen Aktionen ausführen, ohne diese Form zu verlassen.</p>",
+                    "system": {
+                        "changes": {
+                            "0": {
+                                "value": {
+                                    "label": "Harte Schale"
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        },
+        "FNKQlWQcArSorMPK": {
+            "name": "Vogelperspektive",
+            "description": "<p>Du kannst fliegen. Einmal pro Rast kannst du, während du dich in der Luft befindest, der Spielleitung eine Frage über die Szenerie unter dir stellen, ohne würfeln zu müssen. Beim ersten Mal, wenn ein Charakter aufgrund dieser Informationen eine Aktion ausführt, erhält er einen Vorteil für den Wurf.</p>",
+            "actions": {
+                "JRCE5826Yhh09aaI": {
+                    "name": "Frage stellen",
+                    "description": "<p>Einmal pro Rast kannst du, während du dich in der Luft befindest, der Spielleitung eine Frage über die Szenerie unter dir stellen, ohne würfeln zu müssen. Beim ersten Mal, wenn ein Charakter aufgrund dieser Informationen eine Aktion ausführt, erhält er einen Vorteil für den Wurf.</p>"
+                }
+            }
+        },
+        "jp5KpPRBFBOIs46Q": {
+            "name": "Kanonenkugel",
+            "description": "<p><strong>Markiere 1 Stress</strong>, um dich von einer verbündeten Person auf einen gegnerischen Charakter werfen oder katapultieren zu lassen. Dazu würfelt die verbündete Person einen Angriffswurf mit Agilität oder Stärke (nach Wahl der Person) gegen ein Ziel innerhalb kurzer Distanz. Bei einem Erfolg erleidet das Ziel <strong>W12+2</strong> physischen Schaden, abhängig von der Übung der werfenden Person. Du kannst <strong>1 Hoffnung einsetzen</strong>, um noch ein weiteres gegnerisches Ziel innerhalb sehr kurzer Distanz des ersten zu treffen. Das zweite Ziel erleidet halb so viel Schaden wie das erste Ziel.</p>",
+            "actions": {
+                "5Vxm8LyBHE1GYbsv": {
+                    "name": "Kanonenkugel",
+                    "description": "<p><strong>Markiere 1 Stress</strong>, um dich von einer verbündeten Person auf einen gegnerischen Charakter werfen oder katapultieren zu lassen. Dazu würfelt die verbündete Person einen Angriffswurf mit Agilität oder Stärke (nach Wahl der Person) gegen ein Ziel innerhalb kurzer Distanz. Bei einem Erfolg erleidet das Ziel <strong>W12+2</strong> physischen Schaden, abhängig von der Übung der werfenden Person.</p>"
+                },
+                "QCQzArBrajYi2D2I": {
+                    "name": "Hoffnung einsetzen",
+                    "description": "<p>Du kannst <strong>1 Hoffnung einsetzen</strong>, um noch ein weiteres gegnerisches Ziel innerhalb sehr kurzer Distanz des ersten zu treffen. Das zweite Ziel erleidet halb so viel Schaden wie das erste Ziel.</p>"
+                }
+            }
+        },
+        "EVOJTskJYf4rpuga": {
+            "name": "Reittier",
+            "description": "<p>Du kannst bis zu zwei freiwillige Verbündete tragen, wenn du dich bewegst.</p>"
+        },
+        "KAl5lxAaEfu21ukQ": {
+            "name": "Reittier",
+            "description": "<p>Du kannst bis zu vier freiwillige Verbündete tragen, wenn du dich bewegst.</p>"
+        },
+        "TME5cvuTk0TW3yiJ": {
+            "name": "Reittier",
+            "description": "<p>Du kannst bis zu drei freiwillige Verbündete tragen, wenn du dich bewegst.</p>"
+        },
+        "jhWSC5bNZyYUAA5Q": {
+            "name": "Treue Seele",
+            "description": "<p>Wenn du eine verbündete Person unterstützt, darfst du einen <strong>W8</strong> als Vorteilswürfel werfen.</p>"
+        },
+        "QQtQ77tos8ijTHag": {
+            "name": "Tödlicher Sturzflug",
+            "description": "<p>Du kannst fliegen und dich als Teil deiner Aktion bis in weite Distanz bewegen. Wenn du dich in gerader Linie aus mindestens kurzer Distanz in unmittelbare Distanz zu einem Ziel bewegst und es in der gleichen Aktion angreifst, darfst du alle Schadenswürfel, die ein niedrigeres Ergebnis anzeigen als deine Übung, noch einmal würfeln.</p>"
+        },
+        "DfBXO8jTchwFG8dZ": {
+            "name": "Niederwalzen",
+            "description": "<p><strong>Setze 1 Hoffnung ein</strong>, um dich in gerader Linie bis in weite Distanz zu bewegen und einen Angriff gegen alle Ziele innerhalb unmittelbarer Distanz zu deiner Bewegungslinie auszuführen. Ziele, gegen die du erfolgreich bist, erleiden <strong>W8+10</strong> physischen Schaden, abhängig von deiner Übung, und sind vorübergehend <em>Verwundbar</em>.</p>",
+            "actions": {
+                "5SXMT39vrZoK7GBM": {
+                    "name": "Angriff",
+                    "description": "<p>Setze 1 Hoffnung ein, um dich in gerader Linie bis in weite Distanz zu bewegen und einen Angriff gegen alle Ziele innerhalb unmittelbarer Distanz zu deiner Bewegungslinie auszuführen. Ziele, gegen die du erfolgreich bist, erleiden W8+10 physischen Schaden, abhängig von deiner Übung, und sind vorübergehend Verwundbar.</p>",
+                    "areas": {
+                        "0": {
+                            "name": "Niederwalzen"
+                        }
+                    }
+                }
+            },
+            "effects": {
+                "FXdFgEgqVl5gIWJS": {
+                    "name": "Niedergewalzt"
+                }
+            }
+        },
+        "HJbQcKWcFZ9NoFxs": {
+            "name": "Verheerender Angriff",
+            "description": "<p>Wenn du einem Ziel innerhalb unmittelbarer Distanz Schweren Schaden zufügst, kannst du <strong>1 Stress markieren</strong>, um es zu zwingen, 1 weiteren TP zu markieren.</p>",
+            "actions": {
+                "EvdZLuP0wunF5cmq": {
+                    "name": "Stress markieren"
+                }
+            }
+        },
+        "a7Qvmm14nx9BCysA": {
+            "name": "Fluchtreflex",
+            "description": "<p>Wenn ein Angriffswurf gegen dich erfolgreich wäre, darfst du <strong>1 Stress markieren</strong> und <strong>1W4</strong> würfeln. Addiere das Ergebnis zu deinem Ausweichen gegen diesen Angriff.</p>",
+            "actions": {
+                "9lvrqQKTEB3NRwvM": {
+                    "name": "Stress markieren"
+                }
+            }
+        },
+        "QC0K4S4x3cV3pCrW": {
+            "name": "Weiterentwickelt",
+            "description": "<p>Wähle eine Bestiengestalt-Option aus Rang 1 und werde zu einer größeren, mächtigeren Version dieser Kreatur. Während du die Gestalt angenommen hast, besitzt du alle Attribute und Merkmale der Originalgestalt und zusätzlich die folgenden Boni:</p><ul><li><p>+6 auf Schadenswürfe</p></li><li><p>+1 auf das von dieser Gestalt verwendete Attribut</p></li><li><p>+2 auf Ausweichen</p></li></ul>"
+        },
+        "ppYPgFSyFr6QAETU": {
+            "name": "Weiterentwickelt",
+            "description": "<p>Wähle eine Bestiengestalt-Option aus Rang 1 oder 2 und werde zu einer größeren, mächtigeren Version dieser Kreatur. Während du die Gestalt angenommen hast, besitzt du alle Attribute und Merkmale der Originalgestalt und zusätzlich die folgenden Boni:</p><ul><li><p>+9 auf Schadenswürfe</p></li><li><p>+2 auf das von dieser Gestalt verwendete Attribut</p></li><li><p>+3 auf Ausweichen</p></li><li><p>Dein Schadenswürfel erhöht sich um eine Größe (W6 wird W8, W8 wird W10 usw.)</p></li></ul>"
+        },
+        "GhHsSHOa509cwCvr": {
+            "name": "Geschwind",
+            "description": "<p><strong>Setze 1 Hoffnung ein</strong>, um dich bis in weite Distanz zu bewegen, ohne zu würfeln.</p>",
+            "actions": {
+                "pn5p2ocVvVPzDyAX": {
+                    "name": "Bewegen"
+                }
+            }
+        },
+        "QFg1hNCEoKVDd9Zo": {
+            "name": "Zerbrechlich",
+            "description": "<p>Wenn du Mittleren oder Schweren Schaden erleidest, verwandelst du dich zurück.</p>"
+        },
+        "8u0HkK3WgtU9lWYs": {
+            "name": "Zu Boden reißen",
+            "description": "<p>Wenn du bei einem Angriff gegen ein Ziel in unmittelbarer Distanz erfolgreich bist, darfst du <strong>1 Stress markieren</strong>, um das Ziel vorübergehend <em>Verwundbar</em> zu machen.</p>",
+            "actions": {
+                "p8DESOMGA6dLwEMz": {
+                    "name": "Stress markieren"
+                }
+            },
+            "effects": {
+                "2kKkV9zhfvqA2vlt": {
+                    "name": "Zu Boden reißen"
+                }
+            }
+        },
+        "xVgmXhj2YgeqS1KK": {
+            "name": "Hohle Knochen",
+            "description": "<p>Du erhältst einen Malus von –2 auf deine Schadensschwellen.</p>",
+            "effects": {
+                "RM8wHu5GIF6zfF7V": {
+                    "name": "Hohle Knochen",
+                    "description": "<p>Du erhältst einen Malus von –2 auf deine Schadensschwellen.</p>"
+                }
+            }
+        },
+        "iT32YnMZVl0RjBMm": {
+            "name": "Hybridmerkmale",
+            "description": "<p>Um dich in diese Gestalt zu verwandeln, musst du <strong>1 Stress zusätzlich markieren</strong>. Wähle zwei Bestiengestalt-Optionen aus den Rängen 1–2. Wähle aus diesen Optionen insgesamt vier Vorteile und zwei Merkmale.</p>"
+        },
+        "oY1nxZ5s4xZPCxU7": {
+            "name": "Hybridmerkmale",
+            "description": "<p>Um dich in diese Gestalt zu verwandeln, musst du <strong>2 Stress zusätzlich markieren</strong>. Wähle drei Bestiengestalt-Optionen aus den Rängen 1–3. Wähle aus diesen Optionen insgesamt fünf Vorteile und drei Merkmale.</p>"
+        },
+        "9QkZSeuEKgXtlpHc": {
+            "name": "Riesenschritt",
+            "description": "<p>Du kannst dich bis in weite Distanz bewegen, ohne zu würfeln. Dank deiner Größe kannst du raues Gelände ignorieren (Entscheidung der Spielleitung).</p>"
+        },
+        "tGDdEH40wyOCsFmH": {
+            "name": "Meeresherrschaft",
+            "description": "<p>Du kannst unter Wasser atmen und dich ungehindert bewegen. Wenn du gegen ein Ziel in unmittelbarer Distanz einen erfolgreichen Angriff ausführst, darfst du es vorübergehend <em>Festsetzen</em>.</p>",
+            "actions": {
+                "ge2koBRj4snhIzDA": {
+                    "name": "Festsetzen",
+                    "description": "<p>Wenn du gegen ein Ziel in unmittelbarer Distanz einen erfolgreichen Angriff ausführst, darfst du es vorübergehend <em>Festsetzen</em>.</p>"
+                }
+            },
+            "effects": {
+                "6GBczj8REkDmgX2Q": {
+                    "name": "Meeresherrschaft"
+                }
+            }
+        },
+        "d3q8lfeiEMyTjusT": {
+            "name": "Rudeljagd",
+            "description": "<p>Wenn dir ein Angriff gegen das gleiche Ziel gelingt wie einer verbündeten Person, die direkt vor dir agiert, füge <strong>1W8</strong> zu deinem Schadenswurf hinzu.</p>"
+        },
+        "StabkQ3BzWRZa8Tz": {
+            "name": "Panzerhaut",
+            "description": "<p>Du erhältst einen Bonus von +3 auf deine Schadensschwellen.</p>",
+            "effects": {
+                "hs9vWE92QQQx15ET": {
+                    "name": "Panzerhaut",
+                    "description": "<p>Du erhältst einen Bonus von +3 auf deine Schadensschwellen.</p>"
+                }
+            }
+        },
+        "8upqfcZvi7b5hRLE": {
+            "name": "Umrennen",
+            "description": "<p>Wenn du auf einem Schadenswürfel eine 1 würfelst, kannst du einen W10 werfen und dessen Ergebnis zum Schadenswurf hinzuaddieren. Außerdem kannst du vor einem Angriffswurf <strong>1 Stress markieren</strong>, um für diesen Angriff einen Bonus von +1 auf deine Übung zu erhalten.</p>",
+            "actions": {
+                "N7IoOHpqcvcJNsJQ": {
+                    "name": "Stress markieren",
+                    "description": "<p>Du kannst vor einem Angriffswurf 1 Stress markieren, um für diesen Angriff einen Bonus von +1 auf deine Übung zu erhalten.</p>"
+                }
+            },
+            "effects": {
+                "A7l4JEBC1FFQajsN": {
+                    "name": "Umrennen",
+                    "description": "<p>Du kannst vor einem Angriffswurf 1 Stress markieren, um für diesen Angriff einen Bonus von +1 auf deine Übung zu erhalten.</p>"
+                }
+            }
+        },
+        "Ky3rZD3sJMXYZOBC": {
+            "name": "Schnappen",
+            "description": "<p>Wenn du bei einem Angriff gegen ein Ziel in unmittelbarer Distanz erfolgreich bist, darfst du <strong>1 Hoffnung einsetzen</strong>, um das Ziel mit deinem Maul gepackt zu halten, wodurch es vorübergehend <em>Festgesetzt</em> und <em>Verwundbar</em> wird.</p>",
+            "actions": {
+                "ib94yYJ1HA0dm0VC": {
+                    "name": "Hoffnung einsetzen"
+                }
+            },
+            "effects": {
+                "y3EsJuInxE7juNXT": {
+                    "name": "Schnappen"
+                }
+            }
+        },
+        "0ey4kM9ssj2otHvb": {
+            "name": "Sprungangriff",
+            "description": "<p><strong>Markiere 1 Stress</strong>, um dich bis in unmittelbare Distanz eines Zieles zu bewegen, und führe einen Angriffswurf gegen es aus. Bei einem Erfolg erhältst du für diesen Angriff einen Bonus von +2 auf deine Übung und das Ziel muss 1 Stress markieren.</p>",
+            "actions": {
+                "9H8KTVtqnSlEGoZ1": {
+                    "name": "Stress markieren"
+                }
+            },
+            "effects": {
+                "BuKQ4yMAFebxj83k": {
+                    "name": "Sprungangriff",
+                    "description": "<p>Du erhältst für diesen Angriff einen Bonus von +2 auf deine Übung und das Ziel muss 1 Stress markieren.</p>"
+                }
+            }
+        },
+        "ZYbdXaWVj2zdcmaK": {
+            "name": "Dickes Fell",
+            "description": "<p>Du erhältst einen Bonus von +2 auf deine Schadensschwellen.</p>",
+            "effects": {
+                "ZoUJy8EOm9mVXuAw": {
+                    "name": "Dickes Fell",
+                    "description": "<p>Du erhältst einen Bonus von +2 auf deine Schadensschwellen.</p>"
+                }
+            }
+        },
+        "A0lgd6eVEfX6oqSB": {
+            "name": "Niedertrampeln",
+            "description": "<p><strong>Markiere 1 Stress</strong>, um dich in gerader Linie bis in kurze Distanz zu bewegen und einen Angriff gegen alle Ziele innerhalb unmittelbarer Distanz zu deiner Bewegungslinie zu führen. Ziele, die du erfolgreich angreifst, erleiden <strong>W8+1</strong> physischen Schaden, abhängig von deiner Übung, und sind vorübergehend <em>Verwundbar</em>.</p>",
+            "actions": {
+                "YCOTIv9IVEKpumbJ": {
+                    "name": "Angriff",
+                    "description": "<p><strong>Markiere 1 Stress</strong>, um dich in gerader Linie bis in kurze Distanz zu bewegen und einen Angriff gegen alle Ziele innerhalb unmittelbarer Distanz zu deiner Bewegungslinie zu führen. Ziele, die du erfolgreich angreifst, erleiden W8+1 physischen Schaden, abhängig von deiner Übung, und sind vorübergehend <em>Verwundbar</em>.</p>",
+                    "areas": {
+                        "0": {
+                            "name": "Niedertrampeln"
+                        }
+                    }
+                }
+            },
+            "effects": {
+                "LkekG4IngVW9rFjI": {
+                    "name": "Niedergetrampelt"
+                }
+            }
+        },
+        "ODudjX88Te4vDP57": {
+            "name": "Nicht zu bremsen",
+            "description": "<p>Du erhältst einen Bonus von +2 auf alle deine Schadensschwellen.</p>",
+            "effects": {
+                "wVoUVQJ2Ik7CiUuV": {
+                    "name": "Nicht zu bremsen",
+                    "description": "<p>Du erhältst einen Bonus von +2 auf alle deine Schadensschwellen.</p>"
+                }
+            }
+        },
+        "vEAQ4cfsoPmOv2Gg": {
+            "name": "Zäh",
+            "description": "<p>Wenn du ein Rüstungsfeld markieren müsstest, würfle einen <strong>W6</strong>. Bei einer 5 oder 6 sinkt die Schwere des Schadens um eine Schwelle, ohne dass du ein Rüstungsfeld markierst.</p>",
+            "actions": {
+                "hiGZCQpdTVqE5W4B": {
+                    "name": "W6 würfeln"
+                }
+            }
+        },
+        "2KlTnfzO03vneVS8": {
+            "name": "Giftiger Biss",
+            "description": "<p>Wenn du bei einem Angriff gegen ein Ziel in unmittelbarer Distanz erfolgreich bist, wird dieses Ziel vorübergehend Vergiftet. Ein Vergiftetes Lebewesen erleidet jedes Mal <strong>1W10</strong> direkten physischen Schaden, wenn es eine Aktion ausführt.</p>",
+            "actions": {
+                "eow90DYK6cUWOk7g": {
+                    "name": "Vergiften"
+                }
+            },
+            "effects": {
+                "TTyAKKoUCoYXSMs4": {
+                    "name": "Vergiftet",
+                    "description": "<p>Ein Vergiftetes Lebewesen erleidet jedes Mal <strong>1W10</strong> direkten physischen Schaden, wenn es eine Aktion ausführt.</p>"
+                }
+            }
+        },
+        "uW3853pViM9VAfHb": {
+            "name": "Giftangriff",
+            "description": "<p>Führe einen Angriff gegen eine beliebige Anzahl an Zielen innerhalb sehr kurzer Distanz aus. Bei einem Erfolg ist ein Ziel vorübergehend Vergiftet. Ein Vergiftetes Lebewesen erleidet jedes Mal, wenn es eine Aktion ausführt, <strong>1W10</strong> direkten physischen Schaden.</p>",
+            "actions": {
+                "igRoXxgaTT9tBQS7": {
+                    "name": "Angriff"
+                }
+            },
+            "effects": {
+                "1iQPj96LqUNkRaxE": {
+                    "name": "Vergiftet",
+                    "description": "<p>Ein Vergiftetes Lebewesen erleidet jedes Mal, wenn es eine Aktion ausführt, <strong>1W10</strong> direkten physischen Schaden.</p>"
+                }
+            }
+        },
+        "jYUBi7yLHap5ljpa": {
+            "name": "Zerfleischen",
+            "description": "<p>Wenn du bei einem Angriff gegen ein Ziel erfolgreich bist, darfst du <strong>1 Hoffnung einsetzen</strong>, um es vorübergehend Verwundbar zu machen und für diesen Angriff einen Bonus von +1 auf deine Übung zu erhalten.</p>",
+            "effects": {
+                "MIAh9XNwDXGDktCm": {
+                    "name": "Zerfleischt"
+                }
+            }
+        },
+        "cTlqpQZPy5TvdDAT": {
+            "name": "Warnendes Zischeln",
+            "description": "<p><strong>Markiere 1 Stress</strong>, um beliebig viele Ziele innerhalb unmittelbarer Distanz zu veranlassen, bis in sehr kurze Distanz zurückzuweichen.</p>",
+            "actions": {
+                "D9YmUP1aeiCzNxcC": {
+                    "name": "Stress markieren"
+                }
+            }
+        },
+        "D73fS1iM4SZPFimu": {
+            "name": "Netzbau",
+            "description": "<p>Du kannst ein kräftiges Netzmaterial erzeugen, das sich auf vielfältige Weise einsetzen lässt. Das Netz ist stabil genug, um ein Lebewesen zu tragen. Du kannst ein Ziel innerhalb kurzer Distanz vorübergehend <em>Festsetzen</em>, wenn dir ein Wurf auf Geschick gelingt.</p>",
+            "actions": {
+                "vRU6xutkp3VYxZ0i": {
+                    "name": "Festsetzen",
+                    "description": "<p>Du kannst ein Ziel innerhalb kurzer Distanz vorübergehend <em>Festsetzen</em>, wenn dir ein Wurf auf Geschick gelingt.</p>"
+                }
+            },
+            "effects": {
+                "cBJueH89gNvvDKfQ": {
+                    "name": "Netzbau"
+                }
+            }
+        }
+    }
 }

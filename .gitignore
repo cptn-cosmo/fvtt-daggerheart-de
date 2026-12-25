@@ -1,0 +1,6 @@
+# Copyrighted source PDFs, never commit
+SRC/
+*.pdf
+node_modules/
+*.zip
+todo.json

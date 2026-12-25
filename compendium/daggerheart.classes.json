@@ -1,45 +1,692 @@
 {
-	"label": "Klassen",
-	"folders": {
-		"Class Features": "Klassenmerkmale",
-		"Class Items": "Klassenobjekte",
-		"Seraph": "Seraph",
-		"Bard": "Barde",
-		"Druid": "Druide",
-		"Guardian": "Wächter",
-		"Ranger": "Waldläufer",
-		"Rogue": "Schurke",
-		"Warrior": "Krieger",
-		"Wizard": "Magier",
-		"Sorcerer": "Beschwörer"
-	},
-	"entries": {
-		"Seraph": {
-			"name": "Seraph"
-		},
-		"Bard": {
-			"name": "Barde"
-		},
-		"Druid": {
-			"name": "Druide"
-		},
-		"Guardian": {
-			"name": "Wächter"
-		},
-		"Ranger": {
-			"name": "Waldläufer"
-		},
-		"Rogue": {
-			"name": "Schurke"
-		},
-		"Warrior": {
-			"name": "Krieger"
-		},
-		"Wizard": {
-			"name": "Magier"
-		},
-		"Sorcerer": {
-			"name": "Beschwörer"
-		}
-	}
+    "label": "Klassen",
+    "folders": {
+        "Assassin": "Assassine*in",
+        "Bard": "Barde*in",
+        "Brawler": "Faustkämpfer*in",
+        "Class Features": "Klassenfähigkeiten",
+        "Class Items": "Klassengegenstände",
+        "Druid": "Druide*in",
+        "Guardian": "Wächter*in",
+        "Ranger": "Waldläufer*in",
+        "Rogue": "Schurke*in",
+        "Seraph": "Seraph",
+        "Sorcerer": "Zauberer*in",
+        "Standard Take": "Standardausrüstung",
+        "Warlock": "Hexenmeister*in",
+        "Warrior": "Krieger*in",
+        "Witch": "Hexe*r",
+        "Wizard": "Magier*in"
+    },
+    "mapping": {
+        "name": "name",
+        "description": "system.description",
+        "gmNotes": "system.gmNotes",
+        "examples": "system.examples",
+        "questions": "system.questions",
+        "attack": "system.attack.name",
+        "backgroundQuestions": {
+            "path": "system.backgroundQuestions",
+            "converter": "daggerheartDe"
+        },
+        "connections": {
+            "path": "system.connections",
+            "converter": "daggerheartDe"
+        },
+        "advantageOn": {
+            "path": "system.advantageOn",
+            "converter": "daggerheartDe"
+        },
+        "actions": {
+            "path": "system.actions",
+            "converter": "daggerheartDe"
+        },
+        "effects": {
+            "path": "effects",
+            "converter": "daggerheartDe"
+        }
+    },
+    "entries": {
+        "0EFzupppM47Bl6Yw": {
+            "name": "Assassine*in",
+            "description": "<p>Als Assassin*in verbindest du Expertise in der Heimlichkeit mit der Herrschaft über den Tod und versetzt Unachtsamen mit tödlicher Genauigkeit vernichtende Stöße.</p>",
+            "backgroundQuestions": {
+                "0": "Du hast einmal eine Person getötet, die dir nahestand. Was ist geschehen und wie hat es dich verändert?",
+                "1": "Welche Organisation hat dich in der Kunst des Tötens ausgebildet und wie wurdest du ein Mitglied?",
+                "2": "In deiner gesamten Laufbahn ist dir ein Ziel immer wieder entkommen. Um wen handelt es sich und wie ist dir diese Person durch die Finger geschlüpft?"
+            },
+            "connections": {
+                "0": "Ich habe jemanden für dich getötet. Wer war es?",
+                "1": "Wie hast du mich gerettet, als ich an der Schwelle des Todes stand? Was habe ich dir als Gegenleistung versprochen?",
+                "2": "Welches Geheimnis über mich habe ich dir verraten und wie hat es deine Sicht auf mich verändert?"
+            }
+        },
+        "vegl3bFOq3pcFTWT": {
+            "name": "Barde*in",
+            "description": "<p>Als Bard*in weißt du, wie du Leute zum Reden bringst, die Aufmerksamkeit auf dich ziehst und mit Worten oder Musik die Welt um dich herum beeinflusst.</p>",
+            "backgroundQuestions": {
+                "0": "Wer in deiner Gemeinschaft hat dich so viel Selbstvertrauen gelehrt?",
+                "1": "Du warst einmal verliebt – in wen, und wie hat die Person dir wehgetan?",
+                "2": "Es gibt jemanden aus deinem Berufsfeld, zu der*dem du immer aufgesehen hast. Um wen handelt es sich, und wieso ist sie*er dein Vorbild?"
+            },
+            "connections": {
+                "0": "Wodurch hast du bemerkt, dass wir sehr eng befreundet sein werden?",
+                "1": "Welche meiner Angewohnheiten nervt dich?",
+                "2": "Warum suchst du nachts Trost bei mir?"
+            }
+        },
+        "0Qw2heB75eXNV4SM": {
+            "name": "Faustkämpfer*in",
+            "description": "<p>Als Faustkämpfer*in hast du deinen Körper zu einer tödlichen Waffe geformt, mit der du mächtige Schläge austeilst, die deine Feinde einschüchtern.</p>",
+            "backgroundQuestions": {
+                "0": "Wo hast du in deinen prägenden Jahren Zeit verbracht und dabei direkt oder indirekt deinen heutigen Kampfstil erlernt?",
+                "1": "Welche Organisation hat geschworen, dich bei der ersten Begegnung zu töten, und womit hast du ihren Zorn auf dich gezogen?",
+                "2": "Gegen wen hast du kürzlich einen Kampf verloren und sehnst dich verzweifelt nach einer Revanche?"
+            },
+            "connections": {
+                "0": "Wovor haben wir beide Angst?",
+                "1": "Wofür verlasse ich mich auf unseren Reisen auf dich? Wie stehst du dazu?",
+                "2": "Ich habe dir noch immer nicht verziehen, was du einmal zu mir gesagt hast. Was war es und warum hast du es gesagt?"
+            }
+        },
+        "ZNwUTCyGCEcidZFv": {
+            "name": "Druide*in",
+            "description": "<p>Als Druid*in bist du eine Naturgewalt, die das Gleichgewicht von Leben und Tod bewahrt, indem sie die Wildnis selbst durch sich hindurchströmen lässt.</p>",
+            "backgroundQuestions": {
+                "0": "Wieso waren die Natur und ihre Geschöpfe so wichtig für die Gemeinschaft, in der du aufgewachsen bist?",
+                "1": "Was war das erste wilde Tier, zu dem du eine Bindung entwickelt hast? Weshalb endete die Bindung?",
+                "2": "Wer ist auf der Jagd nach dir? Was will die Person oder Gruppe von dir?"
+            },
+            "connections": {
+                "0": "Was hast du mir anvertraut, weswegen ich mich immer wieder für dich in Gefahr begebe?",
+                "1": "An welches Tier erinnerst du mich?",
+                "2": "Welchen liebevollen Spitznamen hast du mir gegeben?"
+            }
+        },
+        "nRAyoC0fOzXPDa4z": {
+            "name": "Wächter*in",
+            "description": "<p>Als Wächter*in stürzt du dich in die Gefahr, um deine Gruppe zu beschützen, und wachst über alle, die ohne dich vielleicht nicht überleben würden.</p>",
+            "backgroundQuestions": {
+                "0": "Wen aus deiner Gemeinschaft konntest du nicht beschützen und wieso denkst du immer noch an diese Person?",
+                "1": "Du hast den Auftrag, etwas Wichtiges zu beschützen und es an einen gefährlichen Ort zu bringen. Um was handelt es sich und wo muss es hin?",
+                "2": "Du empfindest eine Eigenschaft von dir als Schwäche. Welche ist es und wie hat dich das geprägt?"
+            },
+            "connections": {
+                "0": "Wie habe ich dir das Leben gerettet, als wir uns das erste Mal begegnet sind?",
+                "1": "Welchen kleinen Gegenstand, den ich immer bei mir habe, hast du mir geschenkt?",
+                "2": "Welche Lüge hast du mir über dich erzählt, die ich absolut glaube?"
+            }
+        },
+        "BTyfve69LKqoOi9S": {
+            "name": "Waldläufer*in",
+            "description": "<p>Als Waldläufer*in machen dich deine scharfen Augen und deine anmutige Schnelligkeit unverzichtbar, wenn es darum geht, Feinde aufzuspüren und sich in der Wildnis zurechtzufinden.</p>",
+            "backgroundQuestions": {
+                "0": "Eine schreckliche Kreatur richtete Schaden in deiner Gemeinschaft an und du hast geschworen, sie zu jagen. Um welche Kreatur handelt es sich und welche besondere Spur oder welches Zeichen lässt sie zurück?",
+                "1": "Du wärst selbst fast gestorben, als du zum ersten Mal eine Beute erlegt hast. Worum handelte es sich und wie hat dich dieses Ereignis dauerhaft verändert?",
+                "2": "Du hast schon viele gefährliche Gegenden bereist, aber was ist der eine Ort, den du niemals aufsuchen willst?"
+            },
+            "connections": {
+                "0": "Welchen spaßigen Wettstreit führen wir miteinander?",
+                "1": "Warum verhältst du dich anders, wenn wir beide allein sind?",
+                "2": "Du hast mich gebeten, eine bestimmte Gefahr im Auge zu behalten. Worum handelt es sich und wieso macht sie dir Sorgen?"
+            }
+        },
+        "CvHlkHZfpMiCz5uT": {
+            "name": "Schurke*in",
+            "description": "<p>Als Schurk*in hast du Erfahrung darin, mit deiner Klinge ebenso wie mit deinem Verstand zu kämpfen, und ziehst es vor, dich schnell zu bewegen und leise zuzuschlagen.</p>",
+            "backgroundQuestions": {
+                "0": "Wobei hat man dich erwischt, was zu deinem Ausschluss aus deiner ursprünglichen Gemeinschaft führte?",
+                "1": "Du hast früher ein völlig anderes Leben geführt, hast aber versucht, dieses hinter dir zu lassen. Wer aus deiner Vergangenheit ist immer noch hinter dir her?",
+                "2": "Von wem aus deiner Vergangenheit war der Abschied am schmerzhaftesten?"
+            },
+            "connections": {
+                "0": "Wozu habe ich dich neulich überredet, das uns beide in Schwierigkeiten brachte?",
+                "1": "Was habe ich über deine Vergangenheit herausgefunden, das ich vor den anderen geheim halte?",
+                "2": "Wen aus meiner Vergangenheit kennst du, und wie beeinflusst das deine Haltung mir gegenüber?"
+            }
+        },
+        "5ZnlJ5bEoyOTkUJv": {
+            "name": "Seraph",
+            "description": "<p>Als Seraph hast du einer Gottheit einen Eid geleistet, die dir hilft, heilige arkane Macht zu kanalisieren, um deine Gruppe auf den Beinen zu halten.</p>",
+            "backgroundQuestions": {
+                "0": "Welcher Gottheit hast du dich verschrieben? Welches Wunder hat sie für dich herbeigeführt, als du völlig verzweifelt warst?",
+                "1": "Wie hat sich dein Erscheinungsbild verändert, nachdem du deinen Eid geleistet hast?",
+                "2": "Auf welche seltsame oder besondere Art und Weise kommunizierst du mit deiner Gottheit?"
+            },
+            "connections": {
+                "0": "Welches Versprechen hast du mir abgenommen, für den Fall, dass du auf dem Schlachtfeld sterben solltest?",
+                "1": "Warum stellst du mir so viele Fragen über meine Gottheit?",
+                "2": "Ich sollte dir schwören, ein Mitglied aus unserer Gruppe mehr als alle anderen zu schützen, mehr noch als dich selbst. Wer ist es und wieso?"
+            }
+        },
+        "DchOzHcWIJE9FKcR": {
+            "name": "Zauberer*in",
+            "description": "<p>Als Zauber*in wurdest du mit angeborener magischer Kraft geboren und hast gelernt, diese Kraft zu nutzen, um zu bekommen, was du willst.</p>",
+            "backgroundQuestions": {
+                "0": "Was hast du getan, das zur Folge hatte, dass deine Gemeinschaft dir gegenüber wachsam ist?",
+                "1": "Wer hat dir beigebracht, deine ungebändigte Magie zu kontrollieren, und wieso kann dich diese Person nicht mehr anleiten?",
+                "2": "Du hast eine tiefsitzende Angst, die du vor allen geheim hältst. Worum handelt es sich und wieso löst es Angst in dir aus?"
+            },
+            "connections": {
+                "0": "Warum vertraust du mir so sehr?",
+                "1": "Was habe ich getan, dass du mir mit Vorsicht begegnest?",
+                "2": "Warum verheimlichen wir unsere gemeinsame Vergangenheit?"
+            }
+        },
+        "cgq9QzytVs6uyaBW": {
+            "name": "Hexenmeister*in",
+            "description": "<p>Als Hexenmeister*in hast du dein Leben im Austausch gegen außergewöhnliche Macht einem*einer jenseitigen Patron*in verschrieben.</p>",
+            "backgroundQuestions": {
+                "0": "Wer aus deiner Gemeinschaft hat sich von dir abgewandt, nachdem du den Pakt mit deinem*deiner Patron*in geschlossen hattest?",
+                "1": "Welche verzweifelte Lage hat dich dazu gebracht, dein Leben deinem*deiner Patron*in zu verschreiben?",
+                "2": "Dein*e Patron*in hat dir eine Aufgabe erteilt, die du über alles andere stellen musst. Welche ist es und warum bereitet sie dir Sorgen?"
+            },
+            "connections": {
+                "0": "Warum, glaubst du, vertraue ich dir an, was mein*e Patron*in sagt und tut?",
+                "1": "Unser Verhältnis hat sich verändert, seit du gesehen hast, wie ich meinem*meiner Patron*in Tribut zolle. Was hast du gesehen und wie hat es dich beeinflusst?",
+                "2": "Ich habe einmal etwas sehr Dummes getan, und das hältst du mir bis heute vor. Was war es?"
+            }
+        },
+        "xCUWwJz4WSthvLfy": {
+            "name": "Krieger*in",
+            "description": "<p>Als Krieger*in stürzt du dich ohne Zögern und Vorsicht in den Kampf, denn du weißt, dass du jeden Feind niederstrecken kannst, der sich dir in den Weg stellt.</p>",
+            "backgroundQuestions": {
+                "0": "Wer hat dir das Kämpfen beigebracht und wieso blieb die Person zurück, als du deine Heimat verlassen hast?",
+                "1": "Jemand hat dich vor Jahren im Kampf besiegt und zum Sterben zurückgelassen. Wer war das und wie hat die Person dich verraten?",
+                "2": "Welchen legendären Ort wolltest du schon immer mit eigenen Augen sehen und wieso ist er so besonders für dich?"
+            },
+            "connections": {
+                "0": "Wir kannten uns schon lange bevor unsere Gruppe sich zusammengefunden hat. Woher?",
+                "1": "Bei welcher Alltagsaufgabe abseits des Schlachtfeldes hilfst du mir üblicherweise?",
+                "2": "Ich helfe dir dabei, eine Angst zu überwinden. Welche ist das?"
+            }
+        },
+        "HHAmaNZDicgkill5": {
+            "name": "Hexe*r",
+            "description": "<p>Als Hexe*r nutzt du dein umfassendes Wissen über die magische Kunst, um Zauber zu weben, die deine Verbündeten stärken und deine Feinde verhexen.</p>",
+            "backgroundQuestions": {
+                "0": "Wer aus deiner Gemeinschaft fürchtete deine magische Kunst? Welches Gerücht hat diese Person über dich verbreitet und welche Wahrheit steckte darin?",
+                "1": "Du hast deine Macht einmal genutzt, um jemandem in einer schlimmen Notlage zu helfen. Wer war es und warum kam die Person ausgerechnet zu dir?",
+                "2": "Deine Magie hat einmal eine Tür geöffnet, die besser verschlossen geblieben wäre. Wer oder was befand sich auf der anderen Seite?"
+            },
+            "connections": {
+                "0": "Welches besondere Ritual oder welchen Brauch habe ich dir beigebracht, den wir nun gemeinsam ausüben?",
+                "1": "Ich bin dir einmal im Traum erschienen und habe eine Vision der Zukunft mit dir geteilt. Was habe ich dir gesagt?",
+                "2": "In welchen Angelegenheiten suchst du üblicherweise meinen Rat?"
+            }
+        },
+        "5LwX4m8ziY3F1ZGC": {
+            "name": "Magier*in",
+            "description": "<p>Als Magier*in hast du dich durch das unermüdliche Studium von Zauberbüchern und anderen magischen Hilfsmitteln mit dem Arkanen vertraut gemacht.</p>",
+            "backgroundQuestions": {
+                "0": "Du hast früher eine bestimmte Verantwortung für deine Gemeinschaft übernommen, bei der man auf dich zählte. Welche war das und wie hast du deine Gemeinschaft enttäuscht?",
+                "1": "Du hast dein Leben damit verbracht, ein überaus wichtiges Buch oder Objekt zu suchen. Was ist es und wieso ist es dir so wichtig?",
+                "2": "Du hast einen mächtigen Rivalen. Um welche Person handelt es sich und wieso bist du derart entschlossen, sie zu besiegen?"
+            },
+            "connections": {
+                "0": "Um welchen Gefallen habe ich dich gebeten, bei dem du zweifelst, ihn erfüllen zu können?",
+                "1": "Welches sonderbare Hobby oder welche seltsame Faszination teilen wir?",
+                "2": "Welches Geheimnis über dich selbst hast du nur mir anvertraut?"
+            }
+        },
+        "CHK32dfCTTyuxV1A": {
+            "name": "Arkanes Gespür",
+            "description": "<p>Du kannst die Präsenz magischer Lebewesen und Objekte innerhalb kurzer Distanz spüren.</p>"
+        },
+        "3hNVqD1c0VIw2Nj5": {
+            "name": "Gelegenheitsangriff",
+            "description": "<p>Wenn ein Ziel versucht, sich aus deiner unmittelbaren Distanz herauszubewegen, darfst du einen Reaktionswurf mit einem Attribut deiner Wahl gegen dessen Schwierigkeitsgrad durchführen. Wähle bei einem Erfolg einen der folgenden Effekte, bei einem kritischen Erfolg zwei:</p><ul><li><p>Das Ziel bleibt auf seiner Position stehen.</p></li><li><p>Du verursachst Schaden in Höhe des Schadenswertes deiner Primärwaffe.</p></li><li><p>Du bewegst dich mit dem Ziel.</p></li></ul>",
+            "actions": {
+                "SOuw91PqJqsFJUVO": {
+                    "name": "Reaktionswurf"
+                }
+            }
+        },
+        "P1K0jcnH2RiS6TLd": {
+            "name": "Bestiengestalt",
+            "description": "<p>Du darfst 1 Stress markieren, um dich auf magische Weise in eine Kreatur deines Rangs oder niedriger aus der Bestiengestalt-Liste zu verwandeln. Du darfst dich jederzeit zurückverwandeln. Während du verwandelt bist, kannst du keine Waffen benutzen oder Zauber von Domänenkarten wirken, aber du kannst weiterhin andere Fähigkeiten oder Merkmale nutzen, auf die du Zugriff hast. Zauber, die du vor der Verwandlung gewirkt hast, bleiben aktiv und halten wie gewohnt an, und du kannst normal sprechen und kommunizieren. Zusätzlich erhältst du die Fähigkeiten der Bestiengestalt, addierst deren Ausweichen-Bonus zu deinem eigenen Ausweichen-Wert und nutzt das in ihren Werten angegebene Attribut für deinen Angriff. Während du in Bestiengestalt bist, wird deine Rüstung Teil deines Körpers, und du markierst Rüstungsfelder wie üblich; wenn du dich zurückverwandelst, bleiben diese markierten Rüstungsfelder bestehen. Wenn du deinen letzten TP markierst, verwandelst du dich automatisch zurück.</p>",
+            "actions": {
+                "MN2U7f7ypnQeg1PY": {
+                    "name": "Bestiengestalt"
+                }
+            }
+        },
+        "P02cbN50LIoD662z": {
+            "name": "Pure Macht kanalisieren",
+            "description": "<p>Einmal pro langer Rast kannst du eine Domänenkarte aus deiner Auslage in deine Reserve legen und dich für einen der folgenden Effekte entscheiden:</p><ul><li><p>Erhalte Hoffnung in Höhe der Kartenstufe.</p></li><li><p>Verstärke einen Zauber, der Schaden verursacht, und erhalte einen Bonus auf den Schadenswurf in Höhe der doppelten Kartenstufe.</p></li></ul>",
+            "actions": {
+                "YFmqnbMx540su2Ni": {
+                    "name": "Kanalisieren"
+                }
+            }
+        },
+        "5IT8wYa0m1EFw8Zp": {
+            "name": "Getarnt",
+            "description": "<p>Immer wenn du Versteckt wärst, bist du stattdessen Getarnt. Zusätzlich zu den Vorteilen von Versteckt bleibst du im Zustand Getarnt unsichtbar, solange du stillstehst, selbst wenn sich ein gegnerischer Charakter an einen Ort bewegt, von dem aus er dich normalerweise sehen würde. Nachdem du einen Angriff ausführst oder einen Zug beendest, während du in Sichtlinie eines gegnerischen Charakters bist, giltst du nicht mehr als Getarnt.</p>"
+        },
+        "eoSmuAJmgHUyULtp": {
+            "name": "Kampfausbildung",
+            "description": "<p>Du ignorierst beim Ausrüsten von Waffen deren Führung. Wenn du physischen Schaden verursachst, erhältst du einen Bonus in Höhe deiner Stufe auf deinen Schadenswurf.</p>",
+            "effects": {
+                "Y7sTM0tw0VpgU6pC": {
+                    "name": "Kampfausbildung",
+                    "description": "<p>Du ignorierst beim Ausrüsten von Waffen deren Führung. Wenn du physischen Schaden verursachst, erhältst du einen Bonus in Höhe deiner Stufe auf deinen Schadenswurf.</p>"
+                }
+            }
+        },
+        "LtG3pKzd4gtfLgFJ": {
+            "name": "Kombo-Schlag",
+            "description": "<p>Nachdem du bei einem erfolgreichen Angriff mit einer Waffe mit unmittelbarer Distanz den Schaden ausgewürfelt hast, darfst du <strong>1 Stress markieren</strong>, um einen Kombo-Schlag zu beginnen. Wenn du das tust, wirf deinen Kombowürfel und merke dir das Ergebnis. Wirf den Kombowürfel dann so lange weiter, bis das Ergebnis des letzten Wurfs niedriger ist als das des vorherigen. Bei diesem Angriff verursachst du zusätzlichen Schaden in Höhe der Summe aller geworfenen Kombowürfel. Die Ergebnisse können auf keine Weise verändert werden.</p><p>Dein Kombowürfel ist zu Beginn ein <strong>W4</strong>. Einmal pro Rang darfst du deinen Kombowürfel als Option beim Stufenaufstieg um eine Größe erhöhen.</p>",
+            "actions": {
+                "ZRZ0l8WZQdzg656w": {
+                    "name": "Stress markieren"
+                }
+            }
+        },
+        "koq6qy5n7alp7kcb": {
+            "name": "Zwiesprache",
+            "description": "<p>Einmal pro langer Rast darfst du in einem Moment der Ruhe Zwiesprache mit einem Vorfahren, einer Gottheit, einem Geist oder einem jenseitigen Wesen halten. Stelle dem Wesen eine Frage und wirf dann eine Anzahl von <strong>[[/r d6]]{W6}</strong> in Höhe deines Zauberattributs. Wähle eines der Ergebnisse und lies den Effekt in der folgenden Liste ab.</p><ul><li><p>1–3: Du nimmst einen Geschmack, einen Geruch oder ein Gefühl wahr, das mit der Antwort zu tun hat.</p></li><li><p>4–5: Du hörst Geräusche oder hast eine Vision, die mit der Antwort zu tun haben.</p></li><li><p>6: Du erlebst im Geiste eine Szene, die mit der Antwort zu tun hat, als wärst du selbst dabei gewesen.</p></li></ul>",
+            "actions": {
+                "3KkvH8q9Gq7Rp0mT": {
+                    "name": "Zwiesprache"
+                }
+            }
+        },
+        "lO3Xyd21qYimrWBs": {
+            "name": "Tödliche Entschlossenheit",
+            "description": "<p><strong>Setze 3 Hoffnung ein</strong>, um 2 Stress zu löschen.</p>",
+            "actions": {
+                "Fa4zqtVtWA1abjHL": {
+                    "name": "Hoffnung einsetzen"
+                }
+            }
+        },
+        "6rlxhrRwFaVgq9fe": {
+            "name": "Evolution",
+            "description": "<p><strong>Setze 3 Hoffnung ein</strong>, um dich in eine Bestiengestalt zu verwandeln, ohne Stress zu markieren. Dabei kannst du ein Attribut deiner Wahl um +1 steigern, bis du die Bestiengestalt wieder ablegst.</p>",
+            "actions": {
+                "bj4m9E8ObFT0xDQ4": {
+                    "name": "Bestiengestalt",
+                    "description": "<p>Setze 3 Hoffnung ein, um dich in eine Bestiengestalt zu verwandeln, ohne Stress zu markieren. Dabei kannst du ein Attribut deiner Wahl um +1 steigern, bis du die Bestiengestalt wieder ablegst.</p>"
+                }
+            }
+        },
+        "OGPn7DUJoJwAXh8o": {
+            "name": "Gunst",
+            "description": "<p>Du beginnst mit 3 Gunst. Du kannst einen Auszeit-Zug nutzen, um deinem*deiner Patron*in Tribut zu zollen. Beschreibe, wie du das tust, und erhalte Gunst in Höhe deines Zauberattributs. Zusätzlich darfst du bei einem Aktionswurf, bei dem du einen Erfolg mit Hoffnung erzielst, 1 Gunst statt 1 Hoffnung erhalten.</p>"
+        },
+        "YS1g7YdWwOaS629x": {
+            "name": "Vorderste Front",
+            "description": "<p><strong>Setze 3 Hoffnung ein</strong>, um 2 Rüstungsfelder zu löschen.</p>",
+            "actions": {
+                "pRMSzC9XDSKmmLqT": {
+                    "name": "Hoffnung einsetzen"
+                }
+            }
+        },
+        "D3hK5ub4uuZqjRDR": {
+            "name": "Rein und wieder raus",
+            "description": "<p><strong>Setze 1 Hoffnung ein</strong>, um die SL nach einem schnellen oder unauffälligen Weg in einen Ort hinein oder aus ihm heraus zu fragen, den du sehen kannst. Dein nächster Wurf, mit dem du diese Information nutzt, erhält einen Vorteil.</p>",
+            "actions": {
+                "hJ5WWwwlksMze0iP": {
+                    "name": "Hoffnung einsetzen"
+                }
+            }
+        },
+        "EFgQVcDiADsKxG3T": {
+            "name": "Verhexen",
+            "description": "<p><strong>Markiere 1 Stress</strong>, um ein Ziel innerhalb weiter Distanz vorübergehend zu <em>Verhexen</em>. Solange das Ziel <em>Verhext</em> ist, erhält es einen Malus in Höhe deines Rangs auf seine Schadenswürfe und seinen Schwierigkeitsgrad. Du kannst höchstens so viele Kreaturen gleichzeitig <em>Verhexen</em>, wie es deinem Zauberattribut entspricht.</p>",
+            "actions": {
+                "tkcohPwyQpJ2Qj7G": {
+                    "name": "Verhexen"
+                }
+            },
+            "effects": {
+                "Pl35ZLKEWDU5nlUj": {
+                    "name": "Verhexen",
+                    "description": "<p>Solange das Ziel <em>Verhext</em> ist, erhält es einen Malus in Höhe deines Rangs auf seine Schadenswürfe und seinen Schwierigkeitsgrad.</p>"
+                }
+            }
+        },
+        "2Cyb9ZeuAesf5Sb3": {
+            "name": "Rundumschlag",
+            "description": "<p><strong>Setze 3 Hoffnung ein</strong>, wenn du bei einem Angriffswurf mit einer Waffe einen Erfolg erzielst, um denselben Wurf auf zwei zusätzliche Ziele innerhalb der Distanz des Angriffs anzuwenden.</p>",
+            "actions": {
+                "yhVUna5biFAN0o2Y": {
+                    "name": "Hoffnung einsetzen"
+                }
+            }
+        },
+        "WgUrpNTlX92k0Xs3": {
+            "name": "Ich bin die Waffe",
+            "description": "<p>Deine Angriffe mit bloßen Händen sind so stark wie jede Klinge. Solange du keine anderen aktiven Waffen hast, bist du mit einer Primärwaffe namens „Faustkämpferschlag“ ausgerüstet. Sie verwendet ein Attribut deiner Wahl, hat unmittelbare Distanz und verursacht <strong>W8+W6</strong> physischen Schaden, abhängig von deiner Übung (sowohl der <strong>W8</strong> als auch der <strong>W6</strong> skalieren mit deiner Übung). Solange diese Waffe aktiv ist, erhältst du einen Bonus von +1 auf Ausweichen.</p>",
+            "effects": {
+                "bGHd7NfUn4fL6u1g": {
+                    "name": "Ich bin die Waffe",
+                    "description": "<p>Deine Angriffe mit bloßen Händen sind so stark wie jede Klinge. Solange du keine anderen aktiven Waffen hast, bist du mit einer Primärwaffe namens „Faustkämpferschlag“ ausgerüstet. Sie verwendet ein Attribut deiner Wahl, hat unmittelbare Distanz und verursacht <strong>W8+W6</strong> physischen Schaden, abhängig von deiner Übung (sowohl der <strong>W8</strong> als auch der <strong>W6</strong> skalieren mit deiner Übung). Solange diese Waffe aktiv ist, erhältst du einen Bonus von +1 auf Ausweichen.</p>",
+                    "system": {
+                        "changes": {
+                            "1": {
+                                "value": {
+                                    "name": "Faustkämpferschlag"
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        },
+        "lSlvSUHbOoX36q2j": {
+            "name": "Lebenserhaltung",
+            "description": "<p><strong>Setze 3 Hoffnung ein</strong>, um 1 TP bei einem verbündeten Charakter innerhalb kurzer Distanz zu löschen.</p>",
+            "actions": {
+                "7xzDLC2PrlK1E2XO": {
+                    "name": "Heilung"
+                }
+            }
+        },
+        "N9E5skDDK2VgvohR": {
+            "name": "Eine Szene machen",
+            "description": "<p>Setze <strong>3 Hoffnung</strong> ein, um ein Ziel in <strong>kurzer</strong> Distanz vorübergehend in den Zustand <strong>Abgelenkt</strong> zu versetzen. Das Ziel erhält einen <strong>Malus von –2</strong> auf seinen Schwierigkeitsgrad.</p>",
+            "actions": {
+                "T6sfMJ9DRvF0IQZ4": {
+                    "name": "Hoffnung einsetzen"
+                }
+            },
+            "effects": {
+                "8G9zDv1gac6dEHmS": {
+                    "name": "Eine Szene machen",
+                    "description": "<p>Das Ziel erhält einen Malus von –2 auf seinen Schwierigkeitsgrad.</p>"
+                }
+            }
+        },
+        "XxS0Li1P6SqIho7T": {
+            "name": "Dem Tod geweiht",
+            "description": "<p>Bei einem erfolgreichen Waffenangriff darfst du <strong>1 Stress markieren</strong>, um dem Ziel den Zustand <em>Dem Tod geweiht</em> zuzufügen. Wenn du einem Ziel Schaden zufügst, das durch dich <em>Dem Tod geweiht</em> ist, füge dem Schadenswurf eine Anzahl von <strong>W4</strong> in Höhe deines Rangs hinzu.</p><p>Es kann immer nur eine gegnerische Kreatur gleichzeitig durch dich <em>Dem Tod geweiht</em> sein. Der Zustand hält an, bis du eine Rast einlegst, die Kreatur, die aktuell <em>Dem Tod geweiht</em> ist, besiegt wird oder die SL Furcht in Höhe deines Rangs einsetzt, um ihn zu löschen.</p>",
+            "actions": {
+                "oMIvhtdhs9xi7juE": {
+                    "name": "Stress markieren",
+                    "description": "<p>Bei einem erfolgreichen Waffenangriff darfst du <strong>1 Stress markieren</strong>, um dem Ziel den Zustand <em>Dem Tod geweiht</em> zuzufügen. Wenn du einem Ziel Schaden zufügst, das durch dich <em>Dem Tod geweiht</em> ist, füge dem Schadenswurf eine Anzahl von <strong>W4</strong> in Höhe deines Rangs hinzu.</p>"
+                }
+            },
+            "effects": {
+                "JLvo5LKRfs0mMHAj": {
+                    "name": "Dem Tod geweiht",
+                    "description": "<p>Wenn du einem Ziel Schaden zufügst, das durch dich <em>Dem Tod geweiht</em> ist, füge dem Schadenswurf eine Anzahl von <strong>W4</strong> in Höhe deines Rangs hinzu.</p><p>Es kann immer nur eine gegnerische Kreatur gleichzeitig durch dich <em>Dem Tod geweiht</em> sein. Der Zustand hält an, bis du eine Rast einlegst, die Kreatur, die aktuell <em>Dem Tod geweiht</em> ist, besiegt wird oder die SL Furcht in Höhe deines Rangs einsetzt, um ihn zu löschen.</p>"
+                },
+                "DUy0e3sEGIzSdBWA": {
+                    "name": "Dem Tod geweiht",
+                    "description": "<p>Wenn du einem Ziel Schaden zufügst, das durch dich <em>Dem Tod geweiht</em> ist, füge dem Schadenswurf eine Anzahl von <strong>W4</strong> in Höhe deines Rangs hinzu.</p>"
+                }
+            }
+        },
+        "cshTYdtz9yoXYYB3": {
+            "name": "Einfache Illusion",
+            "description": "<p>Führe einen <strong>Zauberwurf (10)</strong> durch. Bei einem Erfolg erschaffst du eine visuelle Illusion innerhalb kurzer Distanz von maximal deiner Größe. Diese Illusion wirkt überzeugend auf alle, die sich in kurzer Distanz oder weiter entfernt befinden.</p>",
+            "actions": {
+                "gLjqQ6KgxVeJljRt": {
+                    "name": "Wirken"
+                }
+            }
+        },
+        "njj2C3tMDeCHHOoh": {
+            "name": "Keine Gnade",
+            "description": "<p><strong>Setze 3 Hoffnung ein</strong>, um bis zu deiner nächsten Rast einen Bonus von +1 auf Angriffswürfe zu erhalten.</p>",
+            "actions": {
+                "Kwav1cV1xvVO13sR": {
+                    "name": "Hoffnung einsetzen"
+                }
+            },
+            "effects": {
+                "XK4cCcz9sRGDJr0q": {
+                    "name": "Keine Gnade",
+                    "description": "<p>Du erhältst bis zu deiner nächsten Rast einen Bonus von +1 auf Angriffswürfe.</p>"
+                }
+            }
+        },
+        "h3VE0jhcM5xHKBs4": {
+            "name": "Diesmal nicht",
+            "description": "<p><strong>Setze 3 Hoffnung ein</strong>, um eine gegnerische Kreatur innerhalb weiter Distanz einen Angriffs- oder Schadenswurf erneut würfeln zu lassen.</p>",
+            "actions": {
+                "lX5FtnuXaKOdRlLF": {
+                    "name": "Hoffnung einsetzen"
+                }
+            }
+        },
+        "QmFMbJzPV7DPLvjk": {
+            "name": "Segen des Patrons",
+            "description": "<p>Wenn du bei einem Wurf einen Misserfolg erzielst, darfst du <strong>3 Hoffnung einsetzen</strong>, um ihn mit Vorteil erneut zu würfeln.</p>",
+            "actions": {
+                "zpFHqkrFkUNhB5hB": {
+                    "name": "Hoffnung einsetzen"
+                }
+            }
+        },
+        "IOWBzweDFPoAHtQW": {
+            "name": "Pakt mit dem Patron",
+            "description": "<p>Du hast dich im Austausch gegen Macht einer übernatürlichen Wesenheit verschrieben – zum Beispiel einer Gottheit, einem Feenwesen oder einem Dämon. Schreibe ihren Namen auf deinen Charakterbogen und lege dann gemeinsam mit der SL ihren Einflussbereich fest (zum Beispiel Natur, Chaos, Weisheit, Schabernack, Liebe, Krieg, Gerechtigkeit oder Tod). Bevor du einen Aktionswurf durchführst, der mit dem Einflussbereich deines*deiner Patron*in zu tun hat, darfst du <strong>1 Gunst einsetzen</strong>, um Beistand zu erbitten. Wirf dazu deinen Patronswürfel und addiere das Ergebnis zum Gesamtwert. Dein Patronswürfel ist zu Beginn ein <strong>[[/r d6]]</strong> und erhöht sich auf Stufe 5 auf einen <strong>[[/r d8]]</strong>.</p>",
+            "actions": {
+                "7RijWCUdHjGQDkJv": {
+                    "name": "Patronswürfel werfen",
+                    "description": "<p>Bevor du einen Aktionswurf durchführst, der mit dem Einflussbereich deines*deiner Patron*in zu tun hat, darfst du <strong>1 Gunst einsetzen</strong>, um Beistand zu erbitten. Wirf dazu deinen Patronswürfel und addiere das Ergebnis zum Gesamtwert. Dein Patronswürfel ist zu Beginn ein <strong>[[/r d6]]</strong> und erhöht sich auf Stufe 5 auf einen <strong>[[/r d8]]</strong>.</p>"
+                }
+            }
+        },
+        "Xd7RYhfTxIj9aWI2": {
+            "name": "Gebetswürfel",
+            "description": "<p>Zu Beginn jeder Spielsitzung würfelst du eine Anzahl W4, die dem Zauberattribut deiner Subklasse entspricht, und legst sie in den dafür vorgesehenen Bereich auf deinem Charakterbogen. Diese Würfel sind deine Gebetswürfel. Du darfst beliebig viele Gebetswürfel einsetzen, um dir selbst oder einem verbündeten Charakter innerhalb weiter Distanz zu helfen. Den Wert eines Gebetswürfels darfst du einsetzen, um eingehenden Schaden zu reduzieren, das Ergebnis eines bereits gewürfelten Wurfs zu verbessern oder Hoffnung in Höhe des Würfelergebnisses zu erhalten. Am Ende jeder Spielsitzung verfallen alle nicht eingesetzten Gebetswürfel.</p>"
+        },
+        "SG2uw8h5YuwDviCn": {
+            "name": "Taschenspielerei",
+            "description": "<p>Du kannst nach Belieben harmlose, subtile magische Effekte erzeugen. Zum Beispiel kannst du die Farbe eines Objekts ändern, einen Geruch erschaffen, eine Kerze entzünden, einen kleinen Gegenstand schweben lassen, einen Raum erleuchten oder einen kleinen Gegenstand reparieren.</p>"
+        },
+        "PydiMnNCKpd44SGS": {
+            "name": "Inspirieren",
+            "description": "<p>Einmal pro Spielsitzung darfst du beschreiben, wie du deine Gruppe inspirierst, um dir und deinen Verbündeten je einen Inspirationswürfel zu geben. Auf Stufe 1 ist der Inspirationswürfel ein W6. SC dürfen den Inspirationswürfel einsetzen, um das Ergebnis zu ihrem Aktionswurf, Reaktionswurf oder Schadenswurf hinzuzufügen, oder Stress in Höhe des Ergebnisses zu löschen. Am Ende jeder Spielsitzung werden alle nicht eingesetzten Inspirationswürfel entfernt. Auf Stufe 5 erhöht sich dein Inspirationswürfel auf einen W8.</p>",
+            "actions": {
+                "vI4Fph3y9ygsya9e": {
+                    "name": "Inspiriere deine Verbündeten!"
+                }
+            },
+            "effects": {
+                "FrSJH9vzDHkFGYQL": {
+                    "name": "Inspirieren"
+                }
+            }
+        },
+        "ncLx2P8BOUtrAD38": {
+            "name": "Jagdfokus",
+            "description": "<p>Setze 1 Hoffnung ein und führe einen Angriff gegen ein Ziel aus. Bei einem Erfolg verursachst du den normalen Schaden und machst das Ziel vorübergehend zu deinem Fokus. Solange diese Fähigkeit aktiv ist oder bis du eine andere Kreatur zu deinem Fokus machst, erhältst du folgende Vorteile gegenüber deinem Fokus:</p><ul><li><p>Du weißt genau, in welcher Richtung sich dein Fokus befindet.</p></li><li><p>Wenn du ihm Schaden zufügst, muss er 1 Stress markieren.</p></li><li><p>Wenn du mit einem Angriff gegen deinen Fokus scheiterst, kannst du die Fähigkeit Jagdfokus beenden, um deine Dualwürfel neu zu würfeln.</p></li></ul>",
+            "actions": {
+                "dTkLqUxZpW4xOEKW": {
+                    "name": "Hoffnung einsetzen"
+                }
+            },
+            "effects": {
+                "SXi2dQWqpwY9fap4": {
+                    "name": "Jagdfokus",
+                    "description": "<p>Solange diese Fähigkeit aktiv ist oder bis der*die Waldläufer*in eine andere Kreatur zum Fokus macht, gelten folgende Vorteile gegenüber diesem gegnerischen Ziel:</p><ul><li><p>Der*die Waldläufer*in weiß genau, in welcher Richtung sich das Ziel befindet.</p></li><li><p>Wenn der*die Waldläufer*in dem Ziel Schaden zufügt, muss es 1 Stress markieren.</p></li><li><p>Wenn der*die Waldläufer*in mit einem Angriff gegen das Ziel scheitert, kann die Fähigkeit Jagdfokus beendet werden, um die Dualwürfel neu zu würfeln.</p></li></ul>"
+                }
+            }
+        },
+        "hVaaPIjxoextIgSL": {
+            "name": "Flinkes Ausweichen",
+            "description": "<p><strong>Setze 3 Hoffnung ein</strong>, um einen Bonus von +2 auf Ausweichen zu erhalten, bis das nächste Mal ein Angriff gegen dich erfolgreich ist. Solange du nicht getroffen wirst, hält der Bonus bis zu deiner nächsten Rast an.</p>",
+            "actions": {
+                "GbQca7YphTh7skHG": {
+                    "name": "Hoffnung einsetzen"
+                }
+            },
+            "effects": {
+                "hhVjBro2osGDTT5g": {
+                    "name": "Flinkes Ausweichen",
+                    "description": "<p><strong>Setze 3 Hoffnung ein</strong>, um einen Bonus von +2 auf Ausweichen zu erhalten, bis das nächste Mal ein Angriff gegen dich erfolgreich ist. Solange du nicht getroffen wirst, hält der Bonus bis zu deiner nächsten Rast an.</p>",
+                    "system": {
+                        "duration": {
+                            "description": "<p>Bis das nächste Mal ein Angriff gegen dich erfolgreich ist.</p>"
+                        }
+                    }
+                }
+            }
+        },
+        "5QqpEwmwkPfZHpMW": {
+            "name": "Schleichangriff",
+            "description": "<p>Wenn du erfolgreich einen Angriff ausführst, während du Getarnt bist, oder wenn sich ein verbündeter Charakter in unmittelbarer Distanz deines Ziels befindet, füge deinem Schadenswurf eine Anzahl von W6 hinzu, die deinem Rang entspricht.</p><ul><li><p>Stufe 1 -&gt; Rang 1</p></li><li><p>Stufen 2–4 -&gt; Rang 2</p></li><li><p>Stufen 5–7 -&gt; Rang 3</p></li><li><p>Stufen 8–10 -&gt; Rang 4</p></li></ul>",
+            "effects": {
+                "380jFzw756qSy5ae": {
+                    "name": "Schleichangriff",
+                    "description": "<p>Wenn du erfolgreich einen Angriff ausführst, während du Getarnt bist, oder wenn sich ein verbündeter Charakter in unmittelbarer Distanz deines Ziels befindet, füge deinem Schadenswurf eine Anzahl von W6 hinzu, die deinem Rang entspricht.</p><ul><li><p>Stufe 1 -&gt; Rang 1</p></li><li><p>Stufen 2–4 -&gt; Rang 2</p></li><li><p>Stufen 5–7 -&gt; Rang 3</p></li><li><p>Stufen 8–10 -&gt; Rang 4</p></li></ul>"
+                }
+            }
+        },
+        "pPP9dHHa00lekbuu": {
+            "name": "In Kampfstellung",
+            "description": "<p><strong>Setze 3 Hoffnung ein</strong>, um ein Ziel innerhalb kurzer Distanz einzuschüchtern und ihm so vorübergehend den Zustand <em>Verwundbar</em> zuzufügen.</p>",
+            "actions": {
+                "XfoeOZCHYYL0phnw": {
+                    "name": "Hoffnung einsetzen"
+                }
+            },
+            "effects": {
+                "h8qyEkcZV8tP9cle": {
+                    "name": "In Kampfstellung"
+                }
+            }
+        },
+        "6YsfFjmCGuFYVhT4": {
+            "name": "Seltsame Muster",
+            "description": "<p>Wähle eine Zahl zwischen 1 und 12. Wenn du diese Zahl auf einem der Dualwürfel würfelst, erhältst du entweder 1 Hoffnung oder darfst 1 Stress löschen.</p><p>Du darfst diese Zahl bei einer langen Rast ändern.</p>",
+            "actions": {
+                "RkqPzF1bdWzPPMml": {
+                    "name": "Stress löschen"
+                }
+            }
+        },
+        "PnD2UCgzIlwX6cY3": {
+            "name": "Unaufhaltsam",
+            "description": "<p>Einmal pro langer Rast kannst du Unaufhaltsam werden. Du erhältst einen Unaufhaltsam-Würfel. Auf Stufe 1 ist dein Unaufhaltsam-Würfel ein W4. Platziere ihn zunächst mit der 1 nach oben zeigend auf deinem Charakterbogen im vorgesehenen Feld. Nachdem du einen Schadenswurf durchgeführt hast, der einem Ziel mindestens 1 Trefferpunkt Schaden zufügt, erhöhe den Wert des Unaufhaltsam-Würfels um 1. Sobald der Würfel seinen Maximalwert überschreiten würde oder die Szene endet, entfernst du den Würfel und bist nicht mehr Unaufhaltsam. Ab Stufe 5 wird dein Unaufhaltsam-Würfel zu einem W6. Während du Unaufhaltsam bist, erhältst du die folgenden Vorteile:</p><ul><li><p>Du verringerst die Schwere von physischem Schaden um eine Schwelle (Schwer zu Mittel, Mittel zu Leicht, Leicht zu Kein).</p></li><li><p>Du fügst deinem Schadenswurf den aktuellen Wert des Unaufhaltsam-Würfels hinzu.</p></li><li><p>Du bist immun gegen die Zustände Festgesetzt und Verwundbar.</p></li></ul><blockquote><p>Hinweis: Wenn dein Unaufhaltsam-Würfel ein W4 ist und die 4 gerade oben liegt, entfernst du den Würfel beim nächsten Mal, wenn du ihn auf die nächsthöhere Zahl drehen müsstest. Wurde dein Unaufhaltsam-Würfel jedoch auf einen W6 erhöht und die 4 liegt gerade oben, drehst du ihn beim nächsten Mal auf die 5. In diesem Fall entfernst du den Würfel, wenn du ihn auf die nächsthöhere Zahl nach der 6 drehen müsstest.</p></blockquote>",
+            "actions": {
+                "KZiZ8m8uqH5iG96d": {
+                    "name": "Unaufhaltsam werden"
+                }
+            },
+            "effects": {
+                "xzQtFSuDS48kUdAZ": {
+                    "name": "Unaufhaltsam",
+                    "description": "<ul><li><p>Du fügst deinem Schadenswurf den aktuellen Wert des Unaufhaltsam-Würfels hinzu.</p></li><li><p>Du bist immun gegen die Zustände Festgesetzt und Verwundbar.</p></li><li><p>Du verringerst die Schwere von physischem Schaden um eine Schwelle (Schwer zu Mittel, Mittel zu Leicht, Leicht zu Kein).</p></li></ul>"
+                }
+            }
+        },
+        "ieiQlD0joWSqt53D": {
+            "name": "Launenhafte Magie",
+            "description": "<p><strong>Setze 3 Hoffnung ein</strong>, um beliebig viele Schadenswürfel erneut zu würfeln, sofern der Angriff magischen Schaden bewirkt.</p>",
+            "actions": {
+                "JQPMlMLYMs84rWIy": {
+                    "name": "3 Hoffnung einsetzen"
+                }
+            }
+        },
+        "fqSdfUYUK9QUcVE4": {
+            "name": "Naturberührung",
+            "description": "<p>Du kannst nach Belieben harmlose, kleinere Natureffekte hervorrufen – zum Beispiel eine Blume schnell wachsen lassen, eine leichte Windböe erzeugen oder ein Lagerfeuer entfachen.</p>"
+        },
+        "7nIDpcWOGzO8Y6gq": {
+            "name": "Hexenzauber",
+            "description": "<p>Wenn du oder ein verbündeter Charakter innerhalb weiter Distanz bei einem Aktionswurf einen Misserfolg erzielt, darfst du <strong>3 Hoffnung einsetzen</strong>, um ihn stattdessen in einen Erfolg mit Furcht umzuwandeln.</p>",
+            "actions": {
+                "iQwgbgc04oIW6h8p": {
+                    "name": "Hoffnung einsetzen"
+                }
+            }
+        },
+        "hMST9iizQP1yz0MG": {
+            "name": "15 Meter Seil"
+        },
+        "Bvr6wjf44EvCdidC": {
+            "name": "Ein Liebesroman"
+        },
+        "LoQH7wpfyKsuMJ5l": {
+            "name": "Ein Wetzstein"
+        },
+        "JqqUpW7aqMuNoqXc": {
+            "name": "Ein kleines, harmloses Haustier"
+        },
+        "uoG5iq09mxJPXfmk": {
+            "name": "Grundausstattung"
+        },
+        "73XdemkRkYNFiMqN": {
+            "name": "Buch über dein geheimes Hobby"
+        },
+        "8k76EgktQXFWHf8r": {
+            "name": "Kaputter Kompass"
+        },
+        "aLvek22hb5kNg9MF": {
+            "name": "Beutel voll Opfergaben"
+        },
+        "c1jomE48GRyNeXMY": {
+            "name": "Schnitzerei, die für deine*n Patron*in steht"
+        },
+        "KuPuEAbUK4VKpS2O": {
+            "name": "Zeichnung eines*einer Geliebten"
+        },
+        "Yum0uBtnEtTBcpax": {
+            "name": "Familienerbstück"
+        },
+        "J1c708r5L9TYckER": {
+            "name": "Greifhaken"
+        },
+        "wVYM6LqwYCKwwbh4": {
+            "name": "Handbandagen eines*einer Mentor*in"
+        },
+        "XGWVVkHlVrF5fGm6": {
+            "name": "Brief (nie geöffnet)"
+        },
+        "a4MyV9MZZFY4dKCZ": {
+            "name": "Namensliste mit mehreren durchgestrichenen Einträgen"
+        },
+        "KGnwxeMYR4V7LJVi": {
+            "name": "Ring, den du nicht abnehmen kannst"
+        },
+        "x9H46Uwlq85bqRaU": {
+            "name": "Rostige Klinge mit eingraviertem Abzeichen"
+        },
+        "l787jY8NXcccj6GA": {
+            "name": "Wahrsagestein"
+        },
+        "VVvIPx1cduyAb8jr": {
+            "name": "Geheimer Schlüssel"
+        },
+        "yqoO5aqDd4aD13pc": {
+            "name": "Fälschungswerkzeug-Set"
+        },
+        "o3G6szWvPoz7fo6T": {
+            "name": "Symbol deiner Gottheit"
+        },
+        "todlyATSZzLPTqnU": {
+            "name": "Kleiner Beutel (Steine & Knochen)"
+        },
+        "LriTeh9hkwzEaCr1": {
+            "name": "Seltsamer, schmutziger Anhänger"
+        },
+        "UUp0YGFj7E4x7Z6Z": {
+            "name": "Winziges elementares Haustier",
+            "description": "<p>Ein winziges elementares Haustier</p>"
+        },
+        "zqeXrJTd1geX73Pw": {
+            "name": "Fackel"
+        },
+        "d3VdAtW65oO8j14Y": {
+            "name": "Totem deines*deiner Mentor*in"
+        },
+        "eslejbiZRH6ODh9U": {
+            "name": "Trophäe von deiner ersten erfolgreichen Jagd"
+        },
+        "fhg3NK99tcgYQxdY": {
+            "name": "Unübersetztes Buch",
+            "description": "<p>Ein Buch, das du zu übersetzen versuchst.</p>"
+        },
+        "9AM1YsPeuWSysdDo": {
+            "name": "Flüsternder Orb"
+        }
+    }
 }

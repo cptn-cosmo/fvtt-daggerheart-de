@@ -1,15 +1,2307 @@
 {
-	"label": "Waffen",
-	"folders": {
-		"Combat Wheelchairs": "Kampfrollstuhl",
-		"Primary Weapons": "Hauptwaffen",
-		"Secondary Weapons": "Sekundäre Waffen",
-		"Magical Weapons": "Magische Waffen",
-		"Physical Weapons": "Physikalische Waffen",
-		"Tier 1": "Tier 1",
-		"Tier 2": "Tier 2",
-		"Tier 3": "Tier 3",
-		"Tier 4": "Tier 4"
-	},
-	"entries": {}
+    "label": "Waffen",
+    "folders": {
+        "Combat Wheelchairs": "Kampfrollstühle",
+        "Magical Weapons": "Magische Waffen",
+        "Physical Weapons": "Physische Waffen",
+        "Primary Weapons": "Primärwaffen",
+        "Secondary Weapons": "Sekundärwaffen",
+        "Tier 1": "Rang 1",
+        "Tier 2": "Rang 2",
+        "Tier 3": "Rang 3",
+        "Tier 4": "Rang 4"
+    },
+    "mapping": {
+        "name": "name",
+        "description": "system.description",
+        "gmNotes": "system.gmNotes",
+        "examples": "system.examples",
+        "questions": "system.questions",
+        "attack": "system.attack.name",
+        "backgroundQuestions": {
+            "path": "system.backgroundQuestions",
+            "converter": "daggerheartDe"
+        },
+        "connections": {
+            "path": "system.connections",
+            "converter": "daggerheartDe"
+        },
+        "advantageOn": {
+            "path": "system.advantageOn",
+            "converter": "daggerheartDe"
+        },
+        "actions": {
+            "path": "system.actions",
+            "converter": "daggerheartDe"
+        },
+        "effects": {
+            "path": "effects",
+            "converter": "daggerheartDe"
+        }
+    },
+    "entries": {
+        "ijodu5yNBoMxpkHV": {
+            "name": "Aantari-Bogen",
+            "attack": "Angriff",
+            "effects": {
+                "c7kaHA5juEZGaGcM": {
+                    "name": "Zuverlässig",
+                    "description": "+1 auf Angriffswürfe"
+                }
+            }
+        },
+        "n0qB948TRIJ8nRtP": {
+            "name": "Natternzahn",
+            "attack": "Angriff",
+            "actions": {
+                "1nmjsSNRC9uHl2j4": {
+                    "name": "Toxisch",
+                    "description": "Wenn du mit dieser Waffe Mittleren oder höheren Schaden zufügst, wird das Ziel vorübergehend Verwundbar."
+                }
+            },
+            "effects": {
+                "t6Qu6nt3bGnkTlXP": {
+                    "name": "Toxisch"
+                }
+            }
+        },
+        "la3sAWgnvadc4NvP": {
+            "name": "Meisterlicher Arkaner Rollstuhl",
+            "attack": "Angriff",
+            "effects": {
+                "VnV5X9MBMabhz47b": {
+                    "name": "Zuverlässig",
+                    "description": "+1 auf Angriffswürfe"
+                }
+            }
+        },
+        "hXR56fTKwZ6s1obs": {
+            "name": "Meisterliche Arkane Kampfhandschuhe",
+            "attack": "Angriff"
+        },
+        "oqoS55ZzmFnC6V4N": {
+            "name": "Meisterliches Arkanes Gewehr",
+            "attack": "Angriff",
+            "actions": {
+                "LlGYNCSjPpaHCgkl": {
+                    "name": "Gezielt",
+                    "description": "Dein Angriff hat einen Nachteil, wenn sich das Ziel innerhalb sehr kurzer Distanz zu dir oder innerhalb unmittelbarer Distanz zu einem verbündeten Charakter befindet. Du kannst 1 Stress markieren, um diesen Malus zu ignorieren."
+                }
+            }
+        },
+        "FcbvY1ydbNVMjKvk": {
+            "name": "Meisterliche Streitaxt",
+            "attack": "Angriff"
+        },
+        "tFlxfwZtBOFFMK3j": {
+            "name": "Meisterlicher Schlagring",
+            "attack": "Angriff"
+        },
+        "RPBABgpMFJK9YNQh": {
+            "name": "Meisterliches Leuchtschwert",
+            "attack": "Angriff"
+        },
+        "WtQAGz0TUgz8Xg70": {
+            "name": "Meisterliches Breitschwert",
+            "attack": "Angriff",
+            "effects": {
+                "wMyzeKXFaM2P4N05": {
+                    "name": "Zuverlässig",
+                    "description": "+1 auf Angriffswürfe"
+                }
+            }
+        },
+        "uSyHzVERPRRQif2S": {
+            "name": "Meisterlicher Zauberdolch",
+            "attack": "Angriff"
+        },
+        "3HGs0AgVrdIBTaKG": {
+            "name": "Meisterliche Armbrust",
+            "attack": "Angriff"
+        },
+        "bw9WO9lxkM9bWZxQ": {
+            "name": "Meisterliches Entermesser",
+            "attack": "Angriff"
+        },
+        "mrioysDjNQEIE8hN": {
+            "name": "Meisterlicher Dolch",
+            "attack": "Angriff"
+        },
+        "X5x3sC7v2f3L9sjL": {
+            "name": "Meisterlicher Dualstab",
+            "attack": "Angriff"
+        },
+        "0knd0ijjH4b6Fnbe": {
+            "name": "Meisterliches Verzaubertes Chakram",
+            "attack": "Angriff",
+            "actions": {
+                "avUWKAVzjRuqSuxx": {
+                    "name": "Querschläger",
+                    "description": "Wenn du einen Angriff ausführst, kannst du 1 Stress markieren, um mit diesem Angriff eine weitere Kreatur innerhalb sehr kurzer Distanz zum ersten Ziel anzugreifen."
+                }
+            }
+        },
+        "lZtzz2BmJZkXCFXk": {
+            "name": "Meisterlicher Kampfumhang",
+            "attack": "Angriff",
+            "effects": {
+                "sqvQgVCVUFwF7iEK": {
+                    "name": "Gepolstert",
+                    "description": "@Resolve[@item.tier + 1|sign]{+2} auf Schadensschwellen."
+                }
+            }
+        },
+        "IsMet0lIMWoSfqYd": {
+            "name": "Meisterliche Konzentrationsrunen",
+            "attack": "Angriff",
+            "effects": {
+                "O9SelXMg3PlMtcnf": {
+                    "name": "Konzentriert",
+                    "description": "<p>+1 auf Schaden der Primärwaffe gegen Ziele innerhalb sehr kurzer Distanz.</p>"
+                }
+            }
+        },
+        "InQoh8mZPnwarQkX": {
+            "name": "Meisterliche Leuchtende Ringe",
+            "attack": "Angriff"
+        },
+        "7vvhVl4TDJHtjpFK": {
+            "name": "Meisterlicher Enterhaken",
+            "attack": "Angriff"
+        },
+        "4UzxqfkwF8gDSdu7": {
+            "name": "Meisterlicher Großstab",
+            "attack": "Angriff"
+        },
+        "MAC6YWTo4lzSotQc": {
+            "name": "Meisterliches Großschwert",
+            "attack": "Angriff",
+            "effects": {
+                "ouQRbD8XVCEEnuhx": {
+                    "name": "Massiv",
+                    "description": "–1 auf Ausweichen"
+                }
+            }
+        },
+        "C8gQn7onAc9wsrCs": {
+            "name": "Meisterliche Hellebarde",
+            "attack": "Angriff",
+            "effects": {
+                "pdRt0nO1ooGPO3cm": {
+                    "name": "Unhandlich",
+                    "description": "–1 auf Geschick"
+                }
+            }
+        },
+        "BiyXKX2Mo1TQbKgk": {
+            "name": "Meisterliche Geheiligte Axt",
+            "attack": "Angriff"
+        },
+        "Lsvocst8aGqkBj7g": {
+            "name": "Meisterliche Hand-Armbrust",
+            "attack": "Angriff"
+        },
+        "PQACczSghZIVTdgZ": {
+            "name": "Meisterliche Handrunen",
+            "attack": "Angriff"
+        },
+        "QA1yUoB3UCO3ZWhQ": {
+            "name": "Meisterliches Beil",
+            "attack": "Angriff",
+            "actions": {
+                "6xZol0JjA03kazRt": {
+                    "name": "Nachsetzen",
+                    "description": "Bei einem erfolgreichen Angriff mit deiner Primärwaffe innerhalb unmittelbarer Distanz kannst du 1 Stress markieren, um für diesen Angriff einen Bonus von +1 auf deine Übung zu erhalten."
+                }
+            },
+            "effects": {
+                "s5EoYqyCvfuLNEqX": {
+                    "name": "Nachsetzen",
+                    "description": "Du hast für diesen Angriff einen Bonus von +1 auf deine Übung."
+                }
+            }
+        },
+        "eT2Qwb0RdrLX2hH1": {
+            "name": "Meisterlicher Schwerer Rollstuhl",
+            "attack": "Angriff",
+            "effects": {
+                "1godgiqdDADyR0Tw": {
+                    "name": "Schwer",
+                    "description": "–1 auf Ausweichen"
+                }
+            }
+        },
+        "PwDFeMAKBnWYzzIB": {
+            "name": "Meisterliches Katana",
+            "attack": "Angriff",
+            "actions": {
+                "ioC63eYWrrjhf6fW": {
+                    "name": "Schnell",
+                    "description": "Wenn du einen Angriff ausführst, kannst du 1 Stress markieren, um eine weitere Kreatur innerhalb der Distanz anzugreifen."
+                }
+            }
+        },
+        "BuMfupnCzHbziQ8o": {
+            "name": "Meisterlicher Leichter Rollstuhl",
+            "attack": "Angriff"
+        },
+        "M5CywMAyPKGgebsJ": {
+            "name": "Meisterlicher Langbogen",
+            "attack": "Angriff",
+            "effects": {
+                "CUpkNgCUE6CWAXc3": {
+                    "name": "Unhandlich",
+                    "description": "–1 auf Geschick"
+                }
+            }
+        },
+        "9xkB3MWXahrsVP4N": {
+            "name": "Meisterliches Langschwert",
+            "attack": "Angriff"
+        },
+        "WreMYiH5uhVDaoVw": {
+            "name": "Meisterlicher Streitkolben",
+            "attack": "Angriff"
+        },
+        "7Db8gq9j5iHWA37p": {
+            "name": "Meisterlicher Nebenhand-Schlagring",
+            "attack": "Angriff",
+            "effects": {
+                "fwIRv0JhgzaawDwF": {
+                    "name": "Gepaart",
+                    "description": "Rang dieser Sekundärwaffe + 1 auf Schaden deiner Primärwaffe gegen Ziele innerhalb unmittelbarer Distanz"
+                }
+            }
+        },
+        "zJtm2f9ZFKZRtCRg": {
+            "name": "Meisterlicher Kampfstab",
+            "attack": "Angriff"
+        },
+        "KxFne76d7cak15dO": {
+            "name": "Meisterliches Rapier",
+            "attack": "Angriff"
+        },
+        "sIGXA4KMeYBUjcEO": {
+            "name": "Meisterliche Wiederkehrende Klinge",
+            "attack": "Angriff"
+        },
+        "bsb5aoDGXyAAExkB": {
+            "name": "Meisterlicher Seilpfeil",
+            "attack": "Angriff"
+        },
+        "hiEOGF2reabGLUoi": {
+            "name": "Meisterlicher Rundschild",
+            "attack": "Angriff",
+            "effects": {
+                "7285CRGdZfHCEtT2": {
+                    "name": "Schützend",
+                    "description": "@Resolve[@item.itemFeatures.protective.config.value|sign]{Rang des Gegenstands} auf deinen Rüstungswert"
+                }
+            }
+        },
+        "YmTXwjVpXrnKTVso": {
+            "name": "Meisterlicher Runenschild",
+            "attack": "Angriff",
+            "effects": {
+                "TqOWmUMXr5RnE8fY": {
+                    "name": "Schützend",
+                    "description": "@Resolve[@item.itemFeatures.protective.config.value|sign]{Rang des Gegenstands} auf deinen Rüstungswert"
+                }
+            }
+        },
+        "EWYp0UcRA2g0hT8t": {
+            "name": "Meisterliche Runenschlosspistole",
+            "attack": "Angriff",
+            "actions": {
+                "a8XXgkfe64zMOY6R": {
+                    "name": "Nachladen",
+                    "description": "Nachdem du einen Angriff durchgeführt hast, würfle 1W6. Bei einer 1 musst du 1 Stress markieren, um die Waffe nachzuladen, bevor du sie erneut abfeuern kannst."
+                }
+            }
+        },
+        "2Khzuj768yoWN9QK": {
+            "name": "Meisterliches Zepter",
+            "attack": "Angriff"
+        },
+        "4maJHuMTgjBHX1Ij": {
+            "name": "Meisterlicher Krummsäbel",
+            "attack": "Angriff"
+        },
+        "VzzjS5BjASNYKaqc": {
+            "name": "Meisterliche Schattenklinge",
+            "attack": "Angriff",
+            "effects": {
+                "nDm8RkYXzxv1KBmQ": {
+                    "name": "Außerweltlich",
+                    "description": "Bei einem erfolgreichen Angriff kannst du physischen oder magischen Schaden zufügen."
+                }
+            }
+        },
+        "JpSlJvDR0X8VFDns": {
+            "name": "Meisterlicher Kurzbogen",
+            "attack": "Angriff"
+        },
+        "T5exRCqOXhrjSYnI": {
+            "name": "Meisterlicher Kurzstab",
+            "attack": "Angriff"
+        },
+        "p3nz5CaGUoyuGVg0": {
+            "name": "Meisterliches Kurzschwert",
+            "attack": "Angriff",
+            "effects": {
+                "zQMaG3JcUWJR9k2L": {
+                    "name": "Gepaart",
+                    "description": "Rang dieser Sekundärwaffe + 1 auf Schaden deiner Primärwaffe gegen Ziele innerhalb unmittelbarer Distanz"
+                }
+            }
+        },
+        "0thN0BpN05KT8Avx": {
+            "name": "Meisterlicher Kleiner Dolch",
+            "attack": "Angriff",
+            "effects": {
+                "6tJmTBsumbPmEwkY": {
+                    "name": "Gepaart",
+                    "description": "Rang dieser Sekundärwaffe + 1 auf Schaden deiner Primärwaffe gegen Ziele innerhalb unmittelbarer Distanz"
+                }
+            }
+        },
+        "pK6dsNABKKp1CIGN": {
+            "name": "Meisterlicher Spieß",
+            "attack": "Angriff"
+        },
+        "u9fkV1hfjZ6OWX9W": {
+            "name": "Meisterliche Wurfmesser",
+            "attack": "Angriff"
+        },
+        "OfOzQbs4hg6QbfTG": {
+            "name": "Meisterlicher Langschild",
+            "attack": "Angriff",
+            "effects": {
+                "87gedjJZGdFY81Mt": {
+                    "name": "Barriere",
+                    "description": "Rang der Waffe + 1 auf Rüstungswert; –1 auf Ausweichen"
+                },
+                "J0f7zqqOr61ADpdy": {
+                    "name": "Barriere",
+                    "description": "Rang der Waffe + 1 auf Rüstungswert; –1 auf Ausweichen"
+                }
+            }
+        },
+        "LDOzJ72iAWShxnf3": {
+            "name": "Meisterlicher Gewundener Dolch",
+            "attack": "Angriff",
+            "effects": {
+                "l6sUQtrmCyfhSSkr": {
+                    "name": "Durchdringend",
+                    "description": "Schaden durch diese Waffe behandelt die Mittlere Schwelle des Ziels, als hätte sie einen Malus von –2."
+                }
+            }
+        },
+        "jU9jWIardjtdAQcs": {
+            "name": "Meisterlicher Zauberstab",
+            "attack": "Angriff"
+        },
+        "8Lipw3RRKDgBVP0p": {
+            "name": "Meisterlicher Kriegshammer",
+            "attack": "Angriff",
+            "effects": {
+                "S6jedo3xSQhFBQH0": {
+                    "name": "Schwer",
+                    "description": "–1 auf Ausweichen"
+                }
+            }
+        },
+        "01izMUSJcAUo79IX": {
+            "name": "Meisterliche Peitsche",
+            "attack": "Angriff"
+        },
+        "jcgagJ7GGljD8YbP": {
+            "name": "Meisterliches Peitschenschwert",
+            "attack": "Angriff"
+        },
+        "m90xP486Xvp9EFZN": {
+            "name": "Lichtbogenstab",
+            "attack": "Angriff",
+            "actions": {
+                "WbMKifYfcRQpDiP8": {
+                    "name": "Abprallen",
+                    "description": "Markiere 1 oder mehr Stress, um entsprechend viele Ziele innerhalb der Distanz des Angriffs zu treffen."
+                }
+            }
+        },
+        "XRChepscgr75Uug7": {
+            "name": "Arkaner Rollstuhl",
+            "attack": "Angriff",
+            "effects": {
+                "dXHsy9qr5FWZqsVq": {
+                    "name": "Zuverlässig",
+                    "description": "+1 auf Angriffswürfe"
+                }
+            }
+        },
+        "PC5EyEIq7NWBV0n5": {
+            "name": "Arkane Kampfhandschuhe",
+            "attack": "Angriff"
+        },
+        "8GWoISr6blBG04fg": {
+            "name": "Arkanes Gewehr",
+            "attack": "Angriff",
+            "actions": {
+                "0BlWvjZi8EgnT6ln": {
+                    "name": "Gezielt",
+                    "description": "Dein Angriff hat einen Nachteil, wenn sich das Ziel innerhalb sehr kurzer Distanz zu dir oder innerhalb unmittelbarer Distanz zu einem verbündeten Charakter befindet. Du kannst 1 Stress markieren, um diesen Malus zu ignorieren."
+                }
+            }
+        },
+        "x3DzIAi2drwE5bCt": {
+            "name": "Arkebuse",
+            "attack": "Angriff",
+            "actions": {
+                "t1BgFF5IT0L1QHGM": {
+                    "name": "Nachladen",
+                    "description": "Nachdem du einen Angriff durchgeführt hast, würfle 1W6. Bei einer 1 musst du 1 Stress markieren, um die Waffe nachzuladen, bevor du sie erneut abfeuern kannst."
+                }
+            }
+        },
+        "YcS1rHgfnSlla8Xf": {
+            "name": "Axt von Fortunis",
+            "attack": "Angriff"
+        },
+        "fbDYUja3ll9vCtrB": {
+            "name": "Streitaxt",
+            "attack": "Angriff"
+        },
+        "6D4MKcr4GUfv3LDa": {
+            "name": "Rabenschnabel",
+            "attack": "Angriff",
+            "actions": {
+                "hsPKe9xRQlcMwR9v": {
+                    "name": "Vernichten",
+                    "description": "Bevor du einen Angriffswurf würfelst, kannst du 1 Stress markieren, um einen W20 als deinen Schadenswürfel zu verwenden."
+                }
+            }
+        },
+        "AokqTusPzn0hghkE": {
+            "name": "Schwarzpulverrevolver",
+            "attack": "Angriff"
+        },
+        "6subq9ZgtKcnHB6u": {
+            "name": "Schwarzpulver-Serpentine",
+            "attack": "Angriff",
+            "actions": {
+                "pkg1z8LU5URZsQIe": {
+                    "name": "Entflammend",
+                    "description": "Bei einem erfolgreichen Angriff müssen alle Kreaturen innerhalb sehr kurzer Distanz zum Ziel 1 Trefferpunkt markieren.",
+                    "areas": {
+                        "0": {
+                            "name": "DAGGERHEART.CONFIG.WeaponFeature.incendiary.name"
+                        }
+                    }
+                }
+            },
+            "effects": {
+                "DQcdvMkGHEUycaBv": {
+                    "name": "Entflammend",
+                    "description": "–1 auf Agilität."
+                }
+            }
+        },
+        "S0O1eZWhSWCeBD57": {
+            "name": "Schwarzblutranke",
+            "attack": "Angriff"
+        },
+        "sg2W5XLnKduRaxL8": {
+            "name": "Klingenfächer",
+            "attack": "Angriff",
+            "actions": {
+                "KrXsIpyvPDci7gXH": {
+                    "name": "Parade",
+                    "description": "Wenn du angegriffen wirst, würfle den Schadenswürfel dieser Waffe. Zeigt einer oder mehrere Schadenswürfel des angreifenden Charakters den gleichen Wert wie deine Würfel, werden die passenden Würfel nicht beim Schaden, den du erleidest, mitgerechnet."
+                }
+            }
+        },
+        "XRlUeXn4nAqS8Dzp": {
+            "name": "Klingenstern",
+            "attack": "Angriff"
+        },
+        "5faflfNz20cFW1EM": {
+            "name": "Schwertpeitsche",
+            "attack": "Angriff"
+        },
+        "n1oPTk5czTIGTkVj": {
+            "name": "Gesegneter Dolch",
+            "attack": "Angriff"
+        },
+        "cVbepsU3c9Ql3Y4y": {
+            "name": "Blitzhammer",
+            "attack": "Angriff",
+            "actions": {
+                "1KG5ZPmXmH5X7GVe": {
+                    "name": "Beschleunigend",
+                    "description": "Einmal pro Szene kannst du 1 Stress markieren, um dich in weite Distanz zu bewegen und dann einen Angriff auszuführen. Du erhältst bei diesem Angriff einen Bonus von +1 auf deine Übung."
+                }
+            },
+            "effects": {
+                "pAY6jFShsLHNjnRg": {
+                    "name": "Beschleunigend",
+                    "description": "<p>Du erhältst für diesen Angriff einen Bonus von +1 auf deine Übung.</p>"
+                }
+            }
+        },
+        "IoMVDz92WVvfGGdc": {
+            "name": "Blutstab",
+            "attack": "Angriff"
+        },
+        "SLFrK0WmldPo0shz": {
+            "name": "Donnerbüchse",
+            "attack": "Angriff"
+        },
+        "ApZzGZQWlDOWID7y": {
+            "name": "Schlagring",
+            "attack": "Angriff"
+        },
+        "QEvgVoz9xKBSKsGi": {
+            "name": "Schild der Kühnen",
+            "attack": "Angriff"
+        },
+        "QZrWAkprA2tL2MOI": {
+            "name": "Schwert der Kühnen",
+            "attack": "Angriff",
+            "effects": {
+                "lLM5uyDAGk3zVxoa": {
+                    "name": "Kühn",
+                    "description": "–1 auf Ausweichen; + Rang der Waffe auf deine Schwere Schadensschwelle"
+                }
+            }
+        },
+        "gD15rWRlYoLN91PF": {
+            "name": "Leuchtschwert",
+            "attack": "Angriff"
+        },
+        "1cwWNt4sqlgA8gCT": {
+            "name": "Breitschwert",
+            "attack": "Angriff",
+            "effects": {
+                "dCE1ee7imaFHNqG5": {
+                    "name": "Zuverlässig",
+                    "description": "+1 auf Angriffswürfe"
+                }
+            }
+        },
+        "EmFTp9wzT6MHSaNz": {
+            "name": "Faustschild",
+            "attack": "Angriff",
+            "actions": {
+                "i3J91scBT82JWSM1": {
+                    "name": "Ablenken",
+                    "description": "Wenn du angegriffen wirst, kannst du ein Rüstungsfeld markieren, um gegen den Angriff einen Bonus auf dein Ausweichen in Höhe deiner nicht markierten Rüstungsfelder zu erhalten."
+                }
+            },
+            "effects": {
+                "iQdYFNjh3gM2KOJI": {
+                    "name": "Ablenkend",
+                    "description": "Du erhältst gegen den Angriff einen Bonus auf dein Ausweichen in Höhe deiner nicht markierten Rüstungsfelder"
+                }
+            }
+        },
+        "UEZa5P7YyHelPx8r": {
+            "name": "Stockdegen",
+            "attack": "Angriff"
+        },
+        "eCEf5ysz8Eq0ma9u": {
+            "name": "Zauberdolch",
+            "attack": "Angriff"
+        },
+        "2Fbf2cxLfbdGkU4I": {
+            "name": "Wurfschwert",
+            "attack": "Angriff"
+        },
+        "bPqZJxtIbSpp6QV4": {
+            "name": "Kettensense",
+            "attack": "Angriff",
+            "actions": {
+                "oS1KZo6N8KzUMxgt": {
+                    "name": "Schnell",
+                    "description": "Wenn du einen Angriff ausführst, kannst du 1 Stress markieren, um eine weitere Kreatur innerhalb der Distanz anzugreifen."
+                }
+            }
+        },
+        "gv82jmiMn6bmHmci": {
+            "name": "Uhrwerk-Armbrust",
+            "attack": "Angriff",
+            "actions": {
+                "L7gm9rLjSswDoeg6": {
+                    "name": "Schnell",
+                    "description": "Wenn du einen Angriff ausführst, kannst du 1 Stress markieren, um eine weitere Kreatur innerhalb der Distanz anzugreifen."
+                }
+            }
+        },
+        "MTG07z1KX5QTxcod": {
+            "name": "Teleskopschlagstock",
+            "attack": "Angriff"
+        },
+        "cw7HG1Z7hp7OOLD0": {
+            "name": "Armbrust",
+            "attack": "Angriff"
+        },
+        "wHWKdgOayBwRB8R3": {
+            "name": "Kristallspieß",
+            "attack": "Angriff"
+        },
+        "Fk69R40svV0kanZD": {
+            "name": "Krummdolch",
+            "attack": "Angriff"
+        },
+        "CWrbnethuILXrEpA": {
+            "name": "Entermesser",
+            "attack": "Angriff"
+        },
+        "eCVgwpuPOwG5jV0H": {
+            "name": "Wundarzt-Skalpell",
+            "attack": "Angriff",
+            "actions": {
+                "mmsWOr3NPsbUM4TB": {
+                    "name": "Erschrecken",
+                    "description": "Bei einem erfolgreichen Angriff muss das Ziel 1 Stress markieren."
+                }
+            }
+        },
+        "iStO0BbeMTTR0rQi": {
+            "name": "Dolch",
+            "attack": "Angriff"
+        },
+        "WQYrz7LfARoiV7hl": {
+            "name": "Dämonenschneide",
+            "attack": "Angriff",
+            "actions": {
+                "HZfWsLRQkSlCt8iV": {
+                    "name": "Verstörend",
+                    "description": "Wenn du mit dieser Waffe eine Kreatur besiegst, müssen alle gegnerischen Charaktere innerhalb kurzer Distanz 1 Stress markieren."
+                }
+            }
+        },
+        "C5wSGglR8e0euQnY": {
+            "name": "Verschlingender Dolch",
+            "attack": "Angriff"
+        },
+        "f9zRMK2bHuJ90Gqz": {
+            "name": "Rasiermesser der Versetzung",
+            "attack": "Angriff"
+        },
+        "xm1yU7k58fMgXxRR": {
+            "name": "Doppelflegel",
+            "attack": "Angriff"
+        },
+        "nXjuBa215H1sTUK3": {
+            "name": "Doppelschwert",
+            "attack": "Angriff"
+        },
+        "j8cdNeIUYxxzFVji": {
+            "name": "Dualstab",
+            "attack": "Angriff"
+        },
+        "XW2FKsZKPEev9QLw": {
+            "name": "Echoklinge",
+            "attack": "Angriff",
+            "actions": {
+                "NO0cfOXGO0Z3vTwd": {
+                    "name": "Doppelt angreifen",
+                    "description": "Wenn du einen Angriff mit deiner Primärwaffe ausführst, kannst du hiermit einem anderen Ziel innerhalb unmittelbarer Distanz Schaden zufügen."
+                }
+            }
+        },
+        "G7rH31KQ5eEZXcv0": {
+            "name": "Ego-Klinge",
+            "attack": "Angriff"
+        },
+        "JdWcn9W1edhAEInL": {
+            "name": "Bogen der Alten",
+            "attack": "Angriff"
+        },
+        "ADQ8kuCcRnHVWUcT": {
+            "name": "Unheimliche Armschiene",
+            "attack": "Angriff",
+            "actions": {
+                "eXTjCN7FiPPIG68X": {
+                    "name": "Ablenken",
+                    "description": "Wenn du angegriffen wirst, kannst du ein Rüstungsfeld markieren, um gegen den Angriff einen Bonus auf dein Ausweichen in Höhe deiner nicht markierten Rüstungsfelder zu erhalten."
+                }
+            },
+            "effects": {
+                "ZTLJvEHo5LQa1Pla": {
+                    "name": "Ablenkend",
+                    "description": "Du erhältst gegen den Angriff einen Bonus auf dein Ausweichen in Höhe deiner nicht markierten Rüstungsfelder"
+                }
+            }
+        },
+        "zdFjT5qchP9X4TjA": {
+            "name": "Verzaubertes Chakram",
+            "attack": "Angriff",
+            "actions": {
+                "oK1CHBxZLcmM37jR": {
+                    "name": "Querschläger",
+                    "description": "Wenn du einen Angriff ausführst, kannst du 1 Stress markieren, um mit diesem Angriff eine weitere Kreatur innerhalb sehr kurzer Distanz zum ersten Ziel anzugreifen."
+                }
+            }
+        },
+        "JMVPiFhDLwIYZCbI": {
+            "name": "Verzauberte Laute",
+            "attack": "Angriff",
+            "actions": {
+                "EIwNjlroQWthm07Q": {
+                    "name": "Beleben",
+                    "description": "Würfle bei einem erfolgreichen Angriff 1W4. Bei einer 4 löschst du 1 Stress."
+                }
+            }
+        },
+        "3D7dl8odrgR89rDE": {
+            "name": "Verzauberter Shillelagh",
+            "attack": "Angriff",
+            "effects": {
+                "tL0mow5BGsYS4wPp": {
+                    "name": "Schützend",
+                    "description": "@Resolve[@item.itemFeatures.protective.config.value|sign]{Rang des Gegenstands} auf deinen Rüstungswert"
+                }
+            }
+        },
+        "kMiQsmN915TpcUJI": {
+            "name": "Ätherischer Zweihänder",
+            "attack": "Angriff",
+            "actions": {
+                "XdQBnYfIX5Km5KqU": {
+                    "name": "Ätherisch",
+                    "description": "Du musst 1 Stress markieren, um diese Waffe heraufzubeschwören. Sie bleibt bis zum Ende der Szene bestehen."
+                }
+            },
+            "effects": {
+                "MnQKsDs3DCwlqUQs": {
+                    "name": "Ätherisch",
+                    "description": "Diese Waffe bleibt bis zum Ende der Szene bestehen."
+                }
+            }
+        },
+        "fJHKMxZokVP34MCi": {
+            "name": "Langspieß",
+            "attack": "Angriff"
+        },
+        "A3kISypsGh9MNndo": {
+            "name": "Kampfumhang",
+            "attack": "Angriff",
+            "effects": {
+                "CxilXxOVfmo18wTL": {
+                    "name": "Gepolstert",
+                    "description": "@Resolve[@item.tier + 1|sign]{+2} auf Schadensschwellen."
+                }
+            }
+        },
+        "ykF3jouxHZ6YR8Bg": {
+            "name": "Feinhaarbogen",
+            "attack": "Angriff",
+            "effects": {
+                "mngO62y3Y6hYH7uB": {
+                    "name": "Zuverlässig",
+                    "description": "+1 auf Angriffswürfe"
+                }
+            }
+        },
+        "BtCm2RhWEfs00g38": {
+            "name": "Feuerstab",
+            "attack": "Angriff",
+            "actions": {
+                "JoHFW5bJy115D1qh": {
+                    "name": "Verbrennen",
+                    "description": "Wenn du auf einem Schadenswürfel die höchstmögliche Zahl würfelst, muss das Ziel 1 Stress markieren."
+                }
+            }
+        },
+        "xLJ5RRpUoTRmAC3G": {
+            "name": "Libellenschwert",
+            "attack": "Angriff",
+            "effects": {
+                "jMIrOhpPUncn7dWg": {
+                    "name": "Vielschneidig",
+                    "description": "<p>Du erhältst einen Bonus in Höhe deiner Agilität auf Schadenswürfe.</p>"
+                }
+            }
+        },
+        "3vti3xfo0wJND7ew": {
+            "name": "Schwebende Klingen",
+            "attack": "Angriff",
+            "effects": {
+                "T831j6kZiMnpMNmv": {
+                    "name": "Mächtig",
+                    "description": "Würfle bei einem erfolgreichen Angriff einen zusätzlichen Schadenswürfel und sortiere das niedrigste Ergebnis aus."
+                }
+            }
+        },
+        "Wiw0SSLwwYxCVNpq": {
+            "name": "Konzentrationsrunen",
+            "attack": "Angriff",
+            "effects": {
+                "vJzsPmp4JkV4QTDm": {
+                    "name": "Konzentriert",
+                    "description": "<p>+1 auf Schaden der Primärwaffe gegen Ziele innerhalb sehr kurzer Distanz.</p>"
+                }
+            }
+        },
+        "lXbtuAYtlxtXsyf9": {
+            "name": "Juwel des Zorns",
+            "attack": "Angriff",
+            "actions": {
+                "9yyR8h90BONsUG7U": {
+                    "name": "Verbrennen",
+                    "description": "Wenn du auf einem Schadenswürfel die höchstmögliche Zahl würfelst, muss das Ziel 1 Stress markieren."
+                }
+            }
+        },
+        "uK1RhtYAsDeoPNGx": {
+            "name": "Verschmelzungshandschuhe",
+            "attack": "Angriff",
+            "effects": {
+                "7ltP049dqxCaedyX": {
+                    "name": "Waffenbindung",
+                    "description": "<p>Du erhältst einen Bonus auf deine Schadenswürfe in Höhe deiner Stufe.</p>"
+                }
+            }
+        },
+        "6gFvOFTE97QZ74Zr": {
+            "name": "Geisterklinge",
+            "attack": "Angriff",
+            "effects": {
+                "XlHX00XLEPQxMOwN": {
+                    "name": "Außerweltlich",
+                    "description": "Bei einem erfolgreichen Angriff kannst du physischen oder magischen Schaden zufügen."
+                }
+            }
+        },
+        "ctTgFfMbM3YtmsYU": {
+            "name": "Goldener Bogen",
+            "attack": "Angriff"
+        },
+        "VwcOgqnzjf9LBj2S": {
+            "name": "Vergoldetes Falchion",
+            "attack": "Angriff"
+        },
+        "wG9f5NpCwSbaLy8t": {
+            "name": "Leuchtende Ringe",
+            "attack": "Angriff"
+        },
+        "iEzPscUc18GuFoB6": {
+            "name": "Enterhaken",
+            "attack": "Angriff"
+        },
+        "cfgMziqiiOdkTTJe": {
+            "name": "Schwerkraft-Arbaleste",
+            "attack": "Angriff",
+            "actions": {
+                "R0DsdoMfAJNfGLy5": {
+                    "name": "Magnetisch",
+                    "description": "Wenn du einen Angriff mit dieser Waffe ausführst, kannst du 1 Hoffnung einsetzen, um alle gegnerischen Charaktere innerhalb sehr kurzer Distanz zum Ziel zu einem Reaktionswurf (16) zu zwingen. Kreaturen, die einen Misserfolg würfeln, müssen 1 Stress markieren und werden in unmittelbare Distanz zum Ziel gezogen.",
+                    "areas": {
+                        "0": {
+                            "name": "DAGGERHEART.CONFIG.WeaponFeature.magnetic.name"
+                        }
+                    }
+                }
+            }
+        },
+        "MXBpbqQsZFln4rZk": {
+            "name": "Großbogen",
+            "attack": "Angriff"
+        },
+        "Yk8pTEmyLLi4095S": {
+            "name": "Großstab",
+            "attack": "Angriff"
+        },
+        "70ysaFJDREwTgvZa": {
+            "name": "Großschwert",
+            "attack": "Angriff",
+            "effects": {
+                "1H1Bkj31KsAhMnDI": {
+                    "name": "Massiv",
+                    "description": "–1 auf Ausweichen"
+                }
+            }
+        },
+        "TREpAv9pWVrZbwMc": {
+            "name": "Flintenklinge",
+            "attack": "Angriff"
+        },
+        "qT7FfmauAumOjJoq": {
+            "name": "Hellebarde",
+            "attack": "Angriff",
+            "effects": {
+                "YxaGOWcQEesO9zPR": {
+                    "name": "Unhandlich",
+                    "description": "–1 auf Geschick"
+                }
+            }
+        },
+        "Vayg7CnRTFBrunjM": {
+            "name": "Geheiligte Axt",
+            "attack": "Angriff"
+        },
+        "0lAkBEUvbM9Osmqb": {
+            "name": "Hammer von Exota",
+            "attack": "Angriff"
+        },
+        "1R4uzOpWD8bkYRUm": {
+            "name": "Hammer des Ingrimms",
+            "attack": "Angriff",
+            "actions": {
+                "b9Nl6rOzaIoGUX5v": {
+                    "name": "Vernichten",
+                    "description": "Bevor du einen Angriffswurf würfelst, kannst du 1 Stress markieren, um einen W20 als deinen Schadenswürfel zu verwenden."
+                }
+            }
+        },
+        "MyGz8nd5sieRQ7zl": {
+            "name": "Handkanone",
+            "attack": "Angriff"
+        },
+        "zxKt6qXe7uZB6ljm": {
+            "name": "Hand-Armbrust",
+            "attack": "Angriff"
+        },
+        "3whiedn0jBMNRdIb": {
+            "name": "Handrunen",
+            "attack": "Angriff"
+        },
+        "RAIaoMi6iO1PKIlK": {
+            "name": "Schleuder",
+            "attack": "Angriff"
+        },
+        "QagT47tp01Smsmbx": {
+            "name": "Beil",
+            "attack": "Angriff",
+            "actions": {
+                "9rorDndpgEXMAnaf": {
+                    "name": "Nachsetzen",
+                    "description": "Bei einem erfolgreichen Angriff mit deiner Primärwaffe innerhalb unmittelbarer Distanz kannst du 1 Stress markieren, um für diesen Angriff einen Bonus von +1 auf deine Übung zu erhalten."
+                }
+            },
+            "effects": {
+                "cLwG6tOV7LaFZDiF": {
+                    "name": "Nachsetzen",
+                    "description": "<p>Du hast für diesen Angriff einen Bonus von +1 auf deine Übung.</p>"
+                }
+            }
+        },
+        "XjPQjhRCH08VUIbr": {
+            "name": "Schwerer Rollstuhl",
+            "attack": "Angriff",
+            "effects": {
+                "1godgiqdDADyR0Tw": {
+                    "name": "Schwer",
+                    "description": "–1 auf Ausweichen"
+                }
+            }
+        },
+        "TMrUzVC3KvcHmdt8": {
+            "name": "Ilmaris Gewehr",
+            "attack": "Angriff"
+        },
+        "Zg6IutksQVOqAg8K": {
+            "name": "Stoßhandschuh",
+            "attack": "Angriff"
+        },
+        "N9P695V5KKlJbAY5": {
+            "name": "Verbesserter Arkaner Rollstuhl",
+            "attack": "Angriff",
+            "effects": {
+                "1f6fFhOLwZrmA6e5": {
+                    "name": "Zuverlässig",
+                    "description": "+1 auf Angriffswürfe"
+                }
+            }
+        },
+        "kENTDpa1hr5LDhIT": {
+            "name": "Verbesserte Arkane Kampfhandschuhe",
+            "attack": "Angriff"
+        },
+        "AOCUK2L4JgPD8FtY": {
+            "name": "Verbessertes Arkanes Gewehr",
+            "attack": "Angriff",
+            "actions": {
+                "wfUJ95m1Numktbyc": {
+                    "name": "Gezielt",
+                    "description": "Dein Angriff hat einen Nachteil, wenn sich das Ziel innerhalb sehr kurzer Distanz zu dir oder innerhalb unmittelbarer Distanz zu einem verbündeten Charakter befindet. Du kannst 1 Stress markieren, um diesen Malus zu ignorieren."
+                }
+            }
+        },
+        "nxGUpuHLmuKdKsDC": {
+            "name": "Verbesserte Streitaxt",
+            "attack": "Angriff"
+        },
+        "i5urj6MQORFev4qK": {
+            "name": "Verbesserter Schlagring",
+            "attack": "Angriff"
+        },
+        "C22glLmoQUNrKJ7W": {
+            "name": "Verbessertes Leuchtschwert",
+            "attack": "Angriff"
+        },
+        "OcKeLJxvmdT81VBc": {
+            "name": "Verbessertes Breitschwert",
+            "attack": "Angriff",
+            "effects": {
+                "Bq0nh6uMbsLNsKiB": {
+                    "name": "Zuverlässig",
+                    "description": "+1 auf Angriffswürfe"
+                }
+            }
+        },
+        "xKnGSccF7x5GIK0E": {
+            "name": "Verbesserter Zauberdolch",
+            "attack": "Angriff"
+        },
+        "55NwHIIZHUeKSE3M": {
+            "name": "Verbesserte Armbrust",
+            "attack": "Angriff"
+        },
+        "ddRjXnp2vbohu7rJ": {
+            "name": "Verbessertes Entermesser",
+            "attack": "Angriff"
+        },
+        "ScjTkb9qrndhlk9S": {
+            "name": "Verbesserter Dolch",
+            "attack": "Angriff"
+        },
+        "f7hhHlZ5nL3AhYEM": {
+            "name": "Verbesserter Dualstab",
+            "attack": "Angriff"
+        },
+        "vAy5fho5zm1bL7Pk": {
+            "name": "Verbessertes Verzaubertes Chakram",
+            "attack": "Angriff",
+            "actions": {
+                "63LHxPGiZnKndZ6C": {
+                    "name": "Querschläger",
+                    "description": "Wenn du einen Angriff ausführst, kannst du 1 Stress markieren, um mit diesem Angriff eine weitere Kreatur innerhalb sehr kurzer Distanz zum ersten Ziel anzugreifen."
+                }
+            }
+        },
+        "MHFwmKDp5H1iaYEY": {
+            "name": "Verbesserter Kampfumhang",
+            "attack": "Angriff",
+            "effects": {
+                "CodCGSBBAQufpUJ4": {
+                    "name": "Gepolstert",
+                    "description": "<p>@Resolve[@item.tier + 1|sign]{+2} auf Schadensschwellen.</p>"
+                }
+            }
+        },
+        "eRfEi6a3Pb2dDrLP": {
+            "name": "Verbesserte Konzentrationsrunen",
+            "attack": "Angriff",
+            "effects": {
+                "EBYlSiZrmwPd5G2J": {
+                    "name": "Konzentriert",
+                    "description": "<p>+1 auf Schaden der Primärwaffe gegen Ziele innerhalb sehr kurzer Distanz.</p>"
+                }
+            }
+        },
+        "N5amhkxR1xn3B7r2": {
+            "name": "Verbesserte Leuchtende Ringe",
+            "attack": "Angriff"
+        },
+        "3T3o9zfe61t22L1H": {
+            "name": "Verbesserter Enterhaken",
+            "attack": "Angriff"
+        },
+        "LCuTrYXi4lhg6LqW": {
+            "name": "Verbesserter Großstab",
+            "attack": "Angriff"
+        },
+        "FPX4ouDrxXiQ5MDf": {
+            "name": "Verbessertes Großschwert",
+            "attack": "Angriff",
+            "effects": {
+                "5yXDeMBPcGMEtSNz": {
+                    "name": "Massiv",
+                    "description": "–1 auf Ausweichen"
+                }
+            }
+        },
+        "F9PETfCQGwczBPif": {
+            "name": "Verbesserte Hellebarde",
+            "attack": "Angriff",
+            "effects": {
+                "POQepSxCro9T9OYT": {
+                    "name": "Unhandlich",
+                    "description": "–1 auf Geschick"
+                }
+            }
+        },
+        "wFOXMN2uiX4j6Gd9": {
+            "name": "Verbesserte Geheiligte Axt",
+            "attack": "Angriff"
+        },
+        "XEDRkuw3BhMoVBn9": {
+            "name": "Verbesserte Hand-Armbrust",
+            "attack": "Angriff"
+        },
+        "jMEukC3VpNDz5AOD": {
+            "name": "Verbesserte Handrunen",
+            "attack": "Angriff"
+        },
+        "Lquj9WY3GLEd2gUE": {
+            "name": "Verbessertes Beil",
+            "attack": "Angriff",
+            "actions": {
+                "PPMmt3MyqylWoBPQ": {
+                    "name": "Nachsetzen",
+                    "description": "Bei einem erfolgreichen Angriff mit deiner Primärwaffe innerhalb unmittelbarer Distanz kannst du 1 Stress markieren, um für diesen Angriff einen Bonus von +1 auf deine Übung zu erhalten."
+                }
+            },
+            "effects": {
+                "bNAAyWfT5h6KTW0b": {
+                    "name": "Nachsetzen",
+                    "description": "Du hast für diesen Angriff einen Bonus von +1 auf deine Übung."
+                }
+            }
+        },
+        "L5KeCtrs768PmYWW": {
+            "name": "Verbesserter Schwerer Rollstuhl",
+            "attack": "Angriff",
+            "effects": {
+                "1godgiqdDADyR0Tw": {
+                    "name": "Schwer",
+                    "description": "–1 auf Ausweichen"
+                }
+            }
+        },
+        "HWGeZQxnutfiYUF4": {
+            "name": "Verbessertes Katana",
+            "attack": "Angriff",
+            "actions": {
+                "Ph7QtVYXhBfHFl0D": {
+                    "name": "Schnell",
+                    "description": "Wenn du einen Angriff ausführst, kannst du 1 Stress markieren, um eine weitere Kreatur innerhalb der Distanz anzugreifen."
+                }
+            }
+        },
+        "ZJsetdHKV77ygtCE": {
+            "name": "Verbesserter Leichter Rollstuhl",
+            "attack": "Angriff"
+        },
+        "NacNonjbzyoVMNhI": {
+            "name": "Verbesserter Langbogen",
+            "attack": "Angriff",
+            "effects": {
+                "TC4yGDrnOisOpDQu": {
+                    "name": "Unhandlich",
+                    "description": "–1 auf Geschick"
+                }
+            }
+        },
+        "QyBZ5NxM8F9nCL9s": {
+            "name": "Verbessertes Langschwert",
+            "attack": "Angriff"
+        },
+        "zSLx52U4Yltqx8F1": {
+            "name": "Verbesserter Streitkolben",
+            "attack": "Angriff"
+        },
+        "0t0clWlZgJ7oXZNM": {
+            "name": "Verbesserter Nebenhand-Schlagring",
+            "attack": "Angriff",
+            "effects": {
+                "K54TvFYeqh9tvGSS": {
+                    "name": "Gepaart",
+                    "description": "Rang dieser Sekundärwaffe + 1 auf Schaden deiner Primärwaffe gegen Ziele innerhalb unmittelbarer Distanz"
+                }
+            }
+        },
+        "BEmAR60PM3ZaiNXa": {
+            "name": "Verbesserter Kampfstab",
+            "attack": "Angriff"
+        },
+        "LFPH8nD2f4Blv3AM": {
+            "name": "Verbessertes Rapier",
+            "attack": "Angriff"
+        },
+        "SKNwkW23eVQjN4Zy": {
+            "name": "Verbesserte Wiederkehrende Klinge",
+            "attack": "Angriff"
+        },
+        "7zNMhpWFYULpOCCw": {
+            "name": "Verbesserter Seilpfeil",
+            "attack": "Angriff"
+        },
+        "DlinEBGZfIlvreO3": {
+            "name": "Verbesserter Rundschild",
+            "attack": "Angriff",
+            "effects": {
+                "pZCrWd7zLTarvEQK": {
+                    "name": "Schützend",
+                    "description": "@Resolve[@item.itemFeatures.protective.config.value|sign]{Rang des Gegenstands} auf deinen Rüstungswert"
+                }
+            }
+        },
+        "7knsbFzLyNEgFK4K": {
+            "name": "Verbesserter Runenschild",
+            "attack": "Angriff",
+            "effects": {
+                "2GJFRy7hXnzFe0Rz": {
+                    "name": "Schützend",
+                    "description": "@Resolve[@item.itemFeatures.protective.config.value|sign]{Rang des Gegenstands} auf deinen Rüstungswert"
+                }
+            }
+        },
+        "X1nSSQb64b8inJg3": {
+            "name": "Verbesserte Runenschlosspistole",
+            "attack": "Angriff",
+            "actions": {
+                "PP0Je3qdGdhYu53K": {
+                    "name": "Nachladen",
+                    "description": "Nachdem du einen Angriff durchgeführt hast, würfle 1W6. Bei einer 1 musst du 1 Stress markieren, um die Waffe nachzuladen, bevor du sie erneut abfeuern kannst."
+                }
+            }
+        },
+        "tj26lbNkwy8bORF4": {
+            "name": "Verbessertes Zepter",
+            "attack": "Angriff"
+        },
+        "833yZWe1aJGxUH0M": {
+            "name": "Verbesserter Krummsäbel",
+            "attack": "Angriff"
+        },
+        "00Cz6w2hSlb4ccrR": {
+            "name": "Verbesserte Schattenklinge",
+            "attack": "Angriff",
+            "effects": {
+                "V0e5hnCsPQQ3Tope": {
+                    "name": "Außerweltlich",
+                    "description": "Bei einem erfolgreichen Angriff kannst du physischen oder magischen Schaden zufügen."
+                }
+            }
+        },
+        "6ZWl6ARfvYBaAMwY": {
+            "name": "Verbesserter Kurzbogen",
+            "attack": "Angriff"
+        },
+        "Mn8ja5Oi1sXvvPSk": {
+            "name": "Verbesserter Kurzstab",
+            "attack": "Angriff"
+        },
+        "rSyBNRwemBVuTo3H": {
+            "name": "Verbessertes Kurzschwert",
+            "attack": "Angriff",
+            "effects": {
+                "UW2fqbhBqvnK1coG": {
+                    "name": "Gepaart",
+                    "description": "Rang dieser Sekundärwaffe + 1 auf Schaden deiner Primärwaffe gegen Ziele innerhalb unmittelbarer Distanz"
+                }
+            }
+        },
+        "nMuF8ZDZ2aXZVTg6": {
+            "name": "Verbesserter Kleiner Dolch",
+            "attack": "Angriff",
+            "effects": {
+                "PMXG4l85UkXRf41E": {
+                    "name": "Gepaart",
+                    "description": "Rang dieser Sekundärwaffe + 1 auf Schaden deiner Primärwaffe gegen Ziele innerhalb unmittelbarer Distanz"
+                }
+            }
+        },
+        "j5Pt1thLfcvopBij": {
+            "name": "Verbesserter Spieß",
+            "attack": "Angriff"
+        },
+        "IGSI6Ez0NhbC6NsL": {
+            "name": "Verbesserte Wurfmesser",
+            "attack": "Angriff"
+        },
+        "bxt3NsbMqTSdI5ab": {
+            "name": "Verbesserter Langschild",
+            "attack": "Angriff",
+            "effects": {
+                "tkNEA1PO3jEFhKCa": {
+                    "name": "Barriere",
+                    "description": "Rang der Waffe + 1 auf Rüstungswert; –1 auf Ausweichen"
+                },
+                "XugJeHJdnC6IymSa": {
+                    "name": "Barriere",
+                    "description": "Rang der Waffe + 1 auf Rüstungswert; –1 auf Ausweichen"
+                }
+            }
+        },
+        "rLQqUhtDXphRwS49": {
+            "name": "Verbesserter Gewundener Dolch",
+            "attack": "Angriff",
+            "effects": {
+                "K01s0M74uR6aWPp5": {
+                    "name": "Durchdringend",
+                    "description": "Schaden durch diese Waffe behandelt die Mittlere Schwelle des Ziels, als hätte sie einen Malus von –2."
+                }
+            }
+        },
+        "6d9B2b5X2d2U56jt": {
+            "name": "Verbesserter Zauberstab",
+            "attack": "Angriff"
+        },
+        "pxaN4ZK4eqKrjtWj": {
+            "name": "Verbesserter Kriegshammer",
+            "attack": "Angriff",
+            "effects": {
+                "KvdwqkM3ErLxMzDq": {
+                    "name": "Schwer",
+                    "description": "–1 auf Ausweichen"
+                }
+            }
+        },
+        "ftTp8VlsBQ1r4LFD": {
+            "name": "Verbesserte Peitsche",
+            "attack": "Angriff"
+        },
+        "av9MsZ7cdQFnVPy3": {
+            "name": "Verbessertes Peitschenschwert",
+            "attack": "Angriff"
+        },
+        "ESRFti01kkNdi1Y4": {
+            "name": "Unendlicher Stab",
+            "attack": "Angriff"
+        },
+        "DT1lcITh681IiDoC": {
+            "name": "Wurfspeere",
+            "attack": "Angriff"
+        },
+        "ykuXSEA6GLjrApt3": {
+            "name": "Katana",
+            "attack": "Angriff",
+            "actions": {
+                "gvtWBJWDlKyv1XyC": {
+                    "name": "Schnell",
+                    "description": "Wenn du einen Angriff ausführst, kannst du 1 Stress markieren, um eine weitere Kreatur innerhalb der Distanz anzugreifen."
+                }
+            }
+        },
+        "q382JqMkqLaaFLIr": {
+            "name": "Stab des Hüters",
+            "attack": "Angriff",
+            "effects": {
+                "Ah2Fgx3T8aARNa4N": {
+                    "name": "Zuverlässig",
+                    "description": "<p>+1 auf Angriffswürfe</p>"
+                }
+            }
+        },
+        "U8gfyvxoHm024inM": {
+            "name": "Schlagringmesser",
+            "attack": "Angriff"
+        },
+        "SFqganS8Du4aEKjQ": {
+            "name": "Knöchelsporne",
+            "attack": "Angriff"
+        },
+        "ijWppQzSOqVCb3rE": {
+            "name": "Doppelaxt",
+            "attack": "Angriff",
+            "effects": {
+                "vT53HtlnRIJzmU89": {
+                    "name": "Schützend",
+                    "description": "@Resolve[@item.itemFeatures.protective.config.value|sign]{Rang des Gegenstands} auf deinen Rüstungswert"
+                }
+            }
+        },
+        "jRNJ6Td4HD4tnzVc": {
+            "name": "Lanze",
+            "attack": "Angriff",
+            "effects": {
+                "zj1ddWCXh6TuGr3c": {
+                    "name": "Unhandlich",
+                    "description": "–1 auf Geschick"
+                }
+            }
+        },
+        "gA2tiET9VHGhwMoO": {
+            "name": "Legendärer Arkaner Rollstuhl",
+            "attack": "Angriff",
+            "effects": {
+                "TvsoAiqHCwgtYat1": {
+                    "name": "Zuverlässig",
+                    "description": "+1 auf Angriffswürfe"
+                }
+            }
+        },
+        "umADDPYCaykXDc1v": {
+            "name": "Legendäre Arkane Kampfhandschuhe",
+            "attack": "Angriff"
+        },
+        "jmRtj4MwJCuSQUx7": {
+            "name": "Legendäres Arkanes Gewehr",
+            "attack": "Angriff",
+            "actions": {
+                "hYAHv9sRJB8FhWyF": {
+                    "name": "Gezielt",
+                    "description": "Dein Angriff hat einen Nachteil, wenn sich das Ziel innerhalb sehr kurzer Distanz zu dir oder innerhalb unmittelbarer Distanz zu einem verbündeten Charakter befindet. Du kannst 1 Stress markieren, um diesen Malus zu ignorieren."
+                }
+            }
+        },
+        "1nztpLzoHGfbKf5x": {
+            "name": "Legendäre Streitaxt",
+            "attack": "Angriff"
+        },
+        "8fI83sPiphLrFTEV": {
+            "name": "Legendärer Schlagring",
+            "attack": "Angriff"
+        },
+        "PLcIKxRe6Cz4nfpZ": {
+            "name": "Legendäres Leuchtschwert",
+            "attack": "Angriff"
+        },
+        "y3hfTPfZhMognyaJ": {
+            "name": "Legendäres Breitschwert",
+            "attack": "Angriff",
+            "effects": {
+                "7X0E1KJOFj34mC44": {
+                    "name": "Zuverlässig",
+                    "description": "+1 auf Angriffswürfe"
+                }
+            }
+        },
+        "g0N4M8oEQX0vs7tU": {
+            "name": "Legendärer Zauberdolch",
+            "attack": "Angriff"
+        },
+        "1G6xX2QL9O0Rsgz7": {
+            "name": "Legendäre Armbrust",
+            "attack": "Angriff"
+        },
+        "Rpyz0jbFJ1SwqfyD": {
+            "name": "Legendäres Entermesser",
+            "attack": "Angriff"
+        },
+        "GmTg3Fdne1UPNs8t": {
+            "name": "Legendärer Dolch",
+            "attack": "Angriff"
+        },
+        "o3rsLvImcLAx5TvD": {
+            "name": "Legendärer Dualstab",
+            "attack": "Angriff"
+        },
+        "9r1Ah2X49BoYjduH": {
+            "name": "Legendäres Verzaubertes Chakram",
+            "attack": "Angriff",
+            "actions": {
+                "DgcClkP4KaQpNhUD": {
+                    "name": "Querschläger",
+                    "description": "Wenn du einen Angriff ausführst, kannst du 1 Stress markieren, um mit diesem Angriff eine weitere Kreatur innerhalb sehr kurzer Distanz zum ersten Ziel anzugreifen."
+                }
+            }
+        },
+        "AXYN3a2sYXaNhtYX": {
+            "name": "Legendärer Kampfumhang",
+            "attack": "Angriff",
+            "effects": {
+                "GrtsRfCZH1IOkgje": {
+                    "name": "Gepolstert",
+                    "description": "@Resolve[@item.tier + 1|sign]{+2} auf Schadensschwellen."
+                }
+            }
+        },
+        "hpKzXkr33yxA8bKh": {
+            "name": "Legendäre Konzentrationsrunen",
+            "attack": "Angriff",
+            "effects": {
+                "urUpY16MvP1UGWyK": {
+                    "name": "Konzentriert",
+                    "description": "<p>+1 auf Schaden der Primärwaffe gegen Ziele innerhalb sehr kurzer Distanz.</p>"
+                }
+            }
+        },
+        "PReWrfuPjoNQuieo": {
+            "name": "Legendäre Leuchtende Ringe",
+            "attack": "Angriff"
+        },
+        "IrtUj0UntBMNn49G": {
+            "name": "Legendärer Enterhaken",
+            "attack": "Angriff"
+        },
+        "jDtvEabkHY1GFgfc": {
+            "name": "Legendärer Großstab",
+            "attack": "Angriff"
+        },
+        "zMZ46F9VR7zdTxb9": {
+            "name": "Legendäres Großschwert",
+            "attack": "Angriff",
+            "effects": {
+                "1KL9dbLMzdmDqr6X": {
+                    "name": "Massiv",
+                    "description": "–1 auf Ausweichen"
+                }
+            }
+        },
+        "1AuMNiJz96Ez9fur": {
+            "name": "Legendäre Hellebarde",
+            "attack": "Angriff",
+            "effects": {
+                "MmVRlnSLFWBfNJlB": {
+                    "name": "Unhandlich",
+                    "description": "–1 auf Geschick"
+                }
+            }
+        },
+        "0HmhnZnv1I6uX69c": {
+            "name": "Legendäre Geheiligte Axt",
+            "attack": "Angriff"
+        },
+        "32nYyMaeDWaakSxz": {
+            "name": "Legendäre Hand-Armbrust",
+            "attack": "Angriff"
+        },
+        "DWLkswhluXuMy3bB": {
+            "name": "Legendäre Handrunen",
+            "attack": "Angriff"
+        },
+        "OSfGNf9RQMbwf0Wm": {
+            "name": "Legendäres Beil",
+            "attack": "Angriff",
+            "actions": {
+                "sE7LyJkbAZMXTGH3": {
+                    "name": "Nachsetzen",
+                    "description": "Bei einem erfolgreichen Angriff mit deiner Primärwaffe innerhalb unmittelbarer Distanz kannst du 1 Stress markieren, um für diesen Angriff einen Bonus von +1 auf deine Übung zu erhalten."
+                }
+            },
+            "effects": {
+                "r37xG24Qrx3q4ObR": {
+                    "name": "Nachsetzen",
+                    "description": "Du hast für diesen Angriff einen Bonus von +1 auf deine Übung."
+                }
+            }
+        },
+        "S6nB0CNlzdU05o5U": {
+            "name": "Legendärer Schwerer Rollstuhl",
+            "attack": "Angriff",
+            "effects": {
+                "1godgiqdDADyR0Tw": {
+                    "name": "Schwer",
+                    "description": "–1 auf Ausweichen"
+                }
+            }
+        },
+        "Gcv63k64TPyOHADo": {
+            "name": "Legendäres Katana",
+            "attack": "Angriff",
+            "actions": {
+                "VJCNMcl7MoJWwuFl": {
+                    "name": "Schnell",
+                    "description": "Wenn du einen Angriff ausführst, kannst du 1 Stress markieren, um eine weitere Kreatur innerhalb der Distanz anzugreifen."
+                }
+            }
+        },
+        "Xt8tVSn5Fu6ly6LF": {
+            "name": "Legendärer Leichter Rollstuhl",
+            "attack": "Angriff"
+        },
+        "Utt1GpoH1fhaTOtN": {
+            "name": "Legendärer Langbogen",
+            "attack": "Angriff",
+            "effects": {
+                "004BkCQeQzuMVGS3": {
+                    "name": "Unhandlich",
+                    "description": "–1 auf Geschick"
+                }
+            }
+        },
+        "14abPqQcROJfDChR": {
+            "name": "Legendäres Langschwert",
+            "attack": "Angriff"
+        },
+        "RsDsy7tIhrhaAQQc": {
+            "name": "Legendärer Streitkolben",
+            "attack": "Angriff"
+        },
+        "iq6IwvqchkJO0IOH": {
+            "name": "Legendärer Nebenhand-Schlagring",
+            "attack": "Angriff",
+            "effects": {
+                "5vwZnbIvZmUi4tZM": {
+                    "name": "Gepaart",
+                    "description": "Rang dieser Sekundärwaffe + 1 auf Schaden deiner Primärwaffe gegen Ziele innerhalb unmittelbarer Distanz"
+                }
+            }
+        },
+        "1ZciqG7vIKLYpKsP": {
+            "name": "Legendärer Kampfstab",
+            "attack": "Angriff"
+        },
+        "BakN97v4jTePcXiZ": {
+            "name": "Legendäres Rapier",
+            "attack": "Angriff"
+        },
+        "mcj3CPkcSSDdAcBB": {
+            "name": "Legendäre Wiederkehrende Klinge",
+            "attack": "Angriff"
+        },
+        "21CYHEkNQBzKDrKF": {
+            "name": "Legendärer Seilpfeil",
+            "attack": "Angriff"
+        },
+        "A28WL9E2lJ3iLZHW": {
+            "name": "Legendärer Rundschild",
+            "attack": "Angriff",
+            "effects": {
+                "EixxJrRHyc6kj3Wg": {
+                    "name": "Schützend",
+                    "description": "@Resolve[@item.itemFeatures.protective.config.value|sign]{Rang des Gegenstands} auf deinen Rüstungswert"
+                }
+            }
+        },
+        "xEUOz7gIfw3eTD1r": {
+            "name": "Legendärer Runenschild",
+            "attack": "Angriff",
+            "effects": {
+                "rTFu4NUuHm9UiJr6": {
+                    "name": "Schützend",
+                    "description": "@Resolve[@item.itemFeatures.protective.config.value|sign]{Rang des Gegenstands} auf deinen Rüstungswert"
+                }
+            }
+        },
+        "aXUIWaTDOYbp7aMa": {
+            "name": "Legendäre Runenschlosspistole",
+            "attack": "Angriff",
+            "actions": {
+                "F5YMvafEsSwp8pqU": {
+                    "name": "Nachladen",
+                    "description": "Nachdem du einen Angriff durchgeführt hast, würfle 1W6. Bei einer 1 musst du 1 Stress markieren, um die Waffe nachzuladen, bevor du sie erneut abfeuern kannst."
+                }
+            }
+        },
+        "IZ4CWNxfuM46JeCN": {
+            "name": "Legendäres Zepter",
+            "attack": "Angriff"
+        },
+        "EsFsgaEUdJJRCklS": {
+            "name": "Legendärer Krummsäbel",
+            "attack": "Angriff"
+        },
+        "vt7KdwDdPHJKHcFt": {
+            "name": "Legendäre Schattenklinge",
+            "attack": "Angriff",
+            "effects": {
+                "UHHgw8PZ4LfJ9d2f": {
+                    "name": "Außerweltlich",
+                    "description": "Bei einem erfolgreichen Angriff kannst du physischen oder magischen Schaden zufügen."
+                }
+            }
+        },
+        "j7kp36jaetfn5jb3": {
+            "name": "Legendärer Kurzbogen",
+            "attack": "Angriff"
+        },
+        "D3SbNvNJZAFuzfhg": {
+            "name": "Legendärer Kurzstab",
+            "attack": "Angriff"
+        },
+        "dEumq3BIZBk5xYTk": {
+            "name": "Legendäres Kurzschwert",
+            "attack": "Angriff",
+            "effects": {
+                "ebloMf4gItx38xkZ": {
+                    "name": "Gepaart",
+                    "description": "Rang dieser Sekundärwaffe + 1 auf Schaden deiner Primärwaffe gegen Ziele innerhalb unmittelbarer Distanz"
+                }
+            }
+        },
+        "Px3Rh3kIvAqyISxJ": {
+            "name": "Legendärer Kleiner Dolch",
+            "attack": "Angriff",
+            "effects": {
+                "WAqE3sZFkTefglDq": {
+                    "name": "Gepaart",
+                    "description": "Rang dieser Sekundärwaffe + 1 auf Schaden deiner Primärwaffe gegen Ziele innerhalb unmittelbarer Distanz"
+                }
+            }
+        },
+        "4e5pWxi2qohuGsWh": {
+            "name": "Legendärer Spieß",
+            "attack": "Angriff"
+        },
+        "dSIYc8RYX4el8IXg": {
+            "name": "Legendäre Wurfmesser",
+            "attack": "Angriff"
+        },
+        "MaJIROht7A9LxIZx": {
+            "name": "Legendärer Langschild",
+            "attack": "Angriff",
+            "effects": {
+                "lBJMzxdGO2nJdTQS": {
+                    "name": "Barriere",
+                    "description": "Rang der Waffe + 1 auf Rüstungswert; –1 auf Ausweichen"
+                },
+                "1fgUIaXl6VQrhP7j": {
+                    "name": "Barriere",
+                    "description": "Rang der Waffe + 1 auf Rüstungswert; –1 auf Ausweichen"
+                }
+            }
+        },
+        "ayhbVOYel64OfAf0": {
+            "name": "Legendärer Gewundener Dolch",
+            "attack": "Angriff",
+            "effects": {
+                "GO8iqrbZmjL1LyMi": {
+                    "name": "Durchdringend",
+                    "description": "Schaden durch diese Waffe behandelt die Mittlere Schwelle des Ziels, als hätte sie einen Malus von –2."
+                }
+            }
+        },
+        "wPjg0LufJH9vUfVM": {
+            "name": "Legendärer Zauberstab",
+            "attack": "Angriff"
+        },
+        "W9ymfEDck2icfvla": {
+            "name": "Legendärer Kriegshammer",
+            "attack": "Angriff",
+            "effects": {
+                "hKvwLqCltaPV1C7n": {
+                    "name": "Schwer",
+                    "description": "–1 auf Ausweichen"
+                }
+            }
+        },
+        "Wcdbf6yS3LEt7nsg": {
+            "name": "Legendäre Peitsche",
+            "attack": "Angriff"
+        },
+        "LRCNRIWaS7Akio1t": {
+            "name": "Legendäres Peitschenschwert",
+            "attack": "Angriff"
+        },
+        "iaGnlUkShBgdeMo0": {
+            "name": "Leichter Rollstuhl",
+            "attack": "Angriff"
+        },
+        "YfVs6Se903az4Yet": {
+            "name": "Langbogen",
+            "attack": "Angriff",
+            "effects": {
+                "9gKDF96uId07289w": {
+                    "name": "Unhandlich",
+                    "description": "–1 auf Geschick"
+                }
+            }
+        },
+        "Iv8BZM1R24QMT72M": {
+            "name": "Langschwert",
+            "attack": "Angriff"
+        },
+        "HBoBo6aPc32Sp23n": {
+            "name": "Möbiuskugel",
+            "attack": "Angriff"
+        },
+        "cKQCDyM2UopDL9zF": {
+            "name": "Streitkolben",
+            "attack": "Angriff"
+        },
+        "XKBmBUEoGLdLcuqQ": {
+            "name": "Magische Kugel",
+            "attack": "Angriff"
+        },
+        "jGykNGQiKm63tCiE": {
+            "name": "Magus-Revolver",
+            "attack": "Angriff"
+        },
+        "Gi26Zk9VqlAAgx3E": {
+            "name": "Meridian-Entermesser",
+            "attack": "Angriff"
+        },
+        "BdLfy5i488VZgkjP": {
+            "name": "Midas-Sense",
+            "attack": "Angriff",
+            "actions": {
+                "A6lC0N6hQhqFTqCx": {
+                    "name": "Habgierig",
+                    "description": "Gib eine Handvoll Gold aus, um einen Bonus von +1 auf deine Übung bei einem Schadenswurf zu erhalten."
+                }
+            },
+            "effects": {
+                "zkfYb3BZcBjQJ9Bw": {
+                    "name": "Habgier",
+                    "description": "<p>Gib eine Handvoll Gold aus, um einen +1 Bonus auf deine Übung bei einem Schadenswurf zu erhalten.</p>"
+                }
+            }
+        },
+        "D3Be5TzOLF4T08De": {
+            "name": "Nebenhand-Schlagring",
+            "attack": "Angriff",
+            "effects": {
+                "I3wflHo4lw4LE4Gu": {
+                    "name": "Gepaart",
+                    "description": "<p>Addiere den Rang dieser Sekundärwaffe + 1 zum Schaden deiner Primärwaffe gegen Ziele innerhalb unmittelbarer Distanz</p>"
+                }
+            }
+        },
+        "taAZDkDCpeNgxhnn": {
+            "name": "Parierdolch",
+            "attack": "Angriff"
+        },
+        "y5eF0ORiMmJLlKvz": {
+            "name": "Platin-Estoc",
+            "attack": "Angriff"
+        },
+        "bW3xw5S9DbaLCN3E": {
+            "name": "Krafthandschuh",
+            "attack": "Angriff",
+            "actions": {
+                "eEbxZKVYLmVRQ20C": {
+                    "name": "Aufladen",
+                    "description": "Markiere 1 Stress, um einen Bonus von +1 auf deine Übung beim Angriff mit deiner Primärwaffe zu erhalten."
+                }
+            },
+            "effects": {
+                "U9VqbdZzzA1KZmME": {
+                    "name": "Aufgeladen",
+                    "description": "Markiere 1 Stress, um einen Bonus von +1 auf deine Übung beim Angriff mit deiner Primärwaffe zu erhalten."
+                }
+            }
+        },
+        "SxcblanBvqaest3A": {
+            "name": "Zielsplitter",
+            "attack": "Angriff"
+        },
+        "mlIj88p1wcQNjEDG": {
+            "name": "Kampfstab",
+            "attack": "Angriff"
+        },
+        "zkAgEW6zMkRZalEm": {
+            "name": "Rapier",
+            "attack": "Angriff"
+        },
+        "P6Mw0SNcbLzsUGsl": {
+            "name": "Klingendraht",
+            "attack": "Angriff",
+            "actions": {
+                "WEj9asBFTeuvpcgu": {
+                    "name": "Umschlingend",
+                    "description": "Bei einem erfolgreichen Angriff mit deiner Primärwaffe gegen ein Ziel innerhalb sehr kurzer Distanz kannst du 1 Hoffnung einsetzen, um das Ziel vorübergehend Verwundbar zu machen."
+                }
+            },
+            "effects": {
+                "HzbHFY6UixXLRSNu": {
+                    "name": "Umschlingend"
+                }
+            }
+        },
+        "i8CqVTzqoRoCewNe": {
+            "name": "Teleskopsäbel",
+            "attack": "Angriff"
+        },
+        "FtsQGwOg3r8uUCST": {
+            "name": "Wiederkehrende Axt",
+            "attack": "Angriff"
+        },
+        "4fQpVfQ3NVwTHStA": {
+            "name": "Wiederkehrende Klinge",
+            "attack": "Angriff"
+        },
+        "E9QDh5o9eQ1Qx0kH": {
+            "name": "Pralläxte",
+            "attack": "Angriff"
+        },
+        "xK7Qo8WuldU8BhY0": {
+            "name": "Raureifzepter",
+            "attack": "Angriff",
+            "actions": {
+                "LYqVHYFcuJlf6omC": {
+                    "name": "Gefrierend",
+                    "description": "Wenn ein Ziel durch einen Angriff mit dieser Waffe 2 oder mehr TP markiert, wird es vorübergehend Festgesetzt."
+                }
+            },
+            "effects": {
+                "2iYaP8XdKTfwBw6A": {
+                    "name": "Gefrierend"
+                }
+            }
+        },
+        "2wKH8UalLK4UDYHV": {
+            "name": "Raketenhammer",
+            "attack": "Angriff",
+            "actions": {
+                "xd2N3IRFkGcy9byh": {
+                    "name": "Erschüttern",
+                    "description": "Bei einem erfolgreichen Angriff kannst du 1 Hoffnung einsetzen, um das Ziel bis in weite Distanz zurückzustoßen."
+                }
+            }
+        },
+        "DvImRaqS9aW4WWSn": {
+            "name": "Seilpfeil",
+            "attack": "Angriff"
+        },
+        "mxwWKDujgsRcZWPT": {
+            "name": "Rundschild",
+            "attack": "Angriff",
+            "effects": {
+                "eV4lFIpQMiKERj4U": {
+                    "name": "Schützend",
+                    "description": "@Resolve[@item.itemFeatures.protective.config.value|sign]{Rang des Gegenstands} auf deinen Rüstungswert"
+                }
+            }
+        },
+        "nuTwQsR2XTOsVfbR": {
+            "name": "Runenschild",
+            "attack": "Angriff",
+            "effects": {
+                "fvnsHVPTnaKhNLjH": {
+                    "name": "Schützend",
+                    "description": "@Resolve[@item.itemFeatures.protective.config.value|sign]{Rang des Gegenstands} auf deinen Rüstungswert"
+                }
+            }
+        },
+        "g0dQGIQONpSoYtOa": {
+            "name": "Runenschlosspistole",
+            "attack": "Angriff",
+            "actions": {
+                "BSjjwnxjP7knntm9": {
+                    "name": "Nachladen",
+                    "description": "Nachdem du einen Angriff durchgeführt hast, würfle 1W6. Bei einer 1 musst du 1 Stress markieren, um die Waffe nachzuladen, bevor du sie erneut abfeuern kannst."
+                }
+            }
+        },
+        "EG6mZhr3ib56r974": {
+            "name": "Runen des Ruins",
+            "attack": "Angriff"
+        },
+        "GZh345N8fmuS4Jeh": {
+            "name": "Zepter",
+            "attack": "Angriff"
+        },
+        "acPGwIaUhx3R0mTq": {
+            "name": "Zepter von Elias",
+            "attack": "Angriff"
+        },
+        "813nH6tqOjBEvJMV": {
+            "name": "Krummsäbel",
+            "attack": "Angriff"
+        },
+        "OymmLywAhtBbjYjP": {
+            "name": "Gliederstab",
+            "attack": "Angriff",
+            "effects": {
+                "DQ783nkboRdHiAdK": {
+                    "name": "Doppelwirkung",
+                    "description": "+1 auf Rüstungswert; +1 auf Schaden der Primärwaffe innerhalb unmittelbarer Distanz"
+                },
+                "iNCNhj2WdjpeJ0WX": {
+                    "name": "Doppelwirkung",
+                    "description": "+1 auf Rüstungswert; +1 auf Schaden der Primärwaffe innerhalb unmittelbarer Distanz"
+                }
+            }
+        },
+        "bMgJ1MBDbcr5H6nZ": {
+            "name": "Abgetrennte Drachenklaue",
+            "attack": "Angriff",
+            "actions": {
+                "BoXPTrrbKLZ2ZnHf": {
+                    "name": "Zerstörung",
+                    "description": "Bei einem erfolgreichen Angriff müssen alle gegnerischen Charaktere innerhalb sehr kurzer Distanz 1 Stress markieren."
+                }
+            },
+            "effects": {
+                "BKjcjKaFtV4IGfe5": {
+                    "name": "Zerstörerisch",
+                    "description": "–1 auf Agilität"
+                }
+            }
+        },
+        "GnllSqInVOWFX3qW": {
+            "name": "Schattenklinge",
+            "attack": "Angriff",
+            "effects": {
+                "z6IGOsdYUMPgaHMs": {
+                    "name": "Außerweltlich",
+                    "description": "Bei einem erfolgreichen Angriff kannst du physischen oder magischen Schaden zufügen."
+                }
+            }
+        },
+        "p9tdjQr2AZP19RYm": {
+            "name": "Kurzbogen",
+            "attack": "Angriff"
+        },
+        "vHDHG3STcxTEfYAM": {
+            "name": "Kurzstab",
+            "attack": "Angriff"
+        },
+        "cjGZpXCoshEqi1FI": {
+            "name": "Kurzschwert",
+            "attack": "Angriff",
+            "effects": {
+                "djNtNpasgNDRP8Dd": {
+                    "name": "Gepaart",
+                    "description": "<p>Addiere den Rang dieser Sekundärwaffe + 1 zum Schaden deiner Primärwaffe gegen Ziele innerhalb unmittelbarer Distanz</p>"
+                }
+            }
+        },
+        "DdJFKHZ6UqG1X2oR": {
+            "name": "Singendes Schwert",
+            "attack": "Angriff",
+            "actions": {
+                "tD3OR33TwHpqDyGy": {
+                    "name": "Stärkend",
+                    "description": "Wenn dir bei einem Angriff ein kritischer Erfolg gelingt, erhalten alle SC innerhalb kurzer Distanz 1 Hoffnung."
+                }
+            }
+        },
+        "1N1jggda5DfdzdMj": {
+            "name": "Raubhandschuhe",
+            "attack": "Angriff"
+        },
+        "OxsEmffWriiQmqJK": {
+            "name": "Spalthammer",
+            "attack": "Angriff",
+            "effects": {
+                "dhhIibfRBwCGZ6Ab": {
+                    "name": "Zerstörerisch",
+                    "description": "DAGGERHEART.CONFIG.WeaponFeature.destructive.effects.agility"
+                }
+            }
+        },
+        "wKklDxs5nkzILNp4": {
+            "name": "Kleiner Dolch",
+            "attack": "Angriff",
+            "effects": {
+                "HKh73AHxImdgxgTg": {
+                    "name": "Gepaart",
+                    "description": "Rang dieser Sekundärwaffe + 1 auf Schaden deiner Primärwaffe gegen Ziele innerhalb unmittelbarer Distanz"
+                }
+            }
+        },
+        "IneW8aOnetrUsM8r": {
+            "name": "Soldatenpike",
+            "attack": "Angriff",
+            "actions": {
+                "Y5HGiYOQ5Nd3W4zo": {
+                    "name": "Abgestützt",
+                    "description": "Wenn dir ein gegnerischer Charakter innerhalb der Distanz dieser Waffe Schaden zufügt, kannst du 2 Stress markieren, um ihn zu zwingen, 1 Trefferpunkt zu markieren."
+                }
+            }
+        },
+        "VpvBLIW3ilRr5cSA": {
+            "name": "Seelenkette",
+            "attack": "Angriff",
+            "actions": {
+                "cGTB3G8sp5XZhucX": {
+                    "name": "Auszehrend",
+                    "description": "Bei einem erfolgreichen Angriff kannst du 1 Hoffnung einsetzen, um das Ziel zu zwingen, 1 Stress zu markieren. Tut es das, löschst du 1 Stress."
+                }
+            }
+        },
+        "TF85tKJetUjLwh54": {
+            "name": "Spieß",
+            "attack": "Angriff"
+        },
+        "mLbmYF15wm1kckMk": {
+            "name": "Verzauberte Armreife",
+            "attack": "Angriff"
+        },
+        "O1w8KPYH85ZS8X64": {
+            "name": "Stachelbogen",
+            "attack": "Angriff"
+        },
+        "vzyzFwLUniWZV1rt": {
+            "name": "Stachelschild",
+            "attack": "Angriff",
+            "effects": {
+                "gz2f4hmXhl7hbM6p": {
+                    "name": "Doppelwirkung",
+                    "description": "+1 auf Rüstungswert; +1 auf Schaden der Primärwaffe innerhalb unmittelbarer Distanz"
+                },
+                "xLmqw1OcCztX7NI4": {
+                    "name": "Doppelwirkung",
+                    "description": "+1 auf Rüstungswert; +1 auf Schaden der Primärwaffe innerhalb unmittelbarer Distanz"
+                }
+            }
+        },
+        "xHpu0U3qcx81aKR6": {
+            "name": "Splitterschaftbogen",
+            "attack": "Angriff"
+        },
+        "tGWGWeNeEhnjTzif": {
+            "name": "Stab von Augma",
+            "attack": "Angriff",
+            "actions": {
+                "fdXtuFA7Sy6r2GOw": {
+                    "name": "Katalytisch",
+                    "description": "Bei einem erfolgreichen Angriff kannst du 1 Stress markieren, um einem verbündeten Charakter innerhalb kurzer Distanz einen Bonus von +3 auf seinen nächsten Angriffswurf zu geben."
+                }
+            },
+            "effects": {
+                "Nqr49MytiiDO6mRq": {
+                    "name": "Katalytisch",
+                    "description": "Du hast einen Bonus von +3 auf deinen nächsten Angriffswurf."
+                }
+            }
+        },
+        "U6bYGiG1NqvBbMzE": {
+            "name": "Sternenmetallklinge",
+            "attack": "Angriff"
+        },
+        "6bkbw4Ap644KZGvJ": {
+            "name": "Stahlhellebarde",
+            "attack": "Angriff"
+        },
+        "bzXbKmU27hs1eVkB": {
+            "name": "Großaxt des Sturmgottes",
+            "attack": "Angriff",
+            "actions": {
+                "go6bchi8pFs20jTQ": {
+                    "name": "Abprallen",
+                    "description": "Markiere 1 oder mehr Stress, um entsprechend viele Ziele innerhalb der Distanz des Angriffs zu treffen."
+                }
+            }
+        },
+        "1jOJHHKdtk3s2jaY": {
+            "name": "Lassomesser",
+            "attack": "Angriff"
+        },
+        "TVPCWnSELOVBv6G1": {
+            "name": "Flammenschwert",
+            "attack": "Angriff"
+        },
+        "jlLtgK468rO5IssR": {
+            "name": "Klauenmesser",
+            "attack": "Angriff"
+        },
+        "I1nDGpulg29GpWOW": {
+            "name": "Distelbogen",
+            "attack": "Angriff",
+            "effects": {
+                "8ZoLeBzHLXsGMUci": {
+                    "name": "Zuverlässig",
+                    "description": "+1 auf Angriffswürfe"
+                }
+            }
+        },
+        "0Hn5RQP1zXKCAxq9": {
+            "name": "Wurfmesser",
+            "attack": "Angriff"
+        },
+        "EaivcnHXjPcQr4OM": {
+            "name": "Tüftelhammer",
+            "attack": "Angriff",
+            "effects": {
+                "RuT7WwcbaHVqK6it": {
+                    "name": "Verlässlich",
+                    "description": "<p>+1 auf Angriffswürfe mit deiner Primärwaffe.</p>"
+                }
+            }
+        },
+        "C9aWpK1shVMWP4m5": {
+            "name": "Langschild",
+            "attack": "Angriff",
+            "effects": {
+                "8r0TcKWXboFV0eqS": {
+                    "name": "Barriere",
+                    "description": "Rang der Waffe + 1 auf Rüstungswert; –1 auf Ausweichen"
+                },
+                "tLRc4UAnGuIq7er3": {
+                    "name": "Barriere",
+                    "description": "Rang der Waffe + 1 auf Rüstungswert; –1 auf Ausweichen"
+                }
+            }
+        },
+        "DEKB75Vz2SW76Y4g": {
+            "name": "Gewundener Dolch",
+            "attack": "Angriff",
+            "effects": {
+                "aKvhaeboBrQhzJgq": {
+                    "name": "Durchdringend",
+                    "description": "Schaden durch diese Waffe behandelt die Mittlere Schwelle des Ziels, als hätte sie einen Malus von –2."
+                }
+            }
+        },
+        "zGm6Wa1fGF6cECY5": {
+            "name": "Urok-Breitschwert",
+            "attack": "Angriff"
+        },
+        "DspK6DRi6AjobBqQ": {
+            "name": "Nadel der Leere",
+            "attack": "Angriff"
+        },
+        "A7fiGMpCTZxecElO": {
+            "name": "Vorpalsplitter",
+            "attack": "Angriff",
+            "actions": {
+                "lwtLR9xWsREAonue": {
+                    "name": "Anvisiert",
+                    "description": "Wenn dir ein Waffenangriff misslingt, kannst du 1 Hoffnung einsetzen, damit dein nächster Waffenangriff erfolgreich ist."
+                }
+            }
+        },
+        "ItWisJFNGMNWeaCV": {
+            "name": "Zauberstab",
+            "attack": "Angriff"
+        },
+        "tP6vmnrmTq2h5sj7": {
+            "name": "Stab der Fesselung",
+            "attack": "Angriff",
+            "actions": {
+                "weRZBt9v1kjNh6wI": {
+                    "name": "Überzeugen",
+                    "description": "Bevor du einen Präsenzwurf durchführst, kannst du 1 Stress markieren, um einen Bonus von +2 auf das Ergebnis zu erhalten."
+                }
+            },
+            "effects": {
+                "mlgTXtMVMC83kUaZ": {
+                    "name": "Überzeugend",
+                    "description": "Du erhältst einen Bonus von +2 auf den Präsenzwurf"
+                }
+            }
+        },
+        "ZrRGNjGCgZTTfgDG": {
+            "name": "Stab von Essek",
+            "attack": "Angriff"
+        },
+        "Bm5jlRxmF5Yn72DV": {
+            "name": "Kriegswurfpfeil",
+            "attack": "Angriff"
+        },
+        "XQR4yGeYBtdu5sQz": {
+            "name": "Kriegspicke",
+            "attack": "Angriff",
+            "actions": {
+                "cLnI9hFkRUgW3VlN": {
+                    "name": "Tödlich",
+                    "description": "Wenn du Schweren Schaden zufügst, muss das Ziel einen zusätzlichen Trefferpunkt markieren."
+                }
+            }
+        },
+        "z6yEdFYQJ5IzgTX3": {
+            "name": "Kriegssense",
+            "attack": "Angriff",
+            "effects": {
+                "md3xTiCMlyMcKg5S": {
+                    "name": "Zuverlässig",
+                    "description": "+1 auf Angriffswürfe"
+                }
+            }
+        },
+        "ZXh1GQahBiODfSTC": {
+            "name": "Kriegshammer",
+            "attack": "Angriff",
+            "effects": {
+                "HT0SAlTBGKwolAOp": {
+                    "name": "Schwer",
+                    "description": "–1 auf Ausweichen"
+                }
+            }
+        },
+        "CmtWqw6DwoePnX7W": {
+            "name": "Peitsche",
+            "attack": "Angriff"
+        },
+        "ZGMykIDd2vqwACMF": {
+            "name": "Peitschenschwert",
+            "attack": "Angriff"
+        },
+        "8Z5QrThfwkYPXNco": {
+            "name": "Widogast-Amulett",
+            "attack": "Angriff"
+        },
+        "0XpSBYXxtywvBFQi": {
+            "name": "Yutari-Blutbogen",
+            "attack": "Angriff"
+        }
+    }
 }

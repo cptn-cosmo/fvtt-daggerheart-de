@@ -1,0 +1,802 @@
+{
+    "label": "Zufallstabellen",
+    "folders": {
+        "Core Rules": "Grundregeln",
+        "Hope & Fear": "Hope & Fear"
+    },
+    "mapping": {
+        "name": "name",
+        "description": "description",
+        "results": {
+            "path": "results",
+            "converter": "daggerheartDe"
+        }
+    },
+    "entries": {
+        "4SaO1I5qsUOoDGrE": {
+            "name": "Zusätzliche Verbrauchsgüter",
+            "description": "<p>Die folgende Tabelle enthält die Verbrauchsgüter aus der Erweiterung Hope &amp; Fear.</p>",
+            "results": {
+                "xUnewwxKXo80JVVZ": {
+                    "name": "Schutzkerze"
+                },
+                "H0xDtHBzZh52DBdV": {
+                    "name": "Iridischer Staub"
+                },
+                "AZ59NfNvC95ALSbn": {
+                    "name": "Verglasische Saat"
+                },
+                "x0dAGybr6pnhgnJE": {
+                    "name": "Bezoar des Mundschenks"
+                },
+                "IEj83oWX2iaoHFFN": {
+                    "name": "Moosmanteltrank"
+                },
+                "9zUd4dRlHet1sFcn": {
+                    "name": "Leierschwanz-Pastille"
+                },
+                "xtDJtE6JmcJiUbUO": {
+                    "name": "Phiole des Federfalls"
+                },
+                "LOc2MfQEFIncp6Ez": {
+                    "name": "Chimärenspeichel"
+                },
+                "tkYS8hFE3VnS4zVR": {
+                    "name": "Päckchen Weltraumstaub"
+                },
+                "nClc9NV4dwA9395F": {
+                    "name": "Pfeifenkraut"
+                },
+                "rgkYtT1oKnWU2jzz": {
+                    "name": "Pulver der Totenschau"
+                },
+                "GQavChjQ793uWfFL": {
+                    "name": "Salz der Monsterjagd"
+                },
+                "VzRhYmLnOF4ILU00": {
+                    "name": "Yakamelmilch"
+                },
+                "OISPlYxr2SJosCl7": {
+                    "name": "Glühmoospilz"
+                },
+                "rxiBe7fYRhVT0WBx": {
+                    "name": "Rotschleimöl"
+                },
+                "AUoqf6a6AmB9kXmt": {
+                    "name": "Sofortlager"
+                },
+                "j9uC3gF0Nk2x0wwT": {
+                    "name": "Bündel Spinnenbeine"
+                },
+                "M2YBIKNizEaicQCJ": {
+                    "name": "Ciskanische Nebelflasche"
+                },
+                "BcoqUhkRc5kAyDU1": {
+                    "name": "Schnappdornsaat"
+                },
+                "dMxgIH8vmhA0PRQL": {
+                    "name": "Irrwichtflasche"
+                },
+                "hwMNZGnzeOQG0vBz": {
+                    "name": "Schwerkraftbombe"
+                },
+                "Kye6O5loexCjns31": {
+                    "name": "Klatschblume"
+                },
+                "fngMtUjAdwnmHZXo": {
+                    "name": "Versetzungsmarke"
+                },
+                "V6oBKGcTQGCGxRRE": {
+                    "name": "Nachthexenstaub"
+                },
+                "KF4zDVXu59y4hwxr": {
+                    "name": "Selbstnähender Faden"
+                },
+                "9rkes3ekAwsb4Pqs": {
+                    "name": "Glück des Steinmetzes"
+                },
+                "zRJd5IPIlkU9rOcA": {
+                    "name": "Mnemonischer Trank"
+                },
+                "hAbQIfOWwWM4dOPX": {
+                    "name": "Salamandersalbe"
+                },
+                "1IQqd6DqW1UZ8StJ": {
+                    "name": "Grünschleimöl"
+                },
+                "uq0jDRqXmwMwUJCl": {
+                    "name": "Sonnenlichtkugel"
+                },
+                "Y3e9AYMCFKIqsilI": {
+                    "name": "Mondlichtkugel"
+                },
+                "N5RHc5pCJXOrWaga": {
+                    "name": "Midas-Fläschchen"
+                },
+                "AYxkT6DhPUvGS33R": {
+                    "name": "Stab der Umkehr"
+                },
+                "qaKLYnB5uLe1Jhw4": {
+                    "name": "Berserkergebräu"
+                },
+                "0Tf2zeny6wolkTz0": {
+                    "name": "Glutit-Scherbe"
+                },
+                "7bYAoVpwJc83Yync": {
+                    "name": "Arktizit-Scherbe"
+                },
+                "QO9l2y1365AS3wSN": {
+                    "name": "Fulgurit-Scherbe"
+                },
+                "2Sk0tylbjhn44Aq2": {
+                    "name": "Trunk des Demiurgen"
+                },
+                "Ln5Utr2kvblhmpzG": {
+                    "name": "Hahnenkrallentee"
+                },
+                "NJvr6GgoQKiv5d8d": {
+                    "name": "Trank der Wachsamkeit"
+                },
+                "tMoESduVpJLZtOIs": {
+                    "name": "Kakophonisches Gebräu"
+                },
+                "ELe3GE045v8vnnV2": {
+                    "name": "Albtraummet"
+                },
+                "GGqr6BowmevJ0S27": {
+                    "name": "Bannpfahl"
+                },
+                "DTiPOwfxGnRqRPHX": {
+                    "name": "Leichentuch des Seelengeleits"
+                },
+                "bBAHNjCGV6dLkilR": {
+                    "name": "Phiole mit Tiefseetinte"
+                },
+                "aAeDBQKEhMCEfC7p": {
+                    "name": "Mesmers Tonikum"
+                },
+                "KJCUM3AFnfjxB8vG": {
+                    "name": "Unsichtbarkeitstrank"
+                },
+                "FFFLnU9vMMLgzeio": {
+                    "name": "Formoidserum"
+                },
+                "Oo04blhtzhF816br": {
+                    "name": "Stahlhautsalbe"
+                },
+                "bRks6cAc9Id1AvbH": {
+                    "name": "Götterpomelo"
+                },
+                "W24BlP2UUV47ho4N": {
+                    "name": "Schlangenhautschnaps"
+                },
+                "TLYec5Gkwgz3fD4C": {
+                    "name": "Fluch der Magiekundigen"
+                },
+                "3zJZcixInfTFXJjJ": {
+                    "name": "Quintessenztrenner"
+                },
+                "pmsURZnCczGhmHYI": {
+                    "name": "Maske des widerhallenden Selbst"
+                },
+                "g0ECEWEuWBnGQqao": {
+                    "name": "Glocke des Nekrotrabers"
+                },
+                "8HkeTD9oca1qNPsX": {
+                    "name": "Drachenmantel"
+                },
+                "eg62D08eisRgb0VZ": {
+                    "name": "Trugschluss des Glücksspiels"
+                },
+                "2u3xASp0OB42GPIL": {
+                    "name": "Löwenherz-Tonikum"
+                },
+                "6kUYnZFUACIyqNEs": {
+                    "name": "Tränen des unsterblichen Helden"
+                },
+                "zeYXrUwGxo3lLQ9O": {
+                    "name": "Trank des Federschritts"
+                }
+            }
+        },
+        "SEFcv9kGssQ5KbP8": {
+            "name": "Zusätzliche Ausrüstungsgegenstände",
+            "description": "<p>Die folgende Tabelle enthält die Ausrüstungsgegenstände aus der Erweiterung Hope &amp; Fear.</p>",
+            "results": {
+                "p9H5iNhv0w2ebhsB": {
+                    "name": "Krähenfüße"
+                },
+                "HTEdTSXQTInaNOrk": {
+                    "name": "Kletterhaken"
+                },
+                "cwfv1zPXePyM86PZ": {
+                    "name": "Kugellagerkugeln"
+                },
+                "1VA65Jg4QhfWGtly": {
+                    "name": "Dose mit Drachenstaub"
+                },
+                "CQpr6wi40Ab2I5Wk": {
+                    "name": "Nachtschwärmerring"
+                },
+                "xTKDGNZqM1k4Exbu": {
+                    "name": "Elfisches Fernrohr"
+                },
+                "3HHgn1kW7efw91xh": {
+                    "name": "Gourmet-Granulat"
+                },
+                "tvtkmuhRILG8iUyI": {
+                    "name": "Zerlegbare Stange"
+                },
+                "QskhgtQgCIpMhcfn": {
+                    "name": "Schwarzschwingen-Feder"
+                },
+                "oR5rCJp9q2APbNdF": {
+                    "name": "Silees Klappmesser"
+                },
+                "Dw3FrqQlGWSvdsDZ": {
+                    "name": "Aufziehspielzeug"
+                },
+                "ceCydjfHoHFVZxIl": {
+                    "name": "Gezinkte Würfel"
+                },
+                "I7EEGu5yFTft19ik": {
+                    "name": "Hohlrindenhorn"
+                },
+                "vUe9U5kYwnKr3kSw": {
+                    "name": "Selbstknotendes Seil"
+                },
+                "TahF93LK4N33u83r": {
+                    "name": "Diebeskompass"
+                },
+                "FV8wSjA1AkdZuZoR": {
+                    "name": "Glocke der Reisenden"
+                },
+                "3CFmAEv2QxK9ASrf": {
+                    "name": "Mandragorische Fackel"
+                },
+                "esKn5BELKRrm13TR": {
+                    "name": "Stiefel der geschmeidigen Mystik"
+                },
+                "Co80DXgPeCgLMRE8": {
+                    "name": "Krug des Zephyrs"
+                },
+                "eqVGWmOdXp5BBQkL": {
+                    "name": "Ring der Wiederkehr"
+                },
+                "yrLG2hKIKQSWw0XC": {
+                    "name": "Eisvogelnetz"
+                },
+                "MDUIgSUBG2msId1e": {
+                    "name": "Titanengürtel"
+                },
+                "t1tE9qx4wVN66HWL": {
+                    "name": "Eisenschleier"
+                },
+                "XpEiG7yy8dABLbWd": {
+                    "name": "Fellknäuelbeutel"
+                },
+                "0W0FpDk184ruuaZi": {
+                    "name": "Flüsterschritt-Fußkettchen"
+                },
+                "erewhBufWVFOkiRB": {
+                    "name": "Lupe der Verzauberung"
+                },
+                "5VYtRuY1YFyw14KB": {
+                    "name": "Eschers Spiegelkugel"
+                },
+                "nkmUbUlVhjuHnRHJ": {
+                    "name": "Falschspielermünze"
+                },
+                "77ZE08Q31J9KqkAt": {
+                    "name": "Glocke der Grabwacht"
+                },
+                "qlBeKOMFqvfy9M2C": {
+                    "name": "Reliquiar der blinden Heiligen"
+                },
+                "UsoDmUKeXkeWBAIL": {
+                    "name": "Karte der Enthüllung"
+                },
+                "Q9fdYGlGi22zUJXQ": {
+                    "name": "Dagginaes Obsidiantafel"
+                },
+                "kcOCOjnNTlgiH7dL": {
+                    "name": "Gadimans Rucksack"
+                },
+                "c0gvoz4YDWQ9U8L0": {
+                    "name": "Finsternismünze"
+                },
+                "80Vpe6cBWZWz7JMP": {
+                    "name": "Zauberhut"
+                },
+                "8wPWkehjz6hECgwW": {
+                    "name": "Ghulhauthandschuhe"
+                },
+                "UQz2cnPq7ZzEzc6a": {
+                    "name": "Handschuhe der Schnelligkeit"
+                },
+                "AsxejmO7ZIdoVRHp": {
+                    "name": "Talisman der Schlaflosigkeit"
+                },
+                "ahXuAJHmAkX5wnQf": {
+                    "name": "Wildreitsattel"
+                },
+                "ekn8eQFjwWahw8pP": {
+                    "name": "Seelenzwillings-Stirnreife"
+                },
+                "GVm79Wt1xOLjBuZm": {
+                    "name": "Orakel der Namen"
+                },
+                "XDuWTbTapvkNaQk8": {
+                    "name": "Brille der Feuerprobe"
+                },
+                "Pu100NBgVa3MVmpn": {
+                    "name": "Zweigesichtige Ägidenbrosche"
+                },
+                "KI3yvw3CF13mZvy5": {
+                    "name": "Rückstoß-Armbänder"
+                },
+                "PnKxG8LFXzKQeTke": {
+                    "name": "Kraftscheibe"
+                },
+                "DjSdruTIgbp7gKBA": {
+                    "name": "Maulwurfspfoten-Fäustlinge"
+                },
+                "SM0q7VyNqbzQiCxv": {
+                    "name": "Zeithüter-Anhänger"
+                },
+                "9RupLEN9BxdyXClU": {
+                    "name": "Eisendolch-Anhänger"
+                },
+                "fuqc1GNawNR4tegk": {
+                    "name": "Halsband des Aufstiegs"
+                },
+                "PHrSUchbx0yikhec": {
+                    "name": "Zeitliches Refugium"
+                },
+                "TRxlwjpMPchHTbOc": {
+                    "name": "Heldenhelm"
+                },
+                "XjJbO4GEvcy0Y8wz": {
+                    "name": "Ringe der Freundschaft"
+                },
+                "pvU35aTCy9QCLxUj": {
+                    "name": "Ringe der Kameradschaft"
+                },
+                "bC6exme7tVlvV26S": {
+                    "name": "Ringe des Bündnisses"
+                },
+                "uC4lee2DKh7IBQVy": {
+                    "name": "Stirnreif des Phobophagen"
+                },
+                "844eGNpSWZv7LmAb": {
+                    "name": "Stachelschal"
+                },
+                "TwjnOIYNtbGpcip3": {
+                    "name": "Raumsprung-Anhänger"
+                },
+                "0gkZ7KmCQ6rj7dhQ": {
+                    "name": "Portalrahmen"
+                },
+                "EJMsGzoaffwjIdiX": {
+                    "name": "Reliquie der Verbundenheit"
+                },
+                "HmolQNQPNqDtQ92V": {
+                    "name": "Reliquie der Weissagung"
+                }
+            }
+        },
+        "tF04P02yVN1YDVel": {
+            "name": "Verbrauchsgüter des Grundregelwerks",
+            "description": "<p>Die folgende Tabelle enthält die Verbrauchsgüter aus dem Daggerheart-Grundregelwerk.</p>",
+            "results": {
+                "HitkUdk2TJyIifWX": {
+                    "name": "Gewandtheitstrank"
+                },
+                "nXdPwzbs1TlhuAPG": {
+                    "name": "Stärkungstrank"
+                },
+                "3vNNo1oURhYA3ku3": {
+                    "name": "Kontrolltrank"
+                },
+                "eIfprIpZdRJCoBQ7": {
+                    "name": "Einstimmungstrank"
+                },
+                "LFWeiTR9rC34Tg03": {
+                    "name": "Charmetrank"
+                },
+                "9wcVzrpjZHL87dGg": {
+                    "name": "Erleuchtungstrank"
+                },
+                "1IBI7K2c7tyhq9nK": {
+                    "name": "Leichter Lebenstrank"
+                },
+                "1D9VOgGRjhy6eWqA": {
+                    "name": "Leichter Ausdauertrank"
+                },
+                "Nqj2K2UDP27sAkUK": {
+                    "name": "Grindelzahngift"
+                },
+                "6ynsrta3MiinHg38": {
+                    "name": "Varikblätter"
+                },
+                "UDPco0e4rvz8Ch8X": {
+                    "name": "Phiole mit Mondtröpfchen"
+                },
+                "xQV1Uvhy1TqjEpH1": {
+                    "name": "Instabile arkane Scherbe"
+                },
+                "pz4dXNbMYuSbFdzN": {
+                    "name": "Trank der Stabilität"
+                },
+                "sqdq6x4SEqLdHDPM": {
+                    "name": "Verstärktes Grindelzahngift"
+                },
+                "tceGvaaN4diOnr6V": {
+                    "name": "Verwandlungslehm"
+                },
+                "QtGq1JKzwBzWX6Sd": {
+                    "name": "Phiole mit Dunkelrauch"
+                },
+                "lidCdzbTqahcajZb": {
+                    "name": "Springwurz"
+                },
+                "m37ithF7wXFYrv6H": {
+                    "name": "Aufputschpulver"
+                },
+                "RFrvEnE7WyDw2YWK": {
+                    "name": "Lebenstrank"
+                },
+                "Lgs8ccMBUaq0XCHs": {
+                    "name": "Ausdauertrank"
+                },
+                "S2nsHwVRSFMbVlKh": {
+                    "name": "Rüstungsstopfer"
+                },
+                "B3cL4jMj0eaW8utR": {
+                    "name": "Kiemensalbe"
+                },
+                "sgkt4zYiFSQMOmvo": {
+                    "name": "Kopierpergament"
+                },
+                "CCuzy7Y3KasoCouV": {
+                    "name": "Verbesserte arkane Scherbe"
+                },
+                "TtXvBYeeMqQ4gDhO": {
+                    "name": "Starker Gewandtheitstrank"
+                },
+                "cRwTxLNJXMVKFW75": {
+                    "name": "Starker Stärkungstrank"
+                },
+                "q15EknW1P2cw4oyb": {
+                    "name": "Starker Kontrolltrank"
+                },
+                "tkj1X675uJMTkMTR": {
+                    "name": "Starker Einstimmungstrank"
+                },
+                "N6ImVJLHEOXxFSAE": {
+                    "name": "Starker Charmetrank"
+                },
+                "NuHqSzBX7daJRor8": {
+                    "name": "Starker Erleuchtungstrank"
+                },
+                "jpOQNSqbtl0ry3UU": {
+                    "name": "Blut des Yorgi"
+                },
+                "QQsRU8GRbQeFU3KP": {
+                    "name": "Homets geheimer Trank"
+                },
+                "UJfqKp0GtIrUEPyb": {
+                    "name": "Rotdornspeichel"
+                },
+                "VHCnZip35MMw57CG": {
+                    "name": "Zauberstein"
+                },
+                "zphlOIuZBXFZcEVa": {
+                    "name": "Mythischer Staub"
+                },
+                "bVFt8cYycBuUItfq": {
+                    "name": "Säurepaste"
+                },
+                "atidisB2nCu9CF3b": {
+                    "name": "Hoffnungsfackel"
+                },
+                "VQ75yVBccK73Gif3": {
+                    "name": "Starke arkane Scherbe"
+                },
+                "hPKdeNWzJqCuFfjX": {
+                    "name": "Federknochen"
+                },
+                "sh98CSXJL593xj0h": {
+                    "name": "Kreis der Leere"
+                },
+                "lL2638NxooIcWgfL": {
+                    "name": "Sonnenbaumsaft"
+                },
+                "xXPyThPKW3noUC1t": {
+                    "name": "Geiferzahngift"
+                },
+                "x2EnrXxULti4Chpb": {
+                    "name": "Starker Lebenstrank"
+                },
+                "2WsA7zyGFJROyf8n": {
+                    "name": "Starker Ausdauertrank"
+                },
+                "vNlix6NqUSWwq2MU": {
+                    "name": "Ogermoschus"
+                },
+                "iCj1YAinJxuGT2EN": {
+                    "name": "Flügelwuchs"
+                },
+                "mTq9bibanrSynx3t": {
+                    "name": "Krug der verlorenen Stimmen"
+                },
+                "oEKTJg1p52E1NVqm": {
+                    "name": "Drachenblütentee"
+                },
+                "viK90OvIqxwj8kcD": {
+                    "name": "Brückensaat"
+                },
+                "7bOHwnq9xyBXT0Or": {
+                    "name": "Schlafsaft"
+                },
+                "aF8qVVOuVHUCyDon": {
+                    "name": "Festmahl von Xuria"
+                },
+                "dXbNSYrZs1LpnX2D": {
+                    "name": "Verschmelzungshonig"
+                },
+                "YpBzj89kfEpjmhO7": {
+                    "name": "Schrumpftrank"
+                },
+                "3QHLVvfKx73UTKmm": {
+                    "name": "Wachstumstrank"
+                },
+                "C4MpR7mBHjIiPRzo": {
+                    "name": "Stein des Wissens"
+                },
+                "Z5UPngFMi7TSojoM": {
+                    "name": "Süßmoos"
+                },
+                "bMCETSm5oYxdpRyu": {
+                    "name": "Blendkugel"
+                },
+                "wkAnGk1yLHE6bzfr": {
+                    "name": "Todestee"
+                },
+                "XKAAfJUyqwRSRgh1": {
+                    "name": "Spiegel der Ringelblume"
+                },
+                "91ALaXvFQDOq5h2A": {
+                    "name": "Sterntropfen"
+                }
+            }
+        },
+        "S61Shlt2I5CbLRjz": {
+            "name": "Ausrüstungsgegenstände des Grundregelwerks",
+            "description": "<p>Die folgende Tabelle enthält die Ausrüstungsgegenstände aus dem Daggerheart-Grundregelwerk.</p>",
+            "results": {
+                "U0jqWUc9SVQTwZOt": {
+                    "name": "Hochwertiges Bettzeug"
+                },
+                "jsje2l4MxyDSeiQ5": {
+                    "name": "Trillerpfeife"
+                },
+                "OUEywrTcAKy9jOf2": {
+                    "name": "Angriffsköcher"
+                },
+                "jYHROKTetnH9U1NF": {
+                    "name": "Alistairs Fackel"
+                },
+                "1skyTdrVs2cPMbYd": {
+                    "name": "Sprechkugeln"
+                },
+                "ew7VM7lktgEHUVNh": {
+                    "name": "Handfesseln"
+                },
+                "ghM44MABWLVc0594": {
+                    "name": "Arkaner Umhang"
+                },
+                "NWltT1Sifub9cFxR": {
+                    "name": "Gewebtes Netz"
+                },
+                "2NbLnKKXmmx5m1Di": {
+                    "name": "Feuergefäß"
+                },
+                "COpKr1HYsR8Jkwyn": {
+                    "name": "Schwebender Stab"
+                },
+                "e1vjhShtDZSnVUNu": {
+                    "name": "Wandelstein"
+                },
+                "HIvObcLTrncfN7Qx": {
+                    "name": "Leere Kiste"
+                },
+                "fCgRZndg111RI8MC": {
+                    "name": "Seelentierdose"
+                },
+                "97oyM8w0xZjeQkeM": {
+                    "name": "Mörderpfeile"
+                },
+                "EY4Rtt8KDpjhTxCH": {
+                    "name": "Mutstein"
+                },
+                "XYORiEz8M7K3BNWM": {
+                    "name": "Skelettschlüssel"
+                },
+                "Yc3x5ifOASG15MrD": {
+                    "name": "Arkanes Prisma"
+                },
+                "akIE4Bu9zq6N4N0d": {
+                    "name": "Rezept für kleinen Ausdauertrank"
+                },
+                "GVUbOeXrT0TLPlW9": {
+                    "name": "Rezept für kleinen Lebenstrank"
+                },
+                "0FaxK5udut2y79B7": {
+                    "name": "Gepaarte Kompasse"
+                },
+                "R1iPLFiRgHFhm5x2": {
+                    "name": "Taktikgeist"
+                },
+                "MUWHmP6Bx55SSOpQ": {
+                    "name": "Geckohandschuhe"
+                },
+                "X2vU11ltW4aMbPcc": {
+                    "name": "Bestienkladde"
+                },
+                "SJmfB1HDxXJB6xyS": {
+                    "name": "Rezept für Phiole mit Dunkelrauch"
+                },
+                "dEyzIWTTbSk8LaoN": {
+                    "name": "Blutstein"
+                },
+                "sSwx1g6eqgLqPgBu": {
+                    "name": "Machtstein"
+                },
+                "DSPDKm53Mu6PeaK1": {
+                    "name": "Gleiter"
+                },
+                "SSuVJ6WbSdfpMxTx": {
+                    "name": "Ring der Stille"
+                },
+                "Fwq1wJzAGdO2rUWo": {
+                    "name": "Beruhigungsamulett"
+                },
+                "elle12djjCs3D6Vr": {
+                    "name": "Doppelflasche"
+                },
+                "yXyVHCrQEamt9DSt": {
+                    "name": "Beutel Wankelsand"
+                },
+                "mHlhtw9BRyMeeGvz": {
+                    "name": "Ring des Widerstands"
+                },
+                "5R86TY964aeYZxLa": {
+                    "name": "Phönixfeder"
+                },
+                "6ZhCovGbkTxRJFFx": {
+                    "name": "Wunderkästchen"
+                },
+                "UYHcpVuL9P26VPBM": {
+                    "name": "Reichweitentalisman"
+                },
+                "yOchOTcWwUwug2st": {
+                    "name": "Portalsaat"
+                },
+                "TFgxOPNDbLYDzxrl": {
+                    "name": "Herzblutkette"
+                },
+                "GcJEXPoMDxxWNYno": {
+                    "name": "Unsichtbarkeitsamulett"
+                },
+                "iyiOPysR6uQE7QXR": {
+                    "name": "Hoffnungsmedaillon"
+                },
+                "nsg8GxSABbvsZo5v": {
+                    "name": "Bodenloser Beutel"
+                },
+                "DFEA1djJSnstOXym": {
+                    "name": "Reliquie der Gewandtheit"
+                },
+                "xa075fPgUGCVVGiy": {
+                    "name": "Reliquie der Stärkung"
+                },
+                "zNS3a6JZLlLgXxXI": {
+                    "name": "Reliquie der Kontrolle"
+                },
+                "pf1zrtyDamclUpb5": {
+                    "name": "Reliquie der Einstimmung"
+                },
+                "JNsJQefAYXARnzcB": {
+                    "name": "Reliquie des Charmes"
+                },
+                "Bk2zTfHlpNg4f4AB": {
+                    "name": "Reliquie der Erleuchtung"
+                },
+                "BxB4fAXy57tWHc98": {
+                    "name": "Reliquie der Verfeinerung"
+                },
+                "b7JDKti5fXipswXs": {
+                    "name": "Libellenanhänger"
+                },
+                "ngpVKb5GIJySdf2Y": {
+                    "name": "Wasserwanderstiefel"
+                },
+                "IrKbVyqUcSruPPfZ": {
+                    "name": "Tönernes Seelentier"
+                },
+                "V1R3wUj4l7lnbph1": {
+                    "name": "Rezept für Mythischen Staub"
+                },
+                "0dFhkeOokjbwptHh": {
+                    "name": "Scherbe der Erinnerung"
+                },
+                "CLObmHdtId5fEs4n": {
+                    "name": "Juwel der Schnelligkeit"
+                },
+                "17Zw4Tl1s1h5cFZK": {
+                    "name": "Juwel der Kraft"
+                },
+                "6zmLU8WdmEWbIHBL": {
+                    "name": "Juwel der Präzision"
+                },
+                "AEeWEQnJwq51mBnM": {
+                    "name": "Juwel der Einsicht"
+                },
+                "SuymUKc0CeisDgm2": {
+                    "name": "Juwel der Verwegenheit"
+                },
+                "27LKVRatgX1asMpR": {
+                    "name": "Juwel der Klugheit"
+                },
+                "3A76l2jxYMqVfcQY": {
+                    "name": "Ring der unumstößlichen Entschlossenheit"
+                },
+                "dkLn9gwnlaD4kbZ2": {
+                    "name": "Gürtel der Einigkeit"
+                }
+            }
+        },
+        "I5L1dlgxXTNrCCkL": {
+            "name": "Zufällige Ziele",
+            "results": {
+                "LDuVbmdvhJiEOe7U": {
+                    "description": "<p>Einen oder mehrere wichtige Gegenstände beschaffen (erhalten oder stehlen).</p>"
+                },
+                "FxYpST4nQUTBp1mN": {
+                    "description": "<p>Einen oder mehrere Charaktere der Gegenseite gefangen nehmen.</p>"
+                },
+                "bTkZgxqEr4lNxzeK": {
+                    "description": "<p>Ein magisches Objekt aktivieren.</p>"
+                },
+                "T39LgOL1cw5AIY59": {
+                    "description": "<p>Einem Charakter etwas in die Schuhe schieben oder seinen Ruf schädigen.</p>"
+                },
+                "MHgv8dlrwA3ZmBKq": {
+                    "description": "<p>Die Gegenseite in die Enge oder in einen Hinterhalt treiben.</p>"
+                },
+                "4USCNNavzVvBqldn": {
+                    "description": "<p>Ein magisches Ritual, eine offizielle Zeremonie oder einen zeitaufwändigen Zauber aufhalten.</p>"
+                },
+                "gwZnWTauHsbb6rsr": {
+                    "description": "<p>Die Stellung halten – die Gegenseite daran hindern, einen bestimmten Bereich oder eine bestimmte Gruppe zu erreichen.</p>"
+                },
+                "beDIxxPyCCVa8nlE": {
+                    "description": "<p>Einer Zielperson gefälschte Beweise oder einen Peilsender unterschieben.</p>"
+                },
+                "C70V6prVmZd5VRV8": {
+                    "description": "<p>Einen bestimmten Ort vor dem Eintreffen einer anderen Gruppe sichern.</p>"
+                },
+                "i02rh05CvhHlKJCN": {
+                    "description": "<p>Die Gegenseite beschäftigen, um ihre Ressourcen zu schwächen oder sie abzulenken.</p>"
+                },
+                "AbNgD5GCbWuui9oP": {
+                    "description": "<p>Ein Gebäude, eine Statue, einen Schrein oder eine Waffe zerstören.</p>"
+                },
+                "TCrdyh3qhl2vtQxO": {
+                    "description": "<p>Eine Situation untersuchen, um bestehende Informationen zu bestätigen oder zu widerlegen.</p>"
+                }
+            }
+        }
+    }
+}

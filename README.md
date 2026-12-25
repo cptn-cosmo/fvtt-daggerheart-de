@@ -1,43 +1,65 @@
-# fvtt-daggerheart-es
+# Foundryborne – Deutsche Übersetzung
 
-Unofficial german translation of the Foundryborne Daggerheart system for FoundryVTT
+Deutsche Übersetzung für das [Foundryborne-Daggerheart-System](https://github.com/Foundryborne/daggerheart) in Foundry VTT: die gesamte Oberfläche und alle 15 Kompendien (über [Babele](https://gitlab.com/riccisi/foundryvtt-babele)).
 
-### Project status
+> [!IMPORTANT]
+> **Hope & Fear ist inoffiziell übersetzt.** Für die Inhalte aus „Hope & Fear“ gibt es noch keine offizielle deutsche Fassung. Namen, Begriffe und Regeltexte daraus sind eigene Übersetzungen und werden ersetzt, sobald offizielle Texte verfügbar sind. Darauf weist auch eine einmalige Chatnachricht an die SL beim ersten Start hin.
 
-This is a work in progress. Feel free to contribute.
+> [!WARNING]
+> **Dieses Repository muss privat bleiben.** Die Grundregeln verwenden den Wortlaut des deutschen Regelwerks. Vor einer Veröffentlichung müssen diese Texte entfernt werden, und zwar auch aus der Git-Historie. Sie liegen in `translations/*.json`, `compendium/`, `lang/de.json` und `glossary/`.
 
-### Install
+## Voraussetzungen
 
-For now, manually using the following link:
+| | Version |
+| --- | --- |
+| Foundry VTT | 14 |
+| Daggerheart-System | 2.14.1 |
+| Babele (benötigt libWrapper) | ab 2.9 |
 
+## Installation
+
+Weil das Repository privat ist, kann Foundry das Modul nicht über eine Manifest-URL installieren.
+
+1. `npm run pack` erzeugt `daggerheart-de.zip`.
+2. Das Archiv in den Ordner `Data/modules/` von Foundry entpacken. Es enthält bereits den Ordner `daggerheart-de`.
+3. In der Welt „Babele“, „libWrapper“ und dieses Modul aktivieren und als Sprache **Deutsch** einstellen.
+
+Bereits in der Welt vorhandene Akteure und Gegenstände bleiben unverändert. Erst neu aus dem Kompendium gezogene Einträge sind deutsch.
+
+## Aufbau
+
+| Pfad | Inhalt |
+| --- | --- |
+| `lang/de.json` | Oberfläche des Systems |
+| `translations/*.json` | Übersetzungsspeicher der Grundregeln, je Kompendium Englisch → Deutsch |
+| `translations/hope-and-fear/*.json` | Inoffizielle Texte zu Hope & Fear |
+| `translations/overrides.json` | Ausnahmen für einzelne Felder |
+| `compendium/` | Erzeugte Babele-Dateien, nicht von Hand ändern |
+| `glossary/`, [GLOSSAR.md](GLOSSAR.md) | Wörterbuch der Regelbegriffe und Namen |
+| `SRC/` | Lokale Quell-PDFs, von Git ausgeschlossen |
+
+## Übersetzung ändern
+
+Benötigt Node.js ab Version 20 und einen Klon des Systems. In den Beispielen liegt er unter `../daggerheart`.
+
+```sh
+npm run build -- ../daggerheart   # Kompendien nach einer Änderung neu erzeugen
+npm test                          # Platzhalter, Verweise und Vollständigkeit prüfen
 ```
-https://raw.githubusercontent.com/cptn-cosmo/fvtt-daggerheart-de/main/module.json
+
+## Neue Systemversion
+
+```sh
+npm run update -- ../daggerheart           # schreibt alle neuen oder geänderten Texte in todo.json
+# todo.json ausfüllen
+npm run update -- ../daggerheart --apply   # übernimmt die ausgefüllten Texte
+npm run build -- ../daggerheart && npm test
 ```
 
-### How to contribute
+## Lizenz und Rechte
 
-The keys in `de.json` that start with `_` are untranslated. When you translate its content, remove the leading `_`.
+Der Programmcode steht unter der [MIT-Lizenz](LICENSE). Sie gilt nicht für Spieltexte und deren Übersetzungen.
 
-### Update translation
+This product includes materials from the Daggerheart System Reference Document 2.0, © Critical Role, LLC. under the terms of the Darrington Press Community Gaming (DPCGL) License. More information can be found at https://www.daggerheart.com. The materials have been modified: they were translated into German. There are no previous modifications by others. License: https://darringtonpress.com/license/
 
-To update the spanish translation you can to the following:
-
-Download the latest `en.json` language file from the Foundryborne Daggerheart system.
-
-```
-npm run update
-```
-
-Sync the keys in the `en.json` file with `de.json`.
-
-```
-npm run sync
-```
-
-## Disclaimer
-
-**Daggerheart** is a trademark of Darrington Press LLC. All original content, mechanics, and intellectual property related to the Daggerheart roleplaying game are © Darrington Press LLC.
-
-This project is intended for personal or non-commercial use. All rights to Daggerheart’s original materials remain with their respective owners.
-
-This project is an unofficial fan creation and is not affiliated with or endorsed by Darrington Press or Critical Role.
+Daggerheart™ Compatible. Dieses Fanprojekt steht in keiner Verbindung zu Darrington Press, Critical Role oder Pegasus Spiele. Die deutschen Regeltexte sind urheberrechtlich geschütztes Material der jeweiligen Rechteinhaber.

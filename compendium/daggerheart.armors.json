@@ -1,115 +1,604 @@
 {
-	"label": "Rüstungen",
-	"folders": {
-		"Special": "Spezial",
-		"Tier 1": "Rang 1",
-		"Tier 2": "Rang 2",
-		"Tier 3": "Rang 3",
-		"Tier 4": "Rang 4"
-	},
-	"entries": {
-		"Bare Bones": {
-			"name": "Ohne Rüstung",
-			"description": "<p></p><p class=\"Body-Foundation\">Wenn du dich entscheidest, keine Rüstung zu tragen, beträgt dein Grund-Rüstwert 3 + deine Stärke, und du verwendest die folgenden Werte als deine Basis-Schadensgrenzen:</p><ul><li class=\"vertical-card-list-found\"><em><strong>Rang 1:</strong></em> 9/19</li><li class=\"vertical-card-list-found\"><em><strong>Rang 2:</strong></em> 11/24</li><li class=\"vertical-card-list-found\"><em><strong>Rang 3:</strong></em> 13/31</li><li class=\"vertical-card-list-found\"><em><strong>Rang 4:</strong></em> 15/38</li></ul>"
-		},
-		"Chaimail Armor": {
-			"name": "Kettenhemd"
-		},
-		"Full Plate Armor": {
-			"name": "Plattenrüstung"
-		},
-		"Gambeson Armor": {
-			"name": "Gambeson"
-		},
-		"Leather Armor": {
-			"name": "Lederrüstung"
-		},
-		"Elundrian Chain Mail": {
-			"name": "Elundrianisches Kettenhemd"
-		},
-		"Harrowbone Armor": {
-			"name": "Geschnitzte Knochenrüstung"
-		},
-		"Improved Chainmail Armor": {
-			"name": "Verbessertes Kettenhemd"
-		},
-		"Improved Full Plate Armor": {
-			"name": "Verbesserte Plattenrüstung"
-		},
-		"Improved Gambeson Armor": {
-			"name": "Verbesserter Gambeson"
-		},
-		"Improved Leather Armor": {
-			"name": "Verbesserte Lederrüstung"
-		},
-		"Irontree Breastplate Armor": {
-			"name": "Brustpanzer aus Eisenholz"
-		},
-		"Rosewild Armor": {
-			"name": "Rosenwild-Rüstung"
-		},
-		"Runetan Floating Armor": {
-			"name": "Schwebende Runetan-Rüstung"
-		},
-		"Tyris Soft Armor": {
-			"name": "Weiche Tyris-Rüstung"
-		},
-		"Advanced Chainmail Armor": {
-			"name": "Fortgeschrittenes Kettenhemd"
-		},
-		"Advanced Full Plate Armor": {
-			"name": "Fortgeschrittene Plattenrüstung"
-		},
-		"Advanced Gambeson Armor": {
-			"name": "Fortgeschrittener Gambeson"
-		},
-		"Bellamoi Fine Armor": {
-			"name": "Feine Bellamoi-Rüstung"
-		},
-		"Bladefare Armor": {
-			"name": "Bladefare-Rüstung"
-		},
-		"Dragonscale Armor": {
-			"name": "Drachenschuppenrüstung"
-		},
-		"Monett's Cloak": {
-			"name": "Monetts Umhang"
-		},
-		"Runes of Fortification": {
-			"name": "Runen der Befestigung"
-		},
-		"Spiked Plate Armor": {
-			"name": "Stachel-Plattenrüstung"
-		},
-		"Channeling Armor": {
-			"name": "Kanaliserende Rüstung"
-		},
-		"Dunamis Silkchain": {
-			"name": "Dunamis-Seidenpanzer"
-		},
-		"Full Fortified Armor": {
-			"name": "Vollständig befestigte Rüstung"
-		},
-		"Emberwoven Armor": {
-			"name": "Glutgewebte Rüstung"
-		},
-		"Legendary Chainmail Armor": {
-			"name": "Legendäres Kettenhemd"
-		},
-		"Legendary Full Plate Armor": {
-			"name": "Legendäre Plattenrüstung"
-		},
-		"Legendary Gambeson Armor": {
-			"name": "Legendärer Gambeson"
-		},
-		"Legendary Leather Armor": {
-			"name": "Legendäre Lederrüstung"
-		},
-		"Savior Chainmail": {
-			"name": "Retter-Kettenhemd"
-		},
-		"Veritas Opal Armor": {
-			"name": "Veritas-Opalrüstung"
-		}
-	}
+    "label": "Rüstungen",
+    "folders": {
+        "Tier 1": "Rang 1",
+        "Tier 2": "Rang 2",
+        "Tier 3": "Rang 3",
+        "Tier 4": "Rang 4"
+    },
+    "mapping": {
+        "name": "name",
+        "description": "system.description",
+        "gmNotes": "system.gmNotes",
+        "examples": "system.examples",
+        "questions": "system.questions",
+        "attack": "system.attack.name",
+        "backgroundQuestions": {
+            "path": "system.backgroundQuestions",
+            "converter": "daggerheartDe"
+        },
+        "connections": {
+            "path": "system.connections",
+            "converter": "daggerheartDe"
+        },
+        "advantageOn": {
+            "path": "system.advantageOn",
+            "converter": "daggerheartDe"
+        },
+        "actions": {
+            "path": "system.actions",
+            "converter": "daggerheartDe"
+        },
+        "effects": {
+            "path": "effects",
+            "converter": "daggerheartDe"
+        }
+    },
+    "entries": {
+        "ar3hG23czKmfUYW9": {
+            "name": "Meisterliche Bänderrüstung",
+            "effects": {
+                "clo7We2aUibWdsmD": {
+                    "name": "Sperrig",
+                    "description": "–1 auf Ausweichen; wenn du Schweren Schaden erleidest, musst du 1 Stress markieren."
+                }
+            }
+        },
+        "z4K0YjsgwkkAruTr": {
+            "name": "Meisterliche Brigantine",
+            "effects": {
+                "Z1MLDyOdXJvYA0sr": {
+                    "name": "Gefüttert",
+                    "description": "Markiere 1 Stress, um Leichten Schaden zu verhindern."
+                }
+            }
+        },
+        "LzLOJ9EVaHWAjoq9": {
+            "name": "Meisterlicher Kettenpanzer",
+            "effects": {
+                "qlzHOAnpBYzosQxK": {
+                    "name": "Schwer",
+                    "description": "–1 auf Ausweichen"
+                }
+            }
+        },
+        "crIbCb9NZ4K0VpoU": {
+            "name": "Meisterliche Metallrüstung",
+            "effects": {
+                "awdHgEaM54G3emOU": {
+                    "name": "Sehr schwer",
+                    "description": "–2 auf Ausweichen, –1 auf Agilität"
+                }
+            }
+        },
+        "epkAmlZVk7HOfUUT": {
+            "name": "Meisterliche Textilrüstung",
+            "effects": {
+                "Fq9Q93IHCchhfSss": {
+                    "name": "Flexibel",
+                    "description": "+1 auf Ausweichen"
+                }
+            }
+        },
+        "itSOp2GCyem0f7oM": {
+            "name": "Meisterliche Lederrüstung"
+        },
+        "gNuhJUzazz3mKWkU": {
+            "name": "Meisterliche Magierrobe",
+            "effects": {
+                "FdkTFA6u4HAKrwa2": {
+                    "name": "Verzaubert",
+                    "description": "Du erhältst einen Bonus auf deine Schadensschwellen in Höhe deines Zauberattributs."
+                }
+            }
+        },
+        "z6C6ll1T4G476zKv": {
+            "name": "Meisterlicher Schuppenpanzer",
+            "effects": {
+                "2uaDK1adL1aVP1Pg": {
+                    "name": "Unhandlich",
+                    "description": "–1 auf Geschick"
+                }
+            }
+        },
+        "pRMYSsBa1T5NcKZZ": {
+            "name": "Astralgewand",
+            "actions": {
+                "1xXZfSn4U37AgDRB": {
+                    "name": "Sternenhaft",
+                    "description": "Markiere 1 Stress, um einen Vorteil auf einen Zauberwurf zu erhalten."
+                }
+            }
+        },
+        "ViqJEm8v9XJWPsj4": {
+            "name": "Bänderrüstung",
+            "effects": {
+                "JkRfeN3ioW857m1p": {
+                    "name": "Sperrig",
+                    "description": "–1 auf Ausweichen; wenn du Schweren Schaden erleidest, musst du 1 Stress markieren."
+                }
+            }
+        },
+        "WuoVwZA53XRAIt6d": {
+            "name": "Bellamoi-Rüstung",
+            "effects": {
+                "Hy0sNtFS1JAXxgwC": {
+                    "name": "Vergoldet",
+                    "description": "+1 auf Präsenz"
+                }
+            }
+        },
+        "mNN6pvcsS10ChrWF": {
+            "name": "Bladefare-Rüstung",
+            "effects": {
+                "s8KtTIngTjnOlaTP": {
+                    "name": "Physisch",
+                    "description": "Du kannst kein Rüstungsfeld markieren, um magischen Schaden zu reduzieren."
+                }
+            }
+        },
+        "QUNaQ3f6U2rxu21f": {
+            "name": "Blutstein-Plattenrüstung",
+            "actions": {
+                "LoUjBJNX5nvhKyZM": {
+                    "name": "Trefferpunkt löschen",
+                    "description": "Wenn dir mit einem Waffenangriff innerhalb unmittelbarer Distanz ein kritischer Erfolg gelingt, lösche 1 Trefferpunkt."
+                }
+            }
+        },
+        "uL6AvEhXGaFlzjjS": {
+            "name": "Brigantine",
+            "effects": {
+                "Qqdax2Dl4UHB9TxB": {
+                    "name": "Gefüttert",
+                    "description": "Markiere 1 Stress, um Leichten Schaden zu verhindern."
+                }
+            }
+        },
+        "haULhuEg37zUUvhb": {
+            "name": "Kettenpanzer",
+            "effects": {
+                "ZfO5NjpqEIzZVlPq": {
+                    "name": "Schwer",
+                    "description": "–1 auf Ausweichen"
+                }
+            }
+        },
+        "vMJxEWz1srfwMsoj": {
+            "name": "Zauberrüstung",
+            "effects": {
+                "8bwf1Ri3jYkjphEv": {
+                    "name": "Magieverstärkend",
+                    "description": "+1 auf Zauberwürfe"
+                }
+            }
+        },
+        "HXqjJxHUqWCv1N3W": {
+            "name": "Kreisgeschmiedeter Grauenspanzer",
+            "actions": {
+                "3io8jJeWVrwcKBcF": {
+                    "name": "Verflucht",
+                    "description": "Wenn du durch einen Angriff eine beliebige Anzahl Trefferpunkte markierst, würfle 1W4. Bei einer 4 muss der angreifende Charakter ebenso viel Stress markieren."
+                }
+            }
+        },
+        "OegNW8TsqVdccwGM": {
+            "name": "Kleegewebe-Umhang",
+            "actions": {
+                "0JzAOuMyJDSdEpy3": {
+                    "name": "Glücksbegünstigt",
+                    "description": "Einmal pro Szene kannst du einen Misserfolg mit Hoffnung in einen Erfolg mit Furcht verwandeln."
+                }
+            }
+        },
+        "HLAgfHHCJjdqnYPC": {
+            "name": "Dunkelweber-Schleier",
+            "actions": {
+                "5Hq0OZmmnGykxe6H": {
+                    "name": "Geisterwandelnd",
+                    "description": "Einmal pro Rast kannst du 1 Stress markieren, um dich innerhalb kurzer Distanz durch feste Gegenstände hindurch zu bewegen."
+                }
+            }
+        },
+        "b3NKjjgkQjBgmpWZ": {
+            "name": "Tiefengeschmiedete Korallenrüstung",
+            "effects": {
+                "3lzAYwHLDaq0HiMs": {
+                    "name": "Aquatisch",
+                    "description": "Du kannst unter Wasser atmen und hast unter Wasser einen Vorteil auf Agilitätswürfe.",
+                    "system": {
+                        "changes": {
+                            "0": {
+                                "value": "Agilitätswürfe, solange du untergetaucht bist"
+                            }
+                        }
+                    }
+                }
+            }
+        },
+        "mdQ69eFHyAQUDmE7": {
+            "name": "Drachenschuppenpanzer"
+        },
+        "hAY6UgdGT7dj22Pr": {
+            "name": "Dunamis-Seidenrüstung"
+        },
+        "Q6LxmtFetDDkoZVZ": {
+            "name": "Elundrian-Kettenrüstung",
+            "effects": {
+                "xGxqTCO8MjNq5Cw6": {
+                    "name": "Beschützt",
+                    "description": "<p>Du reduzierst erlittenen magischen Schaden um deinen Rüstungswert, bevor du ihn auf deine Schadensschwellen anwendest.</p>",
+                    "system": {
+                        "changes": {
+                            "0": {
+                                "value": {
+                                    "label": "Beschützt"
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        },
+        "bcQUh4QG3qFX0Vx6": {
+            "name": "Feuerrüstung"
+        },
+        "z8dQR56ZNXmRE0w9": {
+            "name": "Robe der Verzauberung",
+            "actions": {
+                "SqJwukvzZAPDgCJy": {
+                    "name": "Mnemonisch",
+                    "description": "Einmal pro Szene kannst du eine Domänenkarte aus deiner Reserve zurückrufen, ohne ihre Rückrufkosten zu bezahlen."
+                }
+            }
+        },
+        "7emTSt6nhZuTlvt5": {
+            "name": "Verstärkte Rüstung",
+            "effects": {
+                "QIefVb73cm9gYju8": {
+                    "name": "Gepanzert",
+                    "description": "Wenn du ein Rüstungsfeld markierst, reduzierst du die Schwere eines Angriffs um zwei Schwellen statt um eine."
+                }
+            }
+        },
+        "UdUJNa31WxFW2noa": {
+            "name": "Metallrüstung",
+            "effects": {
+                "mfKMW9SX3Mnos1nY": {
+                    "name": "Sehr schwer",
+                    "description": "–2 auf Ausweichen, –1 auf Agilität"
+                }
+            }
+        },
+        "yJFp1bfpecDcStVK": {
+            "name": "Textilrüstung",
+            "effects": {
+                "v1FNEsypRF5W6vVc": {
+                    "name": "Flexibel",
+                    "description": "+1 auf Ausweichen"
+                }
+            }
+        },
+        "G3NnXEXmT6m2Mr9z": {
+            "name": "Vergoldeter Sonnenpanzer",
+            "actions": {
+                "d9r7VK4r3fb7KHMu": {
+                    "name": "Strahlend",
+                    "description": "Einmal pro Szene, wenn du Hoffnung einsetzt, kannst du 1 Rüstungsfeld löschen."
+                }
+            }
+        },
+        "hG0g8lMEGcEtDxKO": {
+            "name": "Gottgebundene Laminarrüstung",
+            "actions": {
+                "h7BCDsiPhLZxwllM": {
+                    "name": "Hoffnung erhalten",
+                    "description": "Wenn du ein Rüstungsfeld markierst, erhalte 1 Hoffnung."
+                }
+            }
+        },
+        "Fm6sgfz4fYJCvPiS": {
+            "name": "Granminsters Prunkgewand",
+            "effects": {
+                "zvc1X0O4HyQE9yfV": {
+                    "name": "Prachtvoll",
+                    "description": "Du erhältst einen Bonus auf deinen Rüstungswert in Höhe deiner Präsenz."
+                }
+            }
+        },
+        "ukIkx5TCBUlgleBw": {
+            "name": "Geheiligte Heldenrüstung",
+            "actions": {
+                "BI0HMrVMByFTti3u": {
+                    "name": "Gesegnet",
+                    "description": "Einmal pro langer Rast kannst du eine beliebige Menge Hoffnung einsetzen, bevor du den Todeszug „Alles auf eine Karte“ ausführst. Du erhältst auf das Ergebnis deines Hoffnungswürfels einen Bonus in Höhe der eingesetzten Hoffnung."
+                }
+            }
+        },
+        "dvyQeUVRLc9y6rnt": {
+            "name": "Hartknochenrüstung"
+        },
+        "ZZfLZ0uTzROddFoj": {
+            "name": "Mantel der Falkenwache",
+            "actions": {
+                "DlCbxmVa5udw4wLA": {
+                    "name": "Gleitend",
+                    "description": "Du kannst bis in weite Distanz gleiten und bist immun gegen Fallschaden."
+                }
+            }
+        },
+        "qPxlM4h0VzblCEdd": {
+            "name": "Verbesserte Bänderrüstung",
+            "effects": {
+                "ItHCEXGyY7KY3ODo": {
+                    "name": "Sperrig",
+                    "description": "–1 auf Ausweichen; wenn du Schweren Schaden erleidest, musst du 1 Stress markieren."
+                }
+            }
+        },
+        "2ObDhrPlWlsfmnz2": {
+            "name": "Verbesserte Brigantine",
+            "effects": {
+                "qtuLYIIbHcUzeVpq": {
+                    "name": "Gefüttert",
+                    "description": "Markiere 1 Stress, um Leichten Schaden zu verhindern."
+                }
+            }
+        },
+        "K5WkjS0NGqHYmhU3": {
+            "name": "Verbesserter Kettenpanzer",
+            "effects": {
+                "JHupzYULxdQzFzuj": {
+                    "name": "Schwer",
+                    "description": "–1 auf Ausweichen"
+                }
+            }
+        },
+        "9f7RozpPTqrzJS1m": {
+            "name": "Verbesserte Metallrüstung",
+            "effects": {
+                "wstJ1aKKtmXgCwxB": {
+                    "name": "Sehr schwer",
+                    "description": "–2 auf Ausweichen, –1 auf Agilität"
+                }
+            }
+        },
+        "jphnMZjnS2FkOH3s": {
+            "name": "Verbesserte Textilrüstung",
+            "effects": {
+                "BFwU3ErPaajUSMUz": {
+                    "name": "Flexibel",
+                    "description": "+1 auf Ausweichen"
+                }
+            }
+        },
+        "t91M61pSCMKStTNt": {
+            "name": "Verbesserte Lederrüstung"
+        },
+        "qks7PQ7xkP2Kwedr": {
+            "name": "Verbesserte Magierrobe",
+            "effects": {
+                "68KNvbicN2lASHIo": {
+                    "name": "Verzaubert",
+                    "description": "Du erhältst einen Bonus auf deine Schadensschwellen in Höhe deines Zauberattributs."
+                }
+            }
+        },
+        "JJ08yuuFq3NjjMRV": {
+            "name": "Verbesserter Schuppenpanzer",
+            "effects": {
+                "bE8TfDWmibDVXlDK": {
+                    "name": "Unhandlich",
+                    "description": "–1 auf Geschick"
+                }
+            }
+        },
+        "tzZntboNtHL5C6VM": {
+            "name": "Eisenstamm-Brustplattenrüstung",
+            "effects": {
+                "P3aCN8PQgPXP4C9M": {
+                    "name": "Verstärkt",
+                    "description": "<p>Wenn du dein letztes Rüstungsfeld markierst, erhöhe deine Schadensschwellen um +2, bis du mindestens 1 Rüstungsfeld gelöscht hast.</p>"
+                }
+            }
+        },
+        "nibfdNtp2PtxvbVz": {
+            "name": "Lederrüstung"
+        },
+        "Fi3gY51MTzHa4gl6": {
+            "name": "Legendäre Bänderrüstung",
+            "effects": {
+                "jTiOZCLUWkOdkkts": {
+                    "name": "Sperrig",
+                    "description": "–1 auf Ausweichen; wenn du Schweren Schaden erleidest, musst du 1 Stress markieren."
+                }
+            }
+        },
+        "9wOawkTonaRY4Sw2": {
+            "name": "Legendäre Brigantine",
+            "effects": {
+                "QOqo9BxoI3zEqakL": {
+                    "name": "Gefüttert",
+                    "description": "Markiere 1 Stress, um Leichten Schaden zu verhindern."
+                }
+            }
+        },
+        "EsIN5OLKe9ZYFNXZ": {
+            "name": "Legendärer Kettenpanzer",
+            "effects": {
+                "8Oa6Y375X8UpcPph": {
+                    "name": "Schwer",
+                    "description": "–1 auf Ausweichen"
+                }
+            }
+        },
+        "SXWjUR2aUR6bYvdl": {
+            "name": "Legendäre Metallrüstung",
+            "effects": {
+                "zvzkRX2Uevemmbz4": {
+                    "name": "Sehr schwer",
+                    "description": "–2 auf Ausweichen, –1 auf Agilität"
+                }
+            }
+        },
+        "c6tMXz4rPf9ioQrf": {
+            "name": "Legendäre Textilrüstung",
+            "effects": {
+                "3AUNxBoj7mp1ziJQ": {
+                    "name": "Flexibel",
+                    "description": "+1 auf Ausweichen"
+                }
+            }
+        },
+        "Tptgl5WOj76TyFn7": {
+            "name": "Legendäre Lederrüstung"
+        },
+        "OGIBjQJEYv6uq0DA": {
+            "name": "Legendäre Magierrobe",
+            "effects": {
+                "YEg4fgH21uRnKW7f": {
+                    "name": "Verzaubert",
+                    "description": "Du erhältst einen Bonus auf deine Schadensschwellen in Höhe deines Zauberattributs."
+                }
+            }
+        },
+        "SV7ukfVR9mhhY0E9": {
+            "name": "Legendärer Schuppenpanzer",
+            "effects": {
+                "yYHxeQ0YPiVl8Cbc": {
+                    "name": "Unhandlich",
+                    "description": "–1 auf Geschick"
+                }
+            }
+        },
+        "rWDk8ovwnBrBwWRR": {
+            "name": "Magierrobe",
+            "effects": {
+                "wYHVkzegSmeXOsmn": {
+                    "name": "Verzaubert",
+                    "description": "Du erhältst einen Bonus auf deine Schadensschwellen in Höhe deines Zauberattributs."
+                }
+            }
+        },
+        "AQzU2RsqS5V5bd1v": {
+            "name": "Monetts Umhang",
+            "effects": {
+                "3n4O7PyAWMEFdr5p": {
+                    "name": "Magisch",
+                    "description": "Du kannst kein Rüstungsfeld markieren, um physischen Schaden zu reduzieren."
+                }
+            }
+        },
+        "1e5cQdnJL5HlxtKK": {
+            "name": "Resonanzharnisch",
+            "actions": {
+                "iTv5QVsZaJ6KYEv3": {
+                    "name": "Gläsern",
+                    "description": "Wenn du Schweren oder höheren Schaden erleiden würdest, kannst du 2 Rüstungsfelder markieren, um diesen Schaden zu verhindern. Wenn du das tust, erhältst du einen Malus von –5 auf deine Schadensschwellen, bis du deine Rüstung mit einem Auszeit-Zug reparierst."
+                }
+            },
+            "effects": {
+                "dzGZkBgtJjQh3JH1": {
+                    "name": "Gläsern",
+                    "description": "Du hast einen Malus von –5 auf deine Schadensschwellen, bis du deine Rüstung mit einem Auszeit-Zug reparierst"
+                }
+            }
+        },
+        "tN8kAeBvNKM3EBFo": {
+            "name": "Rosdorn-Rüstung"
+        },
+        "AHazopFnwVenDXqW": {
+            "name": "Runengeschmiedetes Exoskelett",
+            "effects": {
+                "VSuoGIo7GpK3JLfA": {
+                    "name": "Eingestimmt",
+                    "description": "Die maximale Anzahl an Domänenkarten in deiner Auslage sinkt um 1, aber du erhältst einen Bonus auf deine Schadensschwellen in Höhe deines Rangs."
+                }
+            }
+        },
+        "P4qAEDJUoNLgVRsA": {
+            "name": "Runen der Festung"
+        },
+        "tHlBUDQC24YMZqd6": {
+            "name": "Runetan-Schweberüstung"
+        },
+        "8X16lJQ3xltTwynm": {
+            "name": "Vollpanzer",
+            "effects": {
+                "rkrqlwqtR9REgRx7": {
+                    "name": "Schwierig",
+                    "description": "–1 auf alle Charakterattribute und auf Ausweichen"
+                }
+            }
+        },
+        "hfueRvwhlpTbtHmK": {
+            "name": "Schuppenpanzer",
+            "effects": {
+                "2wGrVqcFO8jiTuDv": {
+                    "name": "Unhandlich",
+                    "description": "–1 auf Geschick"
+                }
+            }
+        },
+        "2icJGsEO0BUwZvHe": {
+            "name": "Lamellenrüstung der Himmelswacht",
+            "effects": {
+                "P1bG8YNaWOUkRbn7": {
+                    "name": "Wachsam",
+                    "description": "+2 auf Ausweichen."
+                }
+            }
+        },
+        "IuzkxBqeAqomNfxZ": {
+            "name": "Spinnenseidentunika",
+            "effects": {
+                "a1I284B2QCnVEs7e": {
+                    "name": "Wandkletternd",
+                    "description": "+1 auf Ausweichen; du kannst an Wänden ebenso mühelos gehen wie auf dem Boden."
+                }
+            }
+        },
+        "QjwsIhXKqnlvRBMv": {
+            "name": "Metall-Dornenrüstung",
+            "effects": {
+                "V8CcTcVAIxHq8KNd": {
+                    "name": "Spitz",
+                    "description": "Bei einem erfolgreichen Angriff gegen ein Ziel innerhalb unmittelbarer Distanz kannst du einen W4 zum Schadenswurf hinzufügen."
+                }
+            }
+        },
+        "zU1R9WrVCvQcxJ17": {
+            "name": "Sturmfadengewand",
+            "actions": {
+                "yOf6C8teHAmMhIF1": {
+                    "name": "Rüstungsfeld löschen",
+                    "description": "Einmal pro Szene, wenn du magischen Schaden erleidest, kannst du 1 Rüstungsfeld löschen."
+                }
+            }
+        },
+        "TeMjFTO8sOULN30r": {
+            "name": "Trollhautkürass",
+            "actions": {
+                "3KVzpGEV8ThH4jhu": {
+                    "name": "Selbstheilend",
+                    "description": "Wenn du eine Rast machst, lösche 1 Rüstungsfeld."
+                }
+            }
+        },
+        "PSW3BxCGmtLeWOxM": {
+            "name": "Tyris-Weichpanzer"
+        },
+        "OvzgUTYy2RCN85vV": {
+            "name": "Veritas-Opalrüstung"
+        },
+        "VD08FahK2W2zXoBK": {
+            "name": "Wyrdholz-Schienenrüstung",
+            "actions": {
+                "ajgzKFQYH5aUzmZk": {
+                    "name": "Schnellfüßig",
+                    "description": "Du kannst nicht Festgesetzt werden und kannst dich als Teil eines Aktionswurfs bis in weite Distanz bewegen."
+                }
+            }
+        }
+    }
 }

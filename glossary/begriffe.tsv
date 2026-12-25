@@ -1,0 +1,197 @@
+# Regelbegriffe
+Hope	Hoffnung
+Fear	Furcht
+Stress	Stress
+Hit Points	Trefferpunkte
+HP	TP
+Evasion	Ausweichen
+Armor Score	Rüstungswert
+Armor Slot	Rüstungsfeld
+Damage Thresholds	Schadensschwellen
+Minor damage	Leichter Schaden
+Major damage	Mittlerer Schaden
+Severe damage	Schwerer Schaden
+Massive Damage	Massiver Schaden
+physical damage	physischer Schaden
+magic damage	magischer Schaden
+direct damage	direkter Schaden
+Proficiency	Übung
+using your Proficiency	abhängig von deiner Übung
+Trait	Attribut
+Agility	Agilität
+Strength	Stärke
+Finesse	Geschick
+Instinct	Instinkt
+Presence	Präsenz
+Knowledge	Wissen
+Spellcast Trait	Zauberattribut
+Experience	Erfahrung
+Tier	Rang
+Level	Stufe
+Level Up	Stufenaufstieg
+Difficulty	Schwierigkeitsgrad
+Duality Dice	Dualwürfel
+Hope Die	Hoffnungswürfel
+Fear Die	Furchtwürfel
+Action Roll	Aktionswurf
+Reaction Roll	Reaktionswurf
+Attack Roll	Angriffswurf
+Damage Roll	Schadenswurf
+Spellcast Roll	Zauberwurf
+Trait Roll	Attributswurf
+Fate Roll	Schicksalswurf
+Group Action Roll	Gruppenaktionswurf
+Tag Team Roll	Teamwurf
+Critical Success	Kritischer Erfolg
+Success with Hope	Erfolg mit Hoffnung
+Failure with Fear	Misserfolg mit Furcht
+Advantage	Vorteil
+Disadvantage	Nachteil
+Help an Ally	Unterstützen
+Spotlight	Fokus
+to spotlight an adversary	einen Gegner in den Fokus rücken
+GM	SL
+GM turn	SL-Runde
+GM move	SL-Zug
+PC	SC
+NPC	NSC
+Adversary	Gegner*in
+Adversaries	Gegner*innen
+ally	verbündeter Charakter / Verbündete
+target	Ziel
+Environment	Schauplatz
+Countdown	Countdown
+Downtime	Auszeit
+downtime move	Auszeit-Zug
+Short Rest	Kurze Rast
+Long Rest	Lange Rast
+Tend to Wounds	Wunden versorgen
+Clear Stress	Stress löschen
+Repair Armor	Rüstung reparieren
+Prepare	Vorbereiten
+Work on a Project	An einem Projekt arbeiten
+Tend to All Wounds	Alle Wunden versorgen
+Clear All Stress	Gesamten Stress löschen
+Repair All Armor	Gesamte Rüstung reparieren
+Session	Spielsitzung
+Scene	Szene
+Mark a Stress	1 Stress markieren
+Clear a Stress	1 Stress löschen
+Mark a Hit Point	1 TP markieren
+Clear a Hit Point	1 TP löschen
+Mark an Armor Slot	1 Rüstungsfeld markieren
+Spend a Hope	1 Hoffnung einsetzen
+Gain a Hope	1 Hoffnung erhalten
+Spend a Fear	1 Furcht einsetzen
+Gain a Fear	1 Furcht erhalten
+Melee	unmittelbar (unmittelbare Distanz)
+Very Close	sehr kurz (sehr kurze Distanz)
+Close	kurz (kurze Distanz)
+Far	weit (weite Distanz)
+Very Far	sehr weit (sehr weite Distanz)
+Range	Distanz
+Hidden	Versteckt
+Restrained	Festgesetzt
+Vulnerable	Verwundbar
+Cloaked	Getarnt
+Poisoned	Vergiftet
+Condition	Zustand
+temporarily	vorübergehend
+resistance	Resistenz
+immunity	Immunität
+Gold	Gold
+Handful	Handvoll
+Bag	Beutel
+Chest	Truhe
+Burden	Führung
+One-Handed	einhändig
+Two-Handed	zweihändig
+Primary Weapon	Primärwaffe
+Secondary Weapon	Sekundärwaffe
+Armor	Rüstung
+Weapon	Waffe
+Loot	Ausrüstungsgegenstand / Beute
+Consumable	Verbrauchsgut
+Class	Klasse
+Subclass	Subklasse
+Foundation	Basis
+Specialization	Spezialisierung
+Mastery	Meisterschaft
+Multiclass	Multiklasse
+Ancestry	Abstammung
+Mixed Ancestry	Gemischte Abstammung
+Community	Gemeinschaft
+Heritage	Herkunft
+Domain	Domäne
+Domain Card	Domänenkarte
+Ability	Fähigkeit
+Spell	Zauber
+Grimoire	Zauberbuch
+Loadout	Auslage
+Vault	Reserve
+Recall Cost	Rückrufkosten
+Feature	Merkmal
+Class Feature	Klassenfähigkeit
+Hope Feature	Hoffnungsfähigkeit
+Adversary Feature	Fähigkeit
+Fear Feature	Furchtfähigkeit
+Passive	Passiv
+Action	Aktion
+Reaction	Reaktion
+Token (auf einer Karte)	Marker
+Beastform	Bestiengestalt
+Companion	Seelentier
+Rally Die	Inspirationswürfel
+Unstoppable Die	Unaufhaltsam-Würfel
+Prayer Dice	Gebetswürfel
+Background	Hintergrund
+Connections	Beziehungen
+Motives & Tactics	Ziele & Taktiken
+Impulses	Anregungen
+Potential Adversaries	Mögliche Gegner*innen
+Death Move	Todeszug
+Avoid Death	Von der Schippe springen
+Blaze of Glory	Großer Knall
+Risk It All	Alles auf eine Karte
+Scar	Narbe
+Session Zero	Vorbereitungsrunde
+Campaign Frame	Kampagnenrahmen
+Bruiser	Schwergewicht
+Horde	Horde
+Leader	Anführer*in
+Minion	Lakai
+Ranged	Fernkampf
+Skulk	Leichtfuß
+Social	Sozial
+Solo	Solo
+Standard	Standard
+Support	Unterstützung
+Exploration	Erkundung
+Traversal	Gelände
+Event	Ereignis
+Relentless (N)	Unermüdlich (N)
+Momentum	Schwung
+Terrifying	Schreckenerregend
+Slow	Langsam
+Group Attack	Gruppenangriff
+Flying	Flug
+Flight	Flug
+Arcana	Arkana
+Blade	Klinge
+Bone	Knochen
+Codex	Kodex
+Grace	Anmut
+Midnight	Mitternacht
+Sage	Natur
+Splendor	Leben
+Valor	Mut
+# Hope & Fear (inoffiziell)
+Dread~	Grauen
+Focus (Ressource)~	Konzentration
+Favor~	Gunst
+Patron~	Patron*in
+Combo Die~	Kombowürfel
+Stance~	Haltung
+Colossus~	Koloss
+Transformation~	Verwandlung
+Hexed~	Verhext

@@ -1,0 +1,1550 @@
+{
+    "label": "Verbrauchsgüter",
+    "folders": {},
+    "mapping": {
+        "name": "name",
+        "description": "system.description",
+        "gmNotes": "system.gmNotes",
+        "examples": "system.examples",
+        "questions": "system.questions",
+        "attack": "system.attack.name",
+        "backgroundQuestions": {
+            "path": "system.backgroundQuestions",
+            "converter": "daggerheartDe"
+        },
+        "connections": {
+            "path": "system.connections",
+            "converter": "daggerheartDe"
+        },
+        "advantageOn": {
+            "path": "system.advantageOn",
+            "converter": "daggerheartDe"
+        },
+        "actions": {
+            "path": "system.actions",
+            "converter": "daggerheartDe"
+        },
+        "effects": {
+            "path": "effects",
+            "converter": "daggerheartDe"
+        }
+    },
+    "entries": {
+        "cfVFmS8vT9dbq9s1": {
+            "name": "Säurepaste",
+            "description": "<p>Diese Paste zerfrisst Wände und andere Oberflächen unter grellen Blitzen.</p>",
+            "actions": {
+                "FQ2Ty0pP3z6JrBr6": {
+                    "name": "Benutzen"
+                }
+            }
+        },
+        "nSjz413RgiOwfzdb": {
+            "name": "Arktizit-Scherbe",
+            "description": "<p>Wähle einen Punkt innerhalb weiter Distanz. Alle Ziele innerhalb kurzer Distanz zu diesem Punkt müssen einen erfolgreichen Reaktionswurf (16) schaffen oder erleiden 3W6 magischen Schaden und werden vorübergehend durch Eis Festgesetzt.</p>",
+            "actions": {
+                "u61vq2eNNTNpTvGb": {
+                    "name": "Benutzen",
+                    "areas": {
+                        "0": {
+                            "name": "Arktizit-Scherbe"
+                        }
+                    }
+                }
+            },
+            "effects": {
+                "koocjgxyH9j8N58M": {
+                    "name": "Vereist"
+                }
+            }
+        },
+        "VlbsCjvvLNfTzNXb": {
+            "name": "Rüstungsstopfer",
+            "description": "<p>Hiermit kannst du eine beliebige Anzahl Hoffnung einsetzen und eine entsprechende Anzahl an Rüstungsfeldern löschen.</p>",
+            "actions": {
+                "abD6jRVvOJnKUQaE": {
+                    "name": "Hoffnung einsetzen"
+                }
+            }
+        },
+        "JGD3M9hBHtVAA8XP": {
+            "name": "Einstimmungstrank",
+            "description": "<p>Du erhältst einen Bonus von +1 für deinen nächsten Wurf auf Instinkt.</p>",
+            "actions": {
+                "aiyNOQZbVpTDagXy": {
+                    "name": "Trinken"
+                }
+            },
+            "effects": {
+                "I5vgALTNDVApxy9d": {
+                    "name": "Einstimmungstrank"
+                }
+            }
+        },
+        "EMHMKPJ2pGgzUyW8": {
+            "name": "Berserkergebräu",
+            "description": "<p>Wenn du diesen Schluck trinkst, erhältst du einen Bonus auf deine Stärke und einen Malus auf dein Geschick und dein Wissen, jeweils in Höhe deines Instinkts (mindestens 1). Dieser Effekt hält an, bis du einen Todeszug ausführst, oder bis zu deiner nächsten Rast.</p>",
+            "actions": {
+                "nwZQuJ6aY0i7EerN": {
+                    "name": "Trinken"
+                }
+            },
+            "effects": {
+                "lniOwCkDKynTi4bw": {
+                    "name": "Berserkerwut",
+                    "description": "<p>Wenn du diesen Schluck trinkst, erhältst du einen Bonus auf deine Stärke und einen Malus auf dein Geschick und dein Wissen, jeweils in Höhe deines Instinkts (mindestens 1). Dieser Effekt hält an, bis du einen Todeszug ausführst, oder bis zu deiner nächsten Rast.</p>"
+                }
+            }
+        },
+        "eAXHdzA5qNPldOpn": {
+            "name": "Blendkugel",
+            "description": "<p>Du kannst diese Kugel aktivieren, um einen blendenden Lichtblitz zu erzeugen. Alle Ziele innerhalb kurzer Distanz werden Verwundbar, bis sie Trefferpunkte markieren.</p><p>@Template[type:emanation|range:c]</p>",
+            "actions": {
+                "vk4dE0C8bjNdTwAF": {
+                    "name": "Aktivieren"
+                }
+            },
+            "effects": {
+                "nryJhrF26hyFQUxH": {
+                    "name": "Blendkugel",
+                    "description": "<p>Du bist Verwundbar, bis du 1 Trefferpunkt markierst.</p>",
+                    "system": {
+                        "duration": {
+                            "description": "<p>Bis sie TP markieren.</p>"
+                        }
+                    }
+                }
+            }
+        },
+        "pDGzmczoTlKGmKgd": {
+            "name": "Blut des Yorgi",
+            "description": "<p>Wenn du dieses Blut trinkst, verschwindest du von deinem Standort und tauchst sofort an einem Punkt innerhalb sehr weiter Distanz, den du sehen kannst, wieder auf.</p>",
+            "actions": {
+                "6QGfkGkFqqzuVOOY": {
+                    "name": "Trinken"
+                }
+            }
+        },
+        "FOPQNqXbiVO0ilYL": {
+            "name": "Stärkungstrank",
+            "description": "<p>Du erhältst einen Bonus von +1 für deinen nächsten Wurf auf Stärke.</p>",
+            "actions": {
+                "YqbQKTgblItoZOm8": {
+                    "name": "Trinken"
+                }
+            },
+            "effects": {
+                "HVCJp9Tkhr1i4Oc1": {
+                    "name": "Stärkungstrank"
+                }
+            }
+        },
+        "PfQvqopXgvroBklL": {
+            "name": "Verschmelzungshonig",
+            "description": "<p>Mit diesem Honig können zwei Objekte permanent aneinandergeklebt werden.</p>",
+            "actions": {
+                "SWrgUGHIWCXpED1b": {
+                    "name": "Benutzen"
+                }
+            }
+        },
+        "RrIasiMCt6mqVTps": {
+            "name": "Brückensaat",
+            "description": "<p>Dicke Ranken wachsen von deinem Standort zu einem Ort deiner Wahl innerhalb weiter Distanz. Du kannst daran hochklettern oder sie überqueren. Bei deiner nächsten kurzen Rast verschwinden die Ranken.</p>",
+            "actions": {
+                "dk7fhkfA4m5lqNWB": {
+                    "name": "Einpflanzen"
+                }
+            }
+        },
+        "8xFCYnLWg6N4kPLC": {
+            "name": "Bündel Spinnenbeine",
+            "description": "<p>Du kannst diese Spinnenbeine essen, um bis zu deiner nächsten Rast an Wänden gehen zu können.</p>",
+            "actions": {
+                "PvaegGLkYV7DRR8F": {
+                    "name": "Essen"
+                }
+            },
+            "effects": {
+                "x7FTsmzljd0t5trC": {
+                    "name": "Spinnengang",
+                    "description": "<p>Du kannst diese Spinnenbeine essen, um bis zu deiner nächsten Rast an Wänden gehen zu können.</p>"
+                }
+            }
+        },
+        "4CDCPkloeXY7kD5H": {
+            "name": "Kakophonisches Gebräu",
+            "description": "<p>Wenn du diesen Trank trinkst, kann niemand, der dich dabei beobachtet, wiedergeben, was du in der nächsten Stunde sagst oder tust. Jeder Versuch mitzuteilen, was gesehen, gehört oder anderweitig wahrgenommen wurde, kommt verworren oder unsinnig heraus.</p>",
+            "actions": {
+                "YTku2CwfIvhaO74n": {
+                    "name": "Trinken"
+                }
+            },
+            "effects": {
+                "Z1WDQBtKdwfOqrGH": {
+                    "name": "Kakophonisch",
+                    "description": "<p>Wenn du diesen Trank trinkst, kann niemand, der dich dabei beobachtet, wiedergeben, was du in der nächsten Stunde sagst oder tust. Jeder Versuch mitzuteilen, was gesehen, gehört oder anderweitig wahrgenommen wurde, kommt verworren oder unsinnig heraus.</p>",
+                    "system": {
+                        "duration": {
+                            "description": "<p>Eine Stunde</p>"
+                        }
+                    }
+                }
+            }
+        },
+        "IKMVQ6VwtapwoUim": {
+            "name": "Zauberstein",
+            "description": "<p>Du kannst diesen Stein einsetzen, um einen Zauber oder ein Zauberbuch aus deiner Reserve zu nehmen, einmal anzuwenden und wieder in die Reserve zurückzulegen.</p>",
+            "actions": {
+                "X4KtBG5Uve09hRoj": {
+                    "name": "Benutzen"
+                }
+            }
+        },
+        "CVBbFfOY75YwyQsp": {
+            "name": "Charmetrank",
+            "description": "<p>Du erhältst einen Bonus von +1 für deinen nächsten Wurf auf Präsenz.</p>",
+            "actions": {
+                "2trd3JYIb527LIrn": {
+                    "name": "Trinken"
+                }
+            },
+            "effects": {
+                "COrKb7gBin4Ro6r6": {
+                    "name": "Charmetrank"
+                }
+            }
+        },
+        "bLvJPYvDYJWtICP2": {
+            "name": "Chimärenspeichel",
+            "description": "<p>Du kannst diesen Speichel auf eine Waffe auftragen, die physischen Schaden zufügt, um ihren Schadenstyp bis zu deiner nächsten Rast in magisch zu ändern.</p>",
+            "actions": {
+                "COnklgpCjVWRqgSz": {
+                    "name": "Auftragen"
+                }
+            },
+            "effects": {
+                "7FPuCdj1fB3utrnw": {
+                    "name": "Chimärenspeichel",
+                    "description": "<p>Du kannst diesen Speichel auf eine Waffe auftragen, die physischen Schaden zufügt, um ihren Schadenstyp bis zu deiner nächsten Rast in magisch zu ändern.</p>"
+                }
+            }
+        },
+        "elsyP6VhHw1JjGSl": {
+            "name": "Kreis der Leere",
+            "description": "<p>Markiere 1 Stress, um einen kreisförmigen Bereich der Leere zu erzeugen, der sich bis in weite Distanz erstreckt. Innerhalb dieser Leere kann keine Magie gewirkt werden und Kreaturen, die sich in dem Kreis befinden, sind immun gegen magischen Schaden.</p>",
+            "actions": {
+                "ovR11FWCpXaFMPVx": {
+                    "name": "Benutzen"
+                }
+            }
+        },
+        "1D81W1ECLzGHHyAv": {
+            "name": "Ciskanische Nebelflasche",
+            "description": "<p>Du kannst dieses Gefäß zerbrechen, um den Bereich innerhalb kurzer Distanz mit magischem Nebel zu füllen. Eine Kreatur, die den Nebel betritt, löscht 1 Stress und ist Versteckt.</p>",
+            "actions": {
+                "3uoMUFXhffsn6XGm": {
+                    "name": "Zerbrechen",
+                    "areas": {
+                        "0": {
+                            "name": "Ciskanische Nebelflasche"
+                        }
+                    }
+                }
+            }
+        },
+        "XnEWhR8OvFZM3G07": {
+            "name": "Hahnenkrallentee",
+            "description": "<p>Du kannst diesen Tee trinken, um deine Merkmale aufzufrischen, als hättest du eine lange Rast eingelegt.</p>",
+            "actions": {
+                "DsF1KOn8OlHyio9V": {
+                    "name": "Trinken"
+                }
+            }
+        },
+        "PRtw3OSktTtTSkJ6": {
+            "name": "Gebräu",
+            "description": "<p>Du kannst diesen Trank trinken, um die tiefste Angst der nächsten Person zu erfahren, mit der du Blickkontakt aufnimmst.</p>"
+        },
+        "eeBhZSGLjuNZuJuI": {
+            "name": "Kontrolltrank",
+            "description": "<p>Du erhältst einen Bonus von +1 für deinen nächsten Wurf auf Geschick.</p>",
+            "actions": {
+                "l5dx5uYsH0btLDJq": {
+                    "name": "Trinken"
+                }
+            },
+            "effects": {
+                "1VAQYZ1YYc9ew9UR": {
+                    "name": "Kontrolltrank"
+                }
+            }
+        },
+        "OEfUMLY95eWMogPO": {
+            "name": "Bezoar des Mundschenks",
+            "description": "<p>Du kannst diesen Bezoar schlucken, um bis zu deiner nächsten langen Rast immun gegen Gifte zu werden.</p>",
+            "actions": {
+                "0vtn2lGnZ5td2ScU": {
+                    "name": "Schlucken"
+                }
+            },
+            "effects": {
+                "zEo9puBV6VSHcG9d": {
+                    "name": "Bezoar des Mundschenks",
+                    "description": "<p>Du kannst diesen Bezoar schlucken, um bis zu deiner nächsten langen Rast immun gegen Gifte zu werden.</p>"
+                }
+            }
+        },
+        "xDnJeF1grkmKck8Q": {
+            "name": "Todestee",
+            "description": "<p>Nachdem du diesen Tee getrunken hast, tötest du sofort dein Ziel, wenn du bei einem Angriff einen kritischen Erfolg erzielst. Wenn du bis zu deiner nächsten langen Rast keinen kritischen Erfolg bei einem Angriff erzielst, stirbst du selbst.</p>",
+            "actions": {
+                "U7da5R4pgVkEQJVj": {
+                    "name": "Trinken"
+                }
+            },
+            "effects": {
+                "IqlpqsgurXsUEQhs": {
+                    "name": "Todestee",
+                    "description": "<p>Nachdem du diesen Tee getrunken hast, tötest du sofort dein Ziel, wenn du bei einem Angriff einen kritischen Erfolg erzielst. Wenn du bis zu deiner nächsten langen Rast keinen kritischen Erfolg bei einem Angriff erzielst, stirbst du selbst.</p>"
+                }
+            }
+        },
+        "OGnTVWBqgNJDrOeK": {
+            "name": "Pulver der Totenschau",
+            "description": "<p>Du kannst dieses Pulver über einen erst kürzlich verstorbenen Leichnam streuen, um eine geisterhafte Wiederholung seiner letzten Lebensminute heraufzubeschwören.</p>",
+            "actions": {
+                "dCR3Zm361WUZz4Zf": {
+                    "name": "Streuen"
+                }
+            }
+        },
+        "W5lLL29DqYFoZuwS": {
+            "name": "Trunk des Demiurgen",
+            "description": "<p>Du kannst diesen Trunk trinken, um für deinen nächsten erfolgreichen Angriffswurf einen Bonus von +1 auf deine Übung zu erhalten.</p>",
+            "actions": {
+                "NtsZfglcGGEAOV49": {
+                    "name": "Trinken"
+                }
+            },
+            "effects": {
+                "MiXqv9zMmL9T6lEr": {
+                    "name": "Trunk des Demiurgen",
+                    "description": "<p>Du kannst diesen Trunk trinken, um für deinen nächsten erfolgreichen Angriffswurf einen Bonus von +1 auf deine Übung zu erhalten.</p>"
+                }
+            }
+        },
+        "pGSYSCJhas5crBG2": {
+            "name": "Versetzungsmarke",
+            "description": "<p>Du kannst diese Marke schlucken, um zwei Illusionen deiner selbst zu beschwören, die du kontrollieren kannst. Jede Illusion bleibt bestehen, bis sie Schaden erleidet, oder bis zu deiner nächsten Rast.</p>",
+            "actions": {
+                "CFvo1SWGb6ekNsJr": {
+                    "name": "Schlucken"
+                }
+            },
+            "effects": {
+                "AlJJnO4ct2xmzt93": {
+                    "name": "Versetzt",
+                    "description": "<p>Du kannst diese Marke schlucken, um zwei Illusionen deiner selbst zu beschwören, die du kontrollieren kannst. Jede Illusion bleibt bestehen, bis sie Schaden erleidet, oder bis zu deiner nächsten Rast.</p>"
+                }
+            }
+        },
+        "wM18PWWW2Ami4fBG": {
+            "name": "Drachenblütentee",
+            "description": "<p>Wenn du diesen Tee trinkst, kannst du einen Angriff durch Feueratem ausführen. Würfle einen Instinktwurf gegen alle gegnerischen Charaktere, die sich innerhalb kurzer Distanz vor dir befinden. Ziele, gegen die dein Angriff erfolgreich ist, erleiden W20 physischen Schaden mittels deiner Übung.</p>",
+            "actions": {
+                "rcHEz3ImUDwo6lPC": {
+                    "name": "Trinken",
+                    "description": "<p>Wenn du diesen Tee trinkst, kannst du einen Angriff durch Feueratem ausführen. Würfle einen Instinktwurf gegen alle gegnerischen Charaktere, die sich innerhalb kurzer Distanz vor dir befinden. Ziele, gegen die dein Angriff erfolgreich ist, erleiden W20 physischen Schaden mittels deiner Übung.</p><p>@Template[type:emanation|range:c]</p>"
+                }
+            }
+        },
+        "7r21aeT3LT8wQypK": {
+            "name": "Drachenmantel",
+            "description": "<p>Du kannst diese verzauberte uralte Drachenhaut benutzen, um bis zum Ende der Szene drachenhafte Eigenschaften zu erhalten. Danach fällt die Haut in Fetzen von dir ab. Bis dahin kannst du fliegen und erhältst einen Bonus von +5 auf deine Schadensschwellen und einen Bonus von +1 auf deine Übung.</p>",
+            "actions": {
+                "0QgmfGle8IJYkWv7": {
+                    "name": "Benutzen"
+                }
+            },
+            "effects": {
+                "7z9abeZBZ0KzU4jV": {
+                    "name": "Drachengestalt",
+                    "description": "<p>Bis zum Ende der Szene kannst du fliegen und erhältst einen Bonus von +5 auf deine Schadensschwellen und einen Bonus von +1 auf deine Übung.</p>"
+                }
+            }
+        },
+        "eU8VpbWB2NHIL47n": {
+            "name": "Geiferzahngift",
+            "description": "<p>Eine Kreatur, die dieses Gift zu sich nimmt, erleidet 8W10 direkten magischen Schaden.</p>",
+            "actions": {
+                "F8CUhhCuZMnXVCrw": {
+                    "name": "Zu sich nehmen"
+                }
+            }
+        },
+        "Iy67pwuveS0tqJ7g": {
+            "name": "Glutit-Scherbe",
+            "description": "<p>Wähle einen Punkt innerhalb weiter Distanz. Alle Ziele innerhalb kurzer Distanz zu diesem Punkt müssen einen erfolgreichen Reaktionswurf (16) schaffen oder erleiden 3W6 magischen Schaden und erhalten vorübergehend den Zustand Brand. Solange eine Kreatur den Zustand Brand hat, muss sie jedes Mal einen W4 würfeln, wenn sie einen Aktionswurf durchführt. Bei einer 1 markiert sie 1 Trefferpunkt. Bei einer 4 endet der Zustand Brand.</p>",
+            "actions": {
+                "Vn84rygVCeQ2wt4S": {
+                    "name": "Benutzen",
+                    "areas": {
+                        "0": {
+                            "name": "Glutit-Scherbe"
+                        }
+                    }
+                }
+            },
+            "effects": {
+                "H8wg8ZbvK3EY9UXd": {
+                    "name": "Brand",
+                    "description": "<p>Solange eine Kreatur den Zustand Brand hat, muss sie jedes Mal einen W4 würfeln, wenn sie einen Aktionswurf durchführt. Bei einer 1 markiert sie 1 Trefferpunkt. Bei einer 4 endet der Zustand Brand.</p>"
+                }
+            }
+        },
+        "aWHSO2AqDufi7nL4": {
+            "name": "Erleuchtungstrank",
+            "description": "<p>Du erhältst einen Bonus von +1 für deinen nächsten Wurf auf Wissen.</p>",
+            "actions": {
+                "F3K719gxEwQH697e": {
+                    "name": "Trinken"
+                }
+            },
+            "effects": {
+                "QNzVrDW73jF1d5wE": {
+                    "name": "Erleuchtungstrank"
+                }
+            }
+        },
+        "aX6NyxkNzu0LcJpt": {
+            "name": "Festmahl von Xuria",
+            "description": "<p>Nimm dieses Mahl zu dir, um alle Trefferpunkte und sämtlichen Stress zu löschen und 1W4 Hoffnung zu erhalten.</p>",
+            "actions": {
+                "TL1fJitAJmDzrnHT": {
+                    "name": "Essen"
+                }
+            }
+        },
+        "DpxEMpwfasEBpORU": {
+            "name": "Federknochen",
+            "description": "<p>Du kannst diesen Knochen einsetzen, um deine Fallgeschwindigkeit für so viele Minuten, wie deiner Stufe entspricht, beliebig zu kontrollieren.</p>",
+            "actions": {
+                "MC0EA6TDZpEHMz11": {
+                    "name": "Benutzen"
+                }
+            },
+            "effects": {
+                "VfJIJBW96e45xQHY": {
+                    "name": "Federknochen",
+                    "description": "<p>Du kannst diesen Knochen einsetzen, um deine Fallgeschwindigkeit für so viele Minuten, wie deiner Stufe entspricht, beliebig zu kontrollieren.</p>"
+                }
+            }
+        },
+        "6SBC5kHntnJMA0JM": {
+            "name": "Trank des Federschritts",
+            "description": "<p>Du kannst diesen Trank trinken, um dir kleine Flügel an den Knöcheln wachsen zu lassen, die dir bis zu deiner nächsten Rast einen Bonus auf dein Ausweichen in Höhe deines Rangs verleihen.</p>",
+            "actions": {
+                "Dslc1QsuuYEAgSAo": {
+                    "name": "Trinken"
+                }
+            },
+            "effects": {
+                "GVmJh6VwcqKS7uwm": {
+                    "name": "Federschritt",
+                    "description": "<p>Du kannst diesen Trank trinken, um dir kleine Flügel an den Knöcheln wachsen zu lassen, die dir bis zu deiner nächsten Rast einen Bonus auf dein Ausweichen in Höhe deines Rangs verleihen.</p>"
+                }
+            }
+        },
+        "qhpwdNc4mApeKfk7": {
+            "name": "Formoidserum",
+            "description": "<p>Du kannst diesen Trank trinken, um bis zum Ende der Szene zu einem Schwarm aus 16 Millionen Ameisen zu werden. Du behältst deine gesamte Ausrüstung, Beute und alle Merkmale und hast weiterhin Zugriff darauf.</p>",
+            "actions": {
+                "KVlbv22mTH5AO3Ab": {
+                    "name": "Trinken"
+                }
+            },
+            "effects": {
+                "TOS3bFpbQWATZcew": {
+                    "name": "Formoidserum",
+                    "description": "<p>Du kannst diesen Trank trinken, um bis zum Ende der Szene zu einem Schwarm aus 16 Millionen Ameisen zu werden. Du behältst deine gesamte Ausrüstung, Beute und alle Merkmale und hast weiterhin Zugriff darauf.</p>"
+                }
+            }
+        },
+        "vrbpqW9l3zf6GPZy": {
+            "name": "Fulgurit-Scherbe",
+            "description": "<p>Wähle einen Punkt innerhalb weiter Distanz. Alle Ziele innerhalb kurzer Distanz zu diesem Punkt müssen einen erfolgreichen Reaktionswurf (16) schaffen oder erleiden 3W6 magischen Schaden und markieren 1W4 Stress, während Blitze durch den Bereich zucken.</p>",
+            "actions": {
+                "EhwvyDwxvg44bKCq": {
+                    "name": "Benutzen",
+                    "areas": {
+                        "0": {
+                            "name": "Fulgurit-Scherbe"
+                        }
+                    }
+                }
+            }
+        },
+        "sgqL3qFiArgCR8oI": {
+            "name": "Trugschluss des Glücksspiels",
+            "description": "<p>Du kannst eine beliebige Anzahl an Handvoll Gold ausgeben, indem du sie in dieses Keramikgefäß in Schweineform mit Münzschlitz steckst. Wenn du das Gefäß auf einen Punkt innerhalb weiter Distanz wirfst, explodiert es und fügt allen Kreaturen innerhalb kurzer Distanz zu diesem Punkt für jede ausgegebene Handvoll Gold 1W20 magischen Schaden zu. Alles Gold in dem Gefäß wird zerstört.</p>",
+            "actions": {
+                "SLZn5uUrsucH90rQ": {
+                    "name": "Werfen",
+                    "areas": {
+                        "0": {
+                            "name": "Trugschluss des Glücksspiels"
+                        }
+                    }
+                }
+            }
+        },
+        "Nvbb9mze6o5D0AEg": {
+            "name": "Kiemensalbe",
+            "description": "<p>Wenn du diese Salbe auf deinen Hals aufträgst, kannst du unter Wasser so viele Minuten atmen, wie es deiner Stufe entspricht.</p>",
+            "actions": {
+                "57IIcyhEs2ByoENx": {
+                    "name": "Auftragen"
+                }
+            },
+            "effects": {
+                "5rL9CY5GO9SJcEZq": {
+                    "name": "Kiemensalbe",
+                    "description": "<p>Wenn du diese Salbe auf deinen Hals aufträgst, kannst du unter Wasser so viele Minuten atmen, wie es deiner Stufe entspricht.</p>"
+                }
+            }
+        },
+        "Qnvfa3o3EaHskRZ7": {
+            "name": "Glühmoospilz",
+            "description": "<p>Du kannst diesen Pilz in Stücke brechen, wodurch er bis zu deiner nächsten langen Rast hellblau leuchtet.</p>",
+            "actions": {
+                "ZRKQmLZ709uJmwME": {
+                    "name": "Benutzen"
+                }
+            }
+        },
+        "QowgtRfI0AmzGroZ": {
+            "name": "Götterpomelo",
+            "description": "<p>Du kannst diese Zitrusfrucht essen, um alle Trefferpunkte und sämtlichen Stress zu löschen.</p>",
+            "actions": {
+                "KYnbdh2UTxw5Xr9f": {
+                    "name": "Essen"
+                }
+            }
+        },
+        "BnvXUsVqI8coqj8F": {
+            "name": "Klatschblume",
+            "description": "<p>Du kannst diesen Samen in Erde einpflanzen. Er wächst sofort zu einer kleinen Blume heran, die bis zu einer Woche lang alles aufzeichnet, was sie hört. Wenn sie gepflückt wird, gibt die Blume das Aufgezeichnete in Echtzeit wieder und verwelkt dann.</p>",
+            "actions": {
+                "s9KcCCsBG2OvWpfu": {
+                    "name": "Einpflanzen"
+                }
+            }
+        },
+        "bmQOoxTV2l9iTvRi": {
+            "name": "Schwerkraftbombe",
+            "description": "<p>Du kannst diese pfirsichgroße mechanische Kugel auf einen Punkt innerhalb weiter Distanz werfen. Sie implodiert und zieht alle Kreaturen und Objekte innerhalb kurzer Distanz zu diesem Punkt in unmittelbare Distanz zu ihm.</p>",
+            "actions": {
+                "DlpFeXegeuolZMNQ": {
+                    "name": "Werfen",
+                    "areas": {
+                        "0": {
+                            "name": "Schwerkraftbombe"
+                        }
+                    }
+                }
+            }
+        },
+        "YAJKrrRTqNJvfRqn": {
+            "name": "Grünschleimöl",
+            "description": "<p>Du kannst deine Waffe mit diesem Öl einreiben. Der nächste erfolgreiche Angriff, den du mit dieser Waffe ausführst, fügt zusätzlich 1W8 magischen Schaden zu und das Ziel ist vorübergehend Zersetzt. Solange das Ziel Zersetzt ist, erhält es einen Malus von –2 auf seine Schadensschwellen.</p>",
+            "actions": {
+                "w8gPYG7TDSU3P0tJ": {
+                    "name": "Einreiben"
+                },
+                "Dt901UQjOONozDdc": {
+                    "name": "Zersetzt anwenden"
+                }
+            },
+            "effects": {
+                "0tVi0WsfLu3YzxeE": {
+                    "name": "Grünschleimöl",
+                    "description": "<p>Du kannst deine Waffe mit diesem Öl einreiben. Der nächste erfolgreiche Angriff, den du mit dieser Waffe ausführst, fügt zusätzlich 1W8 magischen Schaden zu und das Ziel ist vorübergehend Zersetzt.</p>"
+                },
+                "X0gyRnn8BECGV6P4": {
+                    "name": "Zersetzt",
+                    "description": "<p>Solange das Ziel Zersetzt ist, erhält es einen Malus von –2 auf seine Schadensschwellen.</p>"
+                }
+            }
+        },
+        "8WkhvSzeOmLdnoLJ": {
+            "name": "Grindelzahngift",
+            "description": "<p>Wenn du dieses Gift auf eine Waffe aufträgst, die physischen Schaden zufügt, addierst du einen W6 zu deinem nächsten Schadenswurf mit dieser Waffe.</p>",
+            "actions": {
+                "BuzdaD4vLsbBS2gy": {
+                    "name": "Auftragen"
+                }
+            },
+            "effects": {
+                "yx4ZkXeuXgw2KvV4": {
+                    "name": "Grindelzahngift",
+                    "description": "<p>Du fügst bei deinem nächsten Schadenswurf mit der Waffe, auf die das Gift aufgetragen wurde, zusätzlich 1W6 physischen Schaden zu.</p>"
+                }
+            }
+        },
+        "fl2f3ees8RFMze9t": {
+            "name": "Wachstumstrank",
+            "description": "<p>Wenn du diesen Trank trinkst, verdoppelst du deine Körpergröße, bis du willentlich deine normale Größe wieder annimmst oder bis zu deiner nächsten Rast. In vergrößerter Gestalt hast du einen +2 Bonus auf Stärke und einen +1 Bonus auf deine Übung.</p>",
+            "actions": {
+                "A8wHvMnKnewQ2J3m": {
+                    "name": "Trinken"
+                }
+            },
+            "effects": {
+                "YEGd74Lssj7rCmpF": {
+                    "name": "Wachstumstrank"
+                }
+            }
+        },
+        "Aruc2NLutWuVIjP1": {
+            "name": "Lebenstrank",
+            "description": "<p>Lösche 1W4+1 TP.</p>",
+            "actions": {
+                "O5MYyHpkiEz9uf6A": {
+                    "name": "Trinken"
+                }
+            }
+        },
+        "VSwa1LpQ9PjZKsWF": {
+            "name": "Homets geheimer Trank",
+            "description": "<p>Nachdem du diesen Trank getrunken hast, ist dein nächster erfolgreicher Angriff ein kritischer Erfolg.</p>",
+            "actions": {
+                "NCcqIcPhEsUnFh7S": {
+                    "name": "Trinken"
+                }
+            },
+            "effects": {
+                "QyzXAnvho7lVQQtP": {
+                    "name": "Homets geheimer Trank",
+                    "description": "<p>Dein nächster erfolgreicher Angriff ist ein kritischer Erfolg.</p>"
+                }
+            }
+        },
+        "EhaQCPJ8oiqpRIwB": {
+            "name": "Hoffnungsfackel",
+            "description": "<p>Solange diese Fackel brennt, werfen verbündete Charaktere innerhalb kurzer Distanz einen W6, wenn sie 1 Hoffnung einsetzen. Bei einer 6 erhalten sie den Effekt der Hoffnung, ohne sie einsetzen zu müssen. Die Fackel brennt bis zum Ende der Szene.</p><p>@Template[type:emanation|range:c]</p>",
+            "actions": {
+                "hTF2K4uWcrUypLbs": {
+                    "name": "Benutzen"
+                }
+            }
+        },
+        "nQTo6mNoPTEVBtkm": {
+            "name": "Verbesserte arkane Scherbe",
+            "description": "<p>Du kannst auf Geschick würfeln, um diese Scherbe auf eine Gruppe feindlicher Charaktere innerhalb weiter Distanz zu werfen. Ziele, gegen die dein Angriff erfolgreich ist, erleiden 2W20 magischen Schaden.</p>",
+            "actions": {
+                "g3sQoxS6sL3mut3u": {
+                    "name": "Werfen"
+                }
+            }
+        },
+        "BqBWXXe9T07AMV4u": {
+            "name": "Verstärktes Grindelzahngift",
+            "description": "<p>Wenn du dieses Gift auf eine Waffe aufträgst, die physischen Schaden zufügt, addierst du einen W8 zu deinem nächsten Schadenswurf mit dieser Waffe.</p>",
+            "actions": {
+                "KhZ4WVT9cLA1a1y8": {
+                    "name": "Auftragen"
+                }
+            },
+            "effects": {
+                "P7tbNjq58bQ9R1Cc": {
+                    "name": "Verstärktes Grindelzahngift",
+                    "description": "<p>Du fügst bei deinem nächsten Schadenswurf mit der Waffe, auf die das Gift aufgetragen wurde, zusätzlich 1W8 physischen Schaden zu.</p>"
+                }
+            }
+        },
+        "NjrThlxWMaLZT0Sa": {
+            "name": "Sofortlager",
+            "description": "<p>Du kannst dieses kleine mechanische Kästchen zu einem Zelt entfalten, das groß genug ist, um sechs Personen sicher zu beherbergen. Das Zelt klappt am Ende deiner nächsten langen Rast wieder zusammen.</p>",
+            "actions": {
+                "1UhyM1dgkuxYdcZB": {
+                    "name": "Benutzen"
+                }
+            }
+        },
+        "bd5DgRHcLN0lP0oI": {
+            "name": "Unsichtbarkeitstrank",
+            "description": "<p>Du bist Versteckt, bis du einer anderen Kreatur Schaden zufügst, oder bis zu deiner nächsten Rast.</p>",
+            "actions": {
+                "6UjrzTOZRPHoV2cY": {
+                    "name": "Trinken"
+                }
+            },
+            "effects": {
+                "WjiPNLu2ps0qWTJ1": {
+                    "name": "Unsichtbarkeit",
+                    "description": "<p>Du bist Versteckt, bis du einer anderen Kreatur Schaden zufügst, oder bis zu deiner nächsten Rast.</p>"
+                }
+            }
+        },
+        "ECPyjhxssMU469iv": {
+            "name": "Iridischer Staub",
+            "description": "<p>Dieses bunt schillernde Pulver haftet an allem und verhindert, dass davon bedeckte Kreaturen Versteckt sein können.</p>",
+            "actions": {
+                "6XX75r85cvvUD1bz": {
+                    "name": "Benutzen"
+                }
+            },
+            "effects": {
+                "EncnEGvH7ME9zNgP": {
+                    "name": "Iridischer Staub",
+                    "description": "<p>Dieses bunt schillernde Pulver haftet an allem und verhindert, dass davon bedeckte Kreaturen Versteckt sein können.</p>"
+                }
+            }
+        },
+        "yUol6M5b8jsbk9za": {
+            "name": "Krug der verlorenen Stimmen",
+            "description": "<p>Wenn du diesen Krug öffnest, dringt ein ohrenbetäubendes Echo von Stimmen heraus, das so viele Minuten anhält, wie deinem Instinkt entspricht. Kreaturen innerhalb weiter Distanz, die nicht darauf vorbereitet sind, erleiden 6W8 magischen Schaden.</p><p>@Template[type:emanation|range:f]</p>",
+            "actions": {
+                "QEk4TaJeN9FX8cZN": {
+                    "name": "Öffnen"
+                }
+            }
+        },
+        "c2putn9apuurJhWX": {
+            "name": "Springwurz",
+            "description": "<p>Wenn du diese Wurzel isst, kannst du einmal bis in weite Distanz springen, ohne würfeln zu müssen.</p>",
+            "actions": {
+                "TT4jzve7o2ykPcQO": {
+                    "name": "Essen"
+                }
+            }
+        },
+        "nL9IALzm9BNi5oSt": {
+            "name": "Stein des Wissens",
+            "description": "<p>Wenn du stirbst, während du diesen Stein hältst, kann ein verbündeter Charakter eine Karte aus deiner Auslage nehmen und in seine Auslage oder Reserve legen. Nachdem der Charakter dieses Wissen genommen hat, zerfällt der Stein.</p>",
+            "actions": {
+                "We38aIuxBrv8zhfr": {
+                    "name": "Benutzen"
+                }
+            }
+        },
+        "G0JNdDEqxVDrwmvc": {
+            "name": "Löwenherz-Tonikum",
+            "description": "<p>Du kannst dieses Tonikum trinken, um einen Bonus von +1 auf deine Übung zu erhalten, bis du einen Wurf mit Furcht erzielst.</p>",
+            "actions": {
+                "hn1FjWi0ii1DXv2N": {
+                    "name": "Trinken"
+                }
+            },
+            "effects": {
+                "tCvHGzF8uJF1ciCQ": {
+                    "name": "Löwenherz",
+                    "description": "<p>Du kannst dieses Tonikum trinken, um einen Bonus von +1 auf deine Übung zu erhalten, bis du einen Wurf mit Furcht erzielst.</p>"
+                }
+            }
+        },
+        "ojK5ogZD6WJqamaP": {
+            "name": "Leierschwanz-Pastille",
+            "description": "<p>Du kannst diese Pastille im Mund zergehen lassen, um bis zum Ende der Szene jede Stimme, die du schon einmal gehört hast, perfekt nachzuahmen.</p>",
+            "effects": {
+                "b0lldg6nQ598gF8F": {
+                    "name": "Leierschwanz",
+                    "description": "<p>Du kannst diese Pastille im Mund zergehen lassen, um bis zum Ende der Szene jede Stimme, die du schon einmal gehört hast, perfekt nachzuahmen.</p>"
+                }
+            }
+        },
+        "USKNUVdtgl17llZq": {
+            "name": "Fluch der Magiekundigen",
+            "description": "<p>Wenn du die gefangene Seele dieser magiekundigen Person freilässt, kannst du einen Zauber von einer Karte in deiner Reserve wirken, als befände sie sich in deiner Auslage. Dies funktioniert nicht bei Karten, die dauerhaft in der Reserve liegen.</p>",
+            "actions": {
+                "I9CPyBfAsQibn5PR": {
+                    "name": "Benutzen"
+                }
+            }
+        },
+        "AA7bmiwv00lshPrC": {
+            "name": "Starke arkane Scherbe",
+            "description": "<p>Du kannst auf Geschick würfeln, um diese Scherbe auf eine Gruppe feindlicher Charaktere innerhalb weiter Distanz zu werfen. Ziele, gegen die dein Angriff erfolgreich ist, erleiden 4W20 magischen Schaden.</p>",
+            "actions": {
+                "8JHqtEYD0uOGwHdd": {
+                    "name": "Werfen"
+                }
+            }
+        },
+        "CCPFm5iXXwvyYYwR": {
+            "name": "Starker Einstimmungstrank",
+            "description": "<p>Du erhältst bis zu deiner nächsten Rast einen +1 Bonus auf deinen Instinkt.</p>",
+            "actions": {
+                "zerWKpcBvtiaUfaw": {
+                    "name": "Trinken"
+                }
+            },
+            "effects": {
+                "v2EXGXbJaewaMxFC": {
+                    "name": "Starker Einstimmungstrank"
+                }
+            }
+        },
+        "mnyQDRtngWWQeRXF": {
+            "name": "Starker Stärkungstrank",
+            "description": "<p>Du erhältst bis zu deiner nächsten Rast einen +1 Bonus auf deine Stärke.</p>",
+            "actions": {
+                "Z7ehTbRegQvq74tl": {
+                    "name": "Trinken"
+                }
+            },
+            "effects": {
+                "3PfXBJy0ZjLBDAIn": {
+                    "name": "Starker Stärkungstrank"
+                }
+            }
+        },
+        "IJLAUlQymbSjzsri": {
+            "name": "Starker Charmetrank",
+            "description": "<p>Du erhältst bis zu deiner nächsten Rast einen +1 Bonus auf deine Präsenz.</p>",
+            "actions": {
+                "Bz6oZUN317mLvQSk": {
+                    "name": "Trinken"
+                }
+            },
+            "effects": {
+                "3iXv9QiuLGOfDCi2": {
+                    "name": "Starker Charmetrank"
+                }
+            }
+        },
+        "80s1FLmTLtohZ5GH": {
+            "name": "Starker Kontrolltrank",
+            "description": "<p>Du erhältst bis zu deiner nächsten Rast einen +1 Bonus auf dein Geschick.</p>",
+            "actions": {
+                "fk272mE2zHIHq8qR": {
+                    "name": "Trinken"
+                }
+            },
+            "effects": {
+                "YOgojNdjARXUUrky": {
+                    "name": "Starker Kontrolltrank"
+                }
+            }
+        },
+        "SDdv1G2veMLKrxcJ": {
+            "name": "Starker Erleuchtungstrank",
+            "description": "<p>Du erhältst bis zu deiner nächsten Rast einen +1 Bonus auf dein Wissen.</p>",
+            "actions": {
+                "cZL1A3hNXHbjfwi3": {
+                    "name": "Trinken"
+                }
+            },
+            "effects": {
+                "Ul5brgnx88npVGNj": {
+                    "name": "Starker Erleuchtungstrank"
+                }
+            }
+        },
+        "cM7pHe8bBAxSZ2xR": {
+            "name": "Starker Lebenstrank",
+            "description": "<p>Lösche 1W4+2 TP.</p>",
+            "actions": {
+                "Xm2ldAlmUQY4jlLb": {
+                    "name": "Trinken"
+                }
+            }
+        },
+        "I4cQ03xbxnc81EGa": {
+            "name": "Starker Ausdauertrank",
+            "description": "<p>Lösche 1W4+2 Stress.</p>",
+            "actions": {
+                "3duuNVqCeQaUUKTo": {
+                    "name": "Trinken"
+                }
+            }
+        },
+        "yK6eEDUrsPbZA8G0": {
+            "name": "Starker Gewandtheitstrank",
+            "description": "<p>Du erhältst bis zu deiner nächsten Rast einen +1 Bonus auf deine Agilität.</p>",
+            "actions": {
+                "UIVnvI726LJnlK86": {
+                    "name": "Trinken"
+                }
+            },
+            "effects": {
+                "L9dAw8pws1o02XkE": {
+                    "name": "Starker Gewandtheitstrank"
+                }
+            }
+        },
+        "v6AqLxKEnR59BoUj": {
+            "name": "Maske des widerhallenden Selbst",
+            "description": "<p>Du kannst diese Maske bei deinem nächsten Stufenaufstieg tragen, um die Werte beliebiger deiner Attribute untereinander zu tauschen. Wenn du das tust, wird die Maske dauerhaft zu deinem Gesicht.</p>",
+            "actions": {
+                "PAq1qXNxaJSLhaDZ": {
+                    "name": "Benutzen"
+                }
+            }
+        },
+        "2ItBeUYNkiPEPSgc": {
+            "name": "Mesmers Tonikum",
+            "description": "<p>Wenn du dieses Tonikum trinkst, hörst du bis zu deiner nächsten Rast nur noch die oberflächlichen Gedanken von Kreaturen innerhalb sehr kurzer Distanz.</p>",
+            "actions": {
+                "Phn88PDC41cdVDfi": {
+                    "name": "Trinken"
+                }
+            },
+            "effects": {
+                "i0aZGk4NPFEvEz8A": {
+                    "name": "Mesmers Tonikum",
+                    "description": "<p>Wenn du dieses Tonikum trinkst, hörst du bis zu deiner nächsten Rast nur noch die oberflächlichen Gedanken von Kreaturen innerhalb sehr kurzer Distanz.</p>"
+                }
+            }
+        },
+        "IU9cj5UPFPOD8jVH": {
+            "name": "Midas-Fläschchen",
+            "description": "<p>Du kannst dieses Fläschchen mit alchemistischer Flüssigkeit über einen nicht-magischen Gegenstand gießen, um ihn sofort in eine Handvoll Gold zu verwandeln.</p>",
+            "actions": {
+                "x95WATbyPt8gmmHT": {
+                    "name": "Ausgießen"
+                }
+            }
+        },
+        "tPfKtKRRjv8qdSqy": {
+            "name": "Leichter Lebenstrank",
+            "description": "<p>Lösche 1W4 TP.</p>",
+            "actions": {
+                "9HVL2MPFX9VGiSsV": {
+                    "name": "Trinken"
+                }
+            }
+        },
+        "b6vGSPFWOlzZZDLO": {
+            "name": "Leichter Ausdauertrank",
+            "description": "<p>Lösche 1W4 Stress.</p>",
+            "actions": {
+                "fdjpkjhzHQOrZPm0": {
+                    "name": "Trinken"
+                }
+            }
+        },
+        "UFQVwgYOUZ88UxcH": {
+            "name": "Spiegel der Ringelblume",
+            "description": "<p>Wenn du Schaden erleidest, kannst du 1 Hoffnung einsetzen, um den Schaden zu neutralisieren, danach zersplittert der Spiegel.</p>",
+            "actions": {
+                "EPN43cQmNC97cCw9": {
+                    "name": "Benutzen"
+                }
+            }
+        },
+        "0gjQYkFe4JmuEv7b": {
+            "name": "Mnemonischer Trank",
+            "description": "<p>Du kannst diesen Trank trinken, um eine Erfahrung zu nutzen, ohne 1 Hoffnung einzusetzen.</p>",
+            "actions": {
+                "k5WiotZKqgqnIhA2": {
+                    "name": "Trinken"
+                }
+            }
+        },
+        "y24kG0S0kVuA7Qsy": {
+            "name": "Mondlichtkugel",
+            "description": "<p>Du kannst diese Kugel zerschmettern, damit der Bereich innerhalb sehr weiter Distanz für die nächsten 24 Stunden wie eine mondhelle Nacht erscheint.</p>",
+            "actions": {
+                "1U6wvIFjYqA34md4": {
+                    "name": "Zerschmettern"
+                }
+            }
+        },
+        "f1NHVSIHJJCIOaBl": {
+            "name": "Verwandlungslehm",
+            "description": "<p>Du kannst 1 Hoffnung einsetzen, um mit diesem Lehm dein Gesicht so zu verändern, dass du bis zu deiner nächsten Rast nicht wiederzuerkennen bist.</p>",
+            "actions": {
+                "S4wEG1RzfLNtvcg7": {
+                    "name": "Benutzen"
+                }
+            },
+            "effects": {
+                "rMno0zO5Cbwlu4zn": {
+                    "name": "Verwandlungslehm",
+                    "description": "<p>Dein Gesicht ist bis zu deiner nächsten Rast nicht wiederzuerkennen.</p>"
+                }
+            }
+        },
+        "8wVnkcAUl36CAOMH": {
+            "name": "Moosmanteltrank",
+            "description": "<p>Du kannst diesen Tee trinken, um bis zu deiner nächsten Rast perfekt mit natürlichen Umgebungen zu verschmelzen.</p>",
+            "effects": {
+                "sD8E0UwaDP0eWKdC": {
+                    "name": "Verschmolzen",
+                    "description": "<p>Du kannst diesen Tee trinken, um bis zu deiner nächsten Rast perfekt mit natürlichen Umgebungen zu verschmelzen.</p>"
+                }
+            }
+        },
+        "Zsh2AvZr8EkGtLyw": {
+            "name": "Mythischer Staub",
+            "description": "<p>Wenn du diesen Staub auf eine Waffe aufträgst, die magischen Schaden zufügt, addierst du einen W12 zu deinem nächsten Schadenswurf mit dieser Waffe.</p>",
+            "actions": {
+                "oHph7e6VrOwPetbE": {
+                    "name": "Benutzen"
+                }
+            },
+            "effects": {
+                "L68lFhuWdS3ppDxR": {
+                    "name": "Mythischer Staub",
+                    "description": "<p>Du fügst bei deinem nächsten Schadenswurf mit der Waffe, auf die der Staub aufgetragen wurde, zusätzlich 1W12 magischen Schaden zu.</p>"
+                }
+            }
+        },
+        "9iuovYP8xMpL1fHH": {
+            "name": "Glocke des Nekrotrabers",
+            "description": "<p>Du kannst diese verrostete Glocke ohne Klöppel auf dem Boden zerbrechen, um ein Skelettross zu beschwören, das aus der Erde steigt und dir bis zum nächsten Sonnenaufgang dient.</p>",
+            "actions": {
+                "pcvtxqrsExvk81Cc": {
+                    "name": "Zerbrechen"
+                }
+            },
+            "effects": {
+                "Oihi5Ky4bcPQnKDI": {
+                    "name": "Glocke des Nekrotrabers",
+                    "description": "<p>Du kannst diese verrostete Glocke ohne Klöppel auf dem Boden zerbrechen, um ein Skelettross zu beschwören, das aus der Erde steigt und dir bis zum nächsten Sonnenaufgang dient.</p>",
+                    "system": {
+                        "duration": {
+                            "description": "<p>Nächster Sonnenaufgang</p>"
+                        }
+                    }
+                }
+            }
+        },
+        "wljly6bqiDe3ZmVy": {
+            "name": "Nachthexenstaub",
+            "description": "<p>Du kannst diesen Staub einem gegnerischen Charakter ins Gesicht blasen, um zu verhindern, dass er bis zu deiner nächsten langen Rast Stress löscht.</p>",
+            "actions": {
+                "8ElDwnjDsJop9qRi": {
+                    "name": "Benutzen"
+                }
+            },
+            "effects": {
+                "jha2Ky9tdadIpZ7T": {
+                    "name": "Nachthexenstaub",
+                    "description": "<p>Du kannst diesen Staub einem gegnerischen Charakter ins Gesicht blasen, um zu verhindern, dass er bis zu deiner nächsten langen Rast Stress löscht.</p>"
+                }
+            }
+        },
+        "3XLbwx3rBXathr8y": {
+            "name": "Albtraummet",
+            "description": "<p>Du kannst diesen Trank trinken, um die tiefste Angst der nächsten Person zu erfahren, mit der du Blickkontakt aufnimmst. Wenn du das tust, erhält die SL 1 Furcht.</p>",
+            "actions": {
+                "rW0fiHW8nt8ZRbXm": {
+                    "name": "Trinken"
+                }
+            }
+        },
+        "qr1bosjFcUfuwq4B": {
+            "name": "Ogermoschus",
+            "description": "<p>Mit diesem Moschus kannst du bis zu deiner nächsten Rast verhindern, dass dich jemand mit magischen oder nicht-magischen Mitteln aufspürt.</p>",
+            "actions": {
+                "t0vgSnAuIcj7IevQ": {
+                    "name": "Benutzen"
+                }
+            },
+            "effects": {
+                "n73d0J4oMCBIPWHN": {
+                    "name": "Ogermoschus",
+                    "description": "<p>Du kannst bis zu deiner nächsten Rast nicht mit magischen oder nicht-magischen Mitteln aufgespürt werden.</p>"
+                }
+            }
+        },
+        "uyybO6oGBE59Eydd": {
+            "name": "Päckchen Weltraumstaub",
+            "description": "<p>Dieser Staub macht alles, was er bedeckt, leichter als Luft. Ein Päckchen enthält genug Staub, um den Inhalt eines Picknickkorbs zu bedecken. Der Effekt hält eine Stunde lang an.</p>",
+            "actions": {
+                "bVXuZXEmYW6RJwLh": {
+                    "name": "Benutzen"
+                }
+            },
+            "effects": {
+                "GqjpFGEyO7V4w0C7": {
+                    "name": "Mit Weltraumstaub bedeckt",
+                    "description": "<p>Dieser Staub macht alles, was er bedeckt, leichter als Luft. Der Effekt hält eine Stunde lang an.</p>",
+                    "system": {
+                        "duration": {
+                            "description": "<p>Eine Stunde</p>"
+                        }
+                    }
+                }
+            }
+        },
+        "j2tN23J2c1FA4IUS": {
+            "name": "Phiole mit Tiefseetinte",
+            "description": "<p>Du kannst dieses Tintenfläschchen austrinken, um dich für die nächste Stunde in einen Kopffüßer von ungefähr deiner Größe zu verwandeln. Du erhältst eine gummiartige Haut, weiche Knochen, die Fähigkeit, unter Wasser zu atmen, und neue Gliedmaßen, bis du insgesamt acht hast.</p>",
+            "actions": {
+                "w4GSznmO2AyEuVgY": {
+                    "name": "Trinken"
+                }
+            },
+            "effects": {
+                "9HHlvGuxhvOqe4JX": {
+                    "name": "Phiole mit Tiefseetinte",
+                    "description": "<p>Du kannst dieses Tintenfläschchen austrinken, um dich für die nächste Stunde in einen Kopffüßer von ungefähr deiner Größe zu verwandeln. Du erhältst eine gummiartige Haut, weiche Knochen, die Fähigkeit, unter Wasser zu atmen, und neue Gliedmaßen, bis du insgesamt acht hast.</p>",
+                    "system": {
+                        "duration": {
+                            "description": "<p>Eine Stunde</p>"
+                        }
+                    }
+                }
+            }
+        },
+        "eBQAxdk4y85I7xQe": {
+            "name": "Pfeifenkraut",
+            "description": "<p>Wenn du während einer kurzen Rast den Auszeit-Zug „Stress löschen“ wählst, kannst du dieses nicht berauschende Kraut rauchen, um 1 zusätzlichen Stress zu löschen. Alle anderen SC, die den Auszeit-Zug „Stress löschen“ gewählt haben, erhalten diesen Vorteil ebenfalls.</p>",
+            "actions": {
+                "z1s1NGbVvRiRFpER": {
+                    "name": "Rauchen"
+                }
+            }
+        },
+        "dvL8oaxpEF6jKvYN": {
+            "name": "Trank der Stabilität",
+            "description": "<p>Wenn du diesen Trank trinkst, kannst du einen zusätzlichen Auszeit-Zug ausführen.</p>",
+            "actions": {
+                "ifj42z5FhfMVyyd1": {
+                    "name": "Trinken"
+                }
+            },
+            "effects": {
+                "PjjGC4TpzjSz9z8s": {
+                    "name": "Trank der Stabilität"
+                }
+            }
+        },
+        "DoUn74xOoGNnKv76": {
+            "name": "Trank der Wachsamkeit",
+            "description": "<p>Du kannst diesen Trank trinken, um einen Bonus von +1 auf dein Ausweichen zu erhalten, bis du 1 Trefferpunkt markierst.</p>",
+            "actions": {
+                "OyzV63XMO4ndOH0w": {
+                    "name": "Trinken"
+                }
+            },
+            "effects": {
+                "G0wMnYEtCryop6IX": {
+                    "name": "Wachsam",
+                    "description": "<p>Du kannst diesen Trank trinken, um einen Bonus von +1 auf dein Ausweichen zu erhalten, bis du 1 Trefferpunkt markierst.</p>"
+                }
+            }
+        },
+        "06jHWdf2bSKNU7Gj": {
+            "name": "Leichentuch des Seelengeleits",
+            "description": "<p>Du kannst dieses Leichentuch über den Leichnam einer erst kürzlich verstorbenen Kreatur legen. Der Geist der Kreatur fährt in das Leichentuch und steht dir bis zum nächsten Sonnenaufgang als geisterhafte Hilfe zur Seite. Dann tritt er durch den Schleier des Todes und nimmt das Leichentuch mit sich.</p>",
+            "actions": {
+                "FrzmFgaqCApbu3Km": {
+                    "name": "Benutzen"
+                }
+            }
+        },
+        "L5gCE0cJ8Pmyqp7E": {
+            "name": "Quintessenztrenner",
+            "description": "<p>Du kannst diese magische Klinge benutzen, um eine magische oder metaphysische Bindung zu durchtrennen, zum Beispiel eine Verzauberung, einen Vertrag, eine magische Fessel oder einen göttlichen Eid. Wenn du das tust, zersplittert die Klinge.</p>",
+            "actions": {
+                "vlPzHqlUT2JLoeKz": {
+                    "name": "Benutzen"
+                }
+            }
+        },
+        "3vr1v9tKLW2huI3H": {
+            "name": "Rotschleimöl",
+            "description": "<p>Du kannst deine Waffe mit diesem Öl einreiben. Der nächste erfolgreiche Angriff, den du mit dieser Waffe ausführst, fügt zusätzlich 1W8 magischen Schaden zu und das Ziel ist vorübergehend Entzündet. Solange das Ziel Entzündet ist, erleidet es 1W4 magischen Schaden, wenn es in den Fokus rückt.</p>",
+            "actions": {
+                "eqXBNr0DbYAIVGS9": {
+                    "name": "Auftragen"
+                },
+                "jD3LZE5YeVjfTAtU": {
+                    "name": "Entzünden",
+                    "description": "<p>Solange das Ziel Entzündet ist, erleidet es 1W4 magischen Schaden, wenn es in den Fokus rückt.</p>"
+                }
+            },
+            "effects": {
+                "x3sGgfLR0gkXxw5f": {
+                    "name": "Rotschleimöl",
+                    "description": "<p>Du kannst deine Waffe mit diesem Öl einreiben. Der nächste erfolgreiche Angriff, den du mit dieser Waffe ausführst, fügt zusätzlich 1W8 magischen Schaden zu und das Ziel ist vorübergehend Entzündet.</p>"
+                },
+                "f7f3BWAGe5vkkruK": {
+                    "name": "Entzündet",
+                    "description": "<p>Solange das Ziel Entzündet ist, erleidet es 1W4 magischen Schaden, wenn es in den Fokus rückt.</p>"
+                }
+            }
+        },
+        "s2Exl2XFuoOhtIov": {
+            "name": "Rotdornspeichel",
+            "description": "<p>Wenn du diesen Speichel auf eine Waffe aufträgst, die physischen Schaden zufügt, addierst du einen W12 zu deinem nächsten Schadenswurf mit dieser Waffe.</p>",
+            "actions": {
+                "kOU2DpAIHvQsFY5A": {
+                    "name": "Auftragen"
+                }
+            },
+            "effects": {
+                "tWf00ezdpxQQLuZ1": {
+                    "name": "Rotdornspeichel",
+                    "description": "<p>Du fügst bei deinem nächsten Schadenswurf mit der Waffe, auf die der Speichel aufgetragen wurde, zusätzlich 1W12 physischen Schaden zu.</p>"
+                }
+            }
+        },
+        "yJkwz4AP6yhGo8Vj": {
+            "name": "Kopierpergament",
+            "description": "<p>Indem du mit diesem Pergament ein anderes berührst, kannst du eine exakte Kopie des Inhaltes des zweiten Pergaments erstellen. Nach Benutzung wird das Kopierpergament zu einem ganz normalen Pergament.</p>",
+            "actions": {
+                "j5gIVHXvcGu7PEZZ": {
+                    "name": "Benutzen"
+                }
+            }
+        },
+        "eTQJhbNW5i6x79vI": {
+            "name": "Salamandersalbe",
+            "description": "<p>Du kannst diese Salbe auf deine Haut auftragen, um bis zu deiner nächsten Rast immun gegen Hitze zu werden.</p>",
+            "actions": {
+                "Hz6U04pXtOYBDQ2L": {
+                    "name": "Auftragen"
+                }
+            },
+            "effects": {
+                "rlsDpkLoqhBbHxUk": {
+                    "name": "Salamandersalbe",
+                    "description": "<p>Du kannst diese Salbe auf deine Haut auftragen, um bis zu deiner nächsten Rast immun gegen Hitze zu werden.</p>"
+                }
+            }
+        },
+        "tqpz75mHlO6TeVZU": {
+            "name": "Selbstnähender Faden",
+            "description": "<p>Du kannst diesen Faden benutzen, um entweder 1 Trefferpunkt oder 2 Rüstungsfelder zu löschen.</p>",
+            "actions": {
+                "Smq9zj8nNK64CS62": {
+                    "name": "Trefferpunkt löschen"
+                },
+                "dE5BTVbmJ4Yuoy0M": {
+                    "name": "Rüstungsfelder löschen"
+                }
+            }
+        },
+        "HGixKenQwhyRAYNk": {
+            "name": "Schrumpftrank",
+            "description": "<p>Wenn du diesen Trank trinkst, halbierst du deine Körpergröße, bis du willentlich deine normale Größe wieder annimmst oder bis zu deiner nächsten Rast. In geschrumpfter Gestalt hast du einen +2 Bonus auf Agilität und einen –1 Malus auf deine Übung.</p>",
+            "actions": {
+                "F9vKFVwtJfR4Q8Kh": {
+                    "name": "Trinken"
+                }
+            },
+            "effects": {
+                "yaRLd7eHWYm2MHRM": {
+                    "name": "Schrumpftrank"
+                }
+            }
+        },
+        "0jQGjzdnAlkOu9hb": {
+            "name": "Salz der Monsterjagd",
+            "description": "<p>Du kannst dieses Salz in einer Linie auf Fensterbänke oder Türschwellen streuen, um eine magische Barriere zu errichten, die untote Kreaturen nicht überqueren können, bis die Linie unterbrochen wird.</p>",
+            "actions": {
+                "3IALZdyYjIgAbgea": {
+                    "name": "Benutzen"
+                }
+            }
+        },
+        "XZavUVlHEvE2srEt": {
+            "name": "Schlafsaft",
+            "description": "<p>Wenn du diesen Saft trinkst, fällst du sofort in tiefen Schlaf und schläfst die ganze Nacht durch. Beim Erwachen löschst du sämtlichen Stress.</p>",
+            "actions": {
+                "0cqzI66ChzO6x8WF": {
+                    "name": "Aufwachen"
+                }
+            }
+        },
+        "QQjaWV5yQVjxEKdG": {
+            "name": "Schlangenhautschnaps",
+            "description": "<p>Du kannst diesen Trank trinken, um deine äußere Hautschicht abzustreifen und eine Narbe zu heilen.</p>",
+            "actions": {
+                "773SxjjdjRsxoroZ": {
+                    "name": "Trinken"
+                }
+            }
+        },
+        "cg6VtQ0eVZjDdcK0": {
+            "name": "Aufputschpulver",
+            "description": "<p>Markiere 1 Stress und lösche 1 TP.</p>",
+            "actions": {
+                "FVn1NAbzHHyX2lsM": {
+                    "name": "Einnehmen"
+                }
+            }
+        },
+        "hHLAEbVkLJeOA9qz": {
+            "name": "Schnappdornsaat",
+            "description": "<p>Du kannst diese Saat auf einen Punkt werfen, den du sehen kannst. Sie explodiert zu einem Gewirr fesselnder Ranken, das alle Kreaturen innerhalb kurzer Distanz zu diesem Punkt vorübergehend Festsetzt.</p>",
+            "actions": {
+                "hGKzpxGdX4F8Ff4h": {
+                    "name": "Werfen",
+                    "areas": {
+                        "0": {
+                            "name": "Schnappdornsaat"
+                        }
+                    }
+                }
+            },
+            "effects": {
+                "Zi97S6oahSHgWD96": {
+                    "name": "In Dornen gefangen"
+                }
+            }
+        },
+        "4VcsFnUD9VHm9ie8": {
+            "name": "Irrwichtflasche",
+            "description": "<p>Wenn du deinen letzten Trefferpunkt markierst, zersplittert diese Flasche und setzt den Irrwicht darin frei. Der Irrwicht löscht alle deine Trefferpunkte, bevor er aus der sterblichen Welt entschwindet.</p>",
+            "actions": {
+                "OaeTodiubEfIhiZe": {
+                    "name": "Benutzen"
+                }
+            }
+        },
+        "joHLyjtZLsG7Uwi3": {
+            "name": "Stab der Umkehr",
+            "description": "<p>Du kannst diesen Stab auf dem Boden zerbrechen, um eine magische Verwandlung oder einen magischen Effekt innerhalb weiter Distanz rückgängig zu machen.</p>",
+            "actions": {
+                "TgL2lMYlKXuHxXIq": {
+                    "name": "Zerbrechen"
+                }
+            }
+        },
+        "43A19TBIuEK2anOf": {
+            "name": "Bannpfahl",
+            "description": "<p>Du kannst diesen Pfahl in den Boden schlagen und ein Gebot verkünden. Bis zu deiner nächsten Rast muss jede Kreatur innerhalb weiter Distanz zum Pfahl, die gegen dieses Gebot verstößt, 1 Stress markieren. Der Pfahl bleibt bis zu deiner nächsten Rast bestehen, dann zersplittert er.</p>",
+            "actions": {
+                "he7oP28pyrltNq7I": {
+                    "name": "Benutzen"
+                }
+            }
+        },
+        "hf3k1POoVSooJyN2": {
+            "name": "Ausdauertrank",
+            "description": "<p>Lösche 1W4+1 Stress.</p>",
+            "actions": {
+                "BnYXCo5zr50Sw8gj": {
+                    "name": "Trinken"
+                }
+            }
+        },
+        "y4c1jrlHrf0wBWOq": {
+            "name": "Sterntropfen",
+            "description": "<p>Mit diesem Sterntropfen kannst du einen Hagelschauer von Kometen herbeirufen, der allen Zielen innerhalb sehr weiter Distanz 8W20 physischen Schaden zufügt.</p>",
+            "actions": {
+                "pt5U6hlyx4T7MUOa": {
+                    "name": "Benutzen",
+                    "description": "<p>Mit diesem Sterntropfen kannst du einen Hagelschauer von Kometen herbeirufen, der allen Zielen innerhalb sehr weiter Distanz 8W20 physischen Schaden zufügt.</p><p>@Template[type:emanation|range:vf]</p>"
+                }
+            }
+        },
+        "JjMeRG3aAH3steY2": {
+            "name": "Stahlhautsalbe",
+            "description": "<p>Du kannst diese Salbe auf deine Haut auftragen, um bis zum Ende der Szene einen Bonus auf deine Schadensschwellen in Höhe deines Rangs zu erhalten.</p>",
+            "actions": {
+                "MnlcijQlwEDHPPLW": {
+                    "name": "Auftragen"
+                }
+            },
+            "effects": {
+                "5QULYy5qOtKlgCrC": {
+                    "name": "Stahlhaut",
+                    "description": "<p>Du kannst diese Salbe auf deine Haut auftragen, um bis zum Ende der Szene einen Bonus auf deine Schadensschwellen in Höhe deines Rangs zu erhalten.</p>"
+                }
+            }
+        },
+        "6B6Snn2h3N8g7E3Z": {
+            "name": "Glück des Steinmetzes",
+            "description": "<p>Wenn du diesen grauen Ziegelstein auf den Boden wirfst, wächst er sofort zu einer massiven Steinmauer von 1,8 Metern Höhe, 3 Metern Breite und 60 Zentimetern Tiefe heran.</p>",
+            "actions": {
+                "E3rM3gMAWFF727g9": {
+                    "name": "Werfen",
+                    "areas": {
+                        "0": {
+                            "name": "Glück des Steinmetzes"
+                        }
+                    }
+                }
+            }
+        },
+        "lNtcrkgFGOJNaroE": {
+            "name": "Gewandtheitstrank",
+            "description": "<p>Du erhältst einen Bonus von +1 für deinen nächsten Wurf auf Agilität.</p>",
+            "actions": {
+                "GwQgdB3E1HogFKvD": {
+                    "name": "Trinken"
+                }
+            },
+            "effects": {
+                "xQ0xPDxskzZH4jeK": {
+                    "name": "Gewandtheitstrank"
+                }
+            }
+        },
+        "kwexUzdM9wm1Qums": {
+            "name": "Sonnenbaumsaft",
+            "description": "<p>Wenn du diesen Saft trinkst, würfle einen [[/r d6]]. Bei einem Ergebnis von 5–6 lösche 2 TP. Bei 2–4 lösche 3 Stress. Bei einer 1 wirfst du einen Blick hinter den Schleier des Todes und kehrst verändert zurück. Du trägst eine Narbe davon.</p>",
+            "actions": {
+                "Fh7OR8ZmiLNvRPHa": {
+                    "name": "Zu sich nehmen"
+                }
+            }
+        },
+        "cdb3AMaxRazFahUL": {
+            "name": "Sonnenlichtkugel",
+            "description": "<p>Du kannst diese Kugel zerschmettern, damit der Bereich innerhalb sehr weiter Distanz für die nächsten 24 Stunden wie ein sonnenheller Tag erscheint.</p>",
+            "actions": {
+                "oIj5dyEurCiLVWmx": {
+                    "name": "Zerschmettern"
+                }
+            }
+        },
+        "GrDrRqWgv7gvl9vn": {
+            "name": "Süßmoos",
+            "description": "<p>Wenn du dieses Moos während einer Rast zu dir nimmst, kannst du 1W10 TP oder 1W10 Stress löschen.</p>",
+            "actions": {
+                "Sft4HkhlqsYH5qKI": {
+                    "name": "Trefferpunkte löschen",
+                    "description": "<p>Wenn du dieses Moos während einer Rast zu dir nimmst, kannst du 1W10 TP löschen.</p>"
+                },
+                "IolxVguij8PjHSVt": {
+                    "name": "Stress löschen",
+                    "description": "<p>Wenn du dieses Moos während einer Rast zu dir nimmst, kannst du 1W10 Stress löschen.</p>"
+                }
+            }
+        },
+        "gOFwztGSAAH4iLlG": {
+            "name": "Tränen des unsterblichen Helden",
+            "description": "<p>Wenn du diesen Trank trinkst, kann dir der Tod bis zu deiner nächsten langen Rast nichts anhaben. Wenn du deinen letzten Trefferpunkt markieren müsstest, führst du statt eines Todeszugs einen letzten Aktionswurf durch. Danach fällst du in einen traumlosen Schlummer, bis ein verbündeter Charakter den Auszeit-Zug „Wunden versorgen“ wählt, um deine Trefferpunkte zu löschen.</p>",
+            "actions": {
+                "gNMQ40LnJLRNnXfH": {
+                    "name": "Trinken"
+                }
+            },
+            "effects": {
+                "yTtc0DSPzG9uSVp8": {
+                    "name": "Unsterblich",
+                    "description": "<p>Wenn du diesen Trank trinkst, kann dir der Tod bis zu deiner nächsten langen Rast nichts anhaben. Wenn du deinen letzten Trefferpunkt markieren müsstest, führst du statt eines Todeszugs einen letzten Aktionswurf durch. Danach fällst du in einen traumlosen Schlummer, bis ein verbündeter Charakter den Auszeit-Zug „Wunden versorgen“ wählt, um deine Trefferpunkte zu löschen.</p>"
+                }
+            }
+        },
+        "mUepnLbkvFk0ha4Z": {
+            "name": "Instabile arkane Scherbe",
+            "description": "<p>Du kannst auf Geschick würfeln, um diese Scherbe auf eine Gruppe feindlicher Charaktere innerhalb weiter Distanz zu werfen. Ziele, gegen die dein Angriff erfolgreich ist, erleiden 1W20 magischen Schaden.</p>",
+            "actions": {
+                "D7BTCUV5DOXmqC0l": {
+                    "name": "Werfen"
+                }
+            }
+        },
+        "hvy5BkG3F6iOIXTx": {
+            "name": "Varikblätter",
+            "description": "<p>Du kannst diese Blätter essen, um sofort 2 Hoffnung zu bekommen.</p>",
+            "actions": {
+                "9e4l2Yiy8uV26SQF": {
+                    "name": "Essen"
+                }
+            }
+        },
+        "302mC6Hg0w5je1AX": {
+            "name": "Verglasische Saat",
+            "description": "<p>Du kannst diesen Eissplitter benutzen, um eine Wasserfläche bis in kurze Distanz sofort gefrieren zu lassen.</p>",
+            "actions": {
+                "CXyExqbdVths6G9L": {
+                    "areas": {
+                        "0": {
+                            "name": "Verglasische Saat"
+                        }
+                    }
+                }
+            }
+        },
+        "Nwv5ydGf0MWnzq1n": {
+            "name": "Phiole mit Dunkelrauch",
+            "description": "<p>Bei einem gegnerischen Angriff kannst du diese Phiole benutzen und eine Anzahl W6 in Höhe deiner Agilität würfeln. Addiere das höchste Ergebnis zu deinem Ausweichen gegen diesen Angriff.</p>",
+            "actions": {
+                "4nFnAoyH5dENizsx": {
+                    "name": "Benutzen",
+                    "description": "<p>Bei einem gegnerischen Angriff kannst du diese Phiole benutzen und eine Anzahl W6 in Höhe deiner Agilität würfeln. Addiere das höchste Ergebnis zu deinem Ausweichen gegen diesen Angriff.</p>"
+                }
+            }
+        },
+        "pT5amnkvObOegrJr": {
+            "name": "Phiole des Federfalls",
+            "description": "<p>Du kannst diesen Trank trinken, um für die nächsten 10 Minuten Schaden durch Stürze zu ignorieren.</p>",
+            "actions": {
+                "MDhdI3fzO6awr9Dp": {
+                    "name": "Trinken"
+                }
+            },
+            "effects": {
+                "hjMkahGPmDxo8Fu1": {
+                    "name": "Federfall",
+                    "description": "<p>Du ignorierst für die nächsten 10 Minuten Schaden durch Stürze.</p>",
+                    "system": {
+                        "duration": {
+                            "description": "<p>10 Minuten</p>"
+                        }
+                    }
+                }
+            }
+        },
+        "VqEX5YwK5oL3r1t6": {
+            "name": "Phiole mit Mondtröpfchen",
+            "description": "<p>Wenn du den Inhalt dieser Phiole trinkst, kannst du bis zu deiner nächsten Rast auch bei völliger Dunkelheit sehen.</p>",
+            "actions": {
+                "6Ny75zR1b8I8Ycsb": {
+                    "name": "Trinken"
+                }
+            },
+            "effects": {
+                "548KAUPcSbQLsivh": {
+                    "name": "Phiole mit Mondtröpfchen",
+                    "description": "<p>Du kannst bis zu deiner nächsten Rast auch bei völliger Dunkelheit sehen.</p>"
+                }
+            }
+        },
+        "lyjoUIVjjhd78Sqr": {
+            "name": "Schutzkerze",
+            "description": "<p>Du kannst diese Kerze anzünden, um einen Bereich innerhalb kurzer Distanz mit einem Lichtkranz zu füllen. Eine Kreatur außerhalb des Lichtkranzes kann ihn nicht betreten, wenn sie einer Kreatur darin Böses will. Die Kerze brennt eine Stunde lang.</p>",
+            "actions": {
+                "qKYY5VnmyONGrMTO": {
+                    "name": "Benutzen",
+                    "areas": {
+                        "0": {
+                            "name": "Schutzkerze"
+                        }
+                    }
+                }
+            }
+        },
+        "n10vozlmosVR6lo4": {
+            "name": "Flügelwuchs",
+            "description": "<p>Du erhältst magische Flügel, mit denen du so viele Minuten, wie deiner Stufe entspricht, fliegen kannst.</p>",
+            "actions": {
+                "HopgGHn12CHiDNuk": {
+                    "name": "Benutzen"
+                }
+            },
+            "effects": {
+                "80F8gAn7ejhhNL7R": {
+                    "name": "Flügelwuchs",
+                    "description": "<p>Du erhältst magische Flügel, mit denen du so viele Minuten, wie deiner Stufe entspricht, fliegen kannst.</p>"
+                }
+            }
+        },
+        "wmwbo6ogg6ExLozU": {
+            "name": "Yakamelmilch",
+            "description": "<p>Wenn du nach dem Genuss dieser Milch das nächste Mal 1 oder mehr Trefferpunkte löschst, löschst du 1 zusätzlichen Trefferpunkt.</p>",
+            "actions": {
+                "goGJk7IIgbOvrTVZ": {
+                    "name": "Zu sich nehmen"
+                }
+            },
+            "effects": {
+                "oTTGr4S9AS5BJEZY": {
+                    "name": "Yakamelmilch",
+                    "description": "<p>Wenn du nach dem Genuss dieser Milch das nächste Mal 1 oder mehr Trefferpunkte löschst, löschst du 1 zusätzlichen Trefferpunkt.</p>"
+                }
+            }
+        }
+    }
+}

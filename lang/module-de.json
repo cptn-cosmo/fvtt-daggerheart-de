@@ -1,0 +1,11 @@
+{
+    "DAGGERHEART_DE": {
+        "Welcome": {
+            "Alias": "Deutsche Übersetzung",
+            "Title": "Deutsche Übersetzung aktiv",
+            "Intro": "Oberfläche und Kompendien des Daggerheart-Systems werden auf Deutsch angezeigt.",
+            "HopeAndFear": "<strong>Hinweis zu Hope &amp; Fear:</strong> Für die Inhalte aus „Hope &amp; Fear“ gibt es noch keine offizielle deutsche Fassung. Diese Übersetzungen sind <strong>inoffiziell</strong> und werden ersetzt, sobald offizielle Texte verfügbar sind. Namen und Begriffe können sich dann ändern.",
+            "Existing": "Bereits in der Welt vorhandene Akteure und Gegenstände bleiben unverändert. Ziehe sie neu aus dem Kompendium in die Welt, um die deutschen Texte zu erhalten."
+        }
+    }
+}

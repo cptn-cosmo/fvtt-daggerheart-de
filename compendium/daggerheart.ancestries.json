@@ -1,44 +1,586 @@
 {
-	"label": "Abstammung",
-	"folders": {
-		"Ancestry Features": "Abstammungs-Features"
-	},
-	"mapping": {
-    	"description": "system.description",
-		"adaptability_action": "system.actions.D7EE2L2Y96nfrfTW.name"
-	},
-	"entries": {
-		"Clank": {
-			"description": "<p>Die Clanks sind mechanische Wesen, die aus den unterschiedlichsten Materialien wie Metall, Holz oder Stein gefertigt werden.<br><br><p class=\"green Body-Styles_Body\">Ihr Erscheinungsbild reicht von humanoid über tierähnlich bis hin zu an Gegenstände erinnernd. Wie organische Wesen gibt es sie in vielen Größen. Durch ihre Konstruktion besitzen viele Clanks hochspezialisierte Konfigurationen – etwa Klauenhände zum Greifen, Räder zur Fortbewegung oder integrierte Waffen.</p>\n<p class=\"green Body-Styles_Body\">Viele Clanks modifizieren ihren Körper aus ästhetischen oder funktionalen Gründen. Mitglieder anderer Linien wenden sich oft an Clank-Handwerker, um maßgeschneiderte Hilfen zur Fortbewegung oder Verzierungen fertigen zu lassen. Auch andere Linien können Clanks erschaffen, oft inspiriert von eigenen Merkmalen. Ebenso ist es üblich, dass Clanks einander bauen. Die Lebensspanne eines Clanks verlängert sich, solange er neue Teile erhält, wodurch seine physische Form praktisch unsterblich ist. Doch ihr Geist unterliegt der Zeit und zerfällt, wenn die Magie, die sie antreibt, nachlässt.</p></p>"
-		},
-		"Drakona": {
-			"description": "<p>Die Drakonas ähneln flügellosen, humanoiden Drachen und verfügen über einen mächtigen elementaren Atem.<br><br><p>Sie besitzen dicke Schuppen, die als natürliche Rüstung gegen Angriffe und Naturgewalten dienen. Mit einer Größe von etwa 1,50 bis 2,10 Metern und scharfen, langen Zähnen sind sie imposant. Ihre Zähne wachsen ihr ganzes Leben lang nach, sodass sie nie dauerhaft Zähne verlieren. Anders als ihre Drachenvorfahren haben Drakonas keine Flügel und können nur mit Magie fliegen. Das Element ihres Atems wird meist von Generation zu Generation weitergegeben, auch wenn es selten vorkommt, dass es von der Familienlinie abweicht.</p></p>"
-		},
-		"Dwarf": {
-			"name": "Zwerg",
-			"description": "<p>Zwerge sind leicht zu erkennen: gedrungen, muskulös, von breiter Statur und mit dichtem Haarwuchs.<br><br><p>Sie werden zwischen 1,20 und 1,65 Meter groß und wirken oft breiter als ihre Körpergröße vermuten lässt. Ihre Haut und Nägel enthalten viel Keratin, was sie widerstandsfähig macht. Manche verzieren ihren Körper mit Edelsteinen, Tattoos oder Piercings. Ihr Haar wächst üppig, oft am Kopf, manchmal am ganzen Körper. Zwerge aller Geschlechter können Bart tragen, den sie meist kunstvoll pflegen. Sie werden bis zu 250 Jahre alt und behalten ihre Muskelkraft bis ins hohe Alter.</p></p>"
-		},
-		"Elf": {
-			"name": "Elf",
-			"description": "<p>Elfen sind hochgewachsene Humanoide mit spitzen Ohren und geschärften Sinnen.<br><br><p class=\"green Body-Styles_Body\">Ihre Ohren variieren in Größe und Form, im Alter neigen die Spitzen oft nach unten. Elfen sind in der Regel 1,80 bis 1,90 Meter groß. Statt zu schlafen können sie in einen himmlischen Trancezustand eintreten, der ihnen in kurzer Zeit effektive Ruhe verschafft.</p>\n<p class=\"green Body-Styles_Body\">Manche Elfen entwickeln eine sogenannte „mystische Form“, wenn sie sich besonders tief der Natur oder Magie verschreiben. Dies kann sich in himmlischen Sommersprossen, Blättern oder Blüten im Haar, feurigen Augen oder anderen Erscheinungen zeigen. Diese Merkmale können vererbt werden oder sich mit ihrer Lebensumgebung wandeln. Da Elfen rund 350 Jahre alt werden, verändert sich ihr Aussehen im Laufe ihres Lebens oft mehrfach.</p></p>"
-		},
-		...
-		"Adaptability": {
-			"name": "Anpassungsfähigkeit",
-			"description": "<p>Wenn du bei einem Wurf versagst, bei dem du eine deiner Erfahrungen eingesetzt hast, kannst du <strong>1 Stress markieren</strong>, um neu zu würfeln.</p></p>",
-			"adaptability_action": "Stress markieren"
-		},
-		"Amphibious": {
-			"name": "Amphibisch",
-			"description": "<p>Du kannst unter Wasser normal atmen und dich bewegen.</p>"
-		},
-		"Caprine Leap": {
-			"name": "Bocksprung",
-			"description": "<p>Du kannst in Reichweite nahe Ziele anspringen, als wäre es eine normale Bewegung. So kannst du Hindernisse überwinden, Lücken überspringen oder Barrieren erklimmen.</p>"
-		},
-		"Celestial Trance": {
-			"name": "Himmlischer Trance",
-			"description": "<p>Während einer Rast kannst du in Trance gehen, um eine zusätzliche Bewegung zu wählen.</p>"
-		}
-	}
+    "label": "Abstammungen",
+    "folders": {
+        "Ancestry Features": "Abstammungsmerkmale"
+    },
+    "mapping": {
+        "name": "name",
+        "description": "system.description",
+        "gmNotes": "system.gmNotes",
+        "examples": "system.examples",
+        "questions": "system.questions",
+        "attack": "system.attack.name",
+        "backgroundQuestions": {
+            "path": "system.backgroundQuestions",
+            "converter": "daggerheartDe"
+        },
+        "connections": {
+            "path": "system.connections",
+            "converter": "daggerheartDe"
+        },
+        "advantageOn": {
+            "path": "system.advantageOn",
+            "converter": "daggerheartDe"
+        },
+        "actions": {
+            "path": "system.actions",
+            "converter": "daggerheartDe"
+        },
+        "effects": {
+            "path": "effects",
+            "converter": "daggerheartDe"
+        }
+    },
+    "entries": {
+        "MOe9Lf4CeK3FKNyL": {
+            "name": "Aetheris",
+            "description": "<p>Aetheris sind Humanoide, die man vor allem an ihren Flügeln und heiligen Malen erkennt.</p>"
+        },
+        "ed8BoLR4SHOpeV00": {
+            "name": "Klonk",
+            "description": "<p>Klonks sind lebendige mechanische Geschöpfe, die aus vielen verschiedenen Materialien wie etwa Metall, Holz und Stein erbaut werden.</p>"
+        },
+        "VLeOEqkLS0RbF0tB": {
+            "name": "Drakona",
+            "description": "<p>Drakona sehen aus wie flügellose, humanoide Drachen. Sie verfügen über einen mächtigen Elementar-Atem.</p>"
+        },
+        "pDt6fI6otv2E2odf": {
+            "name": "Zwerg*in",
+            "description": "<p>Zwerg*innen sind Humanoide von kleiner, aber breiter Statur. Sie haben eine kräftige Muskulatur und eine dichte Körperbehaarung.</p>"
+        },
+        "UfSkmzJu8trnSbJW": {
+            "name": "Erdvolk",
+            "description": "<p>Angehörige des Erdvolks sind Humanoide, deren Körper aus Fleisch und Erde bestehen.</p>"
+        },
+        "q2l6g3Ssa04K84GO": {
+            "name": "Elf*e",
+            "description": "<p>Elfen sind typischerweise hochgewachsene Humanoide mit spitzen Ohren und geschärften Sinnen.</p>"
+        },
+        "moNuI4qFehGE1ZgV": {
+            "name": "Glutvolk",
+            "description": "<p>Angehörige des Glutvolks sind Humanoide, deren Körper aus Fleisch und Feuer bestehen.</p>"
+        },
+        "XzJVbb5NT9k79ykR": {
+            "name": "Fee",
+            "description": "<p>Feen sind geflügelte Humanoide mit insektenartigen Merkmalen.</p>"
+        },
+        "HaYhe6WqoXW5EbRl": {
+            "name": "Faun",
+            "description": "<p>Faune ähneln mit ihren geschwungenen Hörnern, quadratischen Pupillen und Paarhufen humanoiden Ziegen.</p>"
+        },
+        "hzKmydI8sR3uk4CO": {
+            "name": "Firbolg",
+            "description": "<p>Firbolgs sind rinderartige Humanoide. Man erkennt sie oft an ihrer breiten Nase und ihren langen, hängenden Ohren.</p>"
+        },
+        "J1hX7nBBc5jQiHli": {
+            "name": "Fungril",
+            "description": "<p>Fungril sehen aus wie humanoide Pilzwesen.</p>"
+        },
+        "eZNG5Iv0yfbHs5CO": {
+            "name": "Galapa",
+            "description": "<p>Galapa sehen wie humanoide Schildkröten aus. Sie haben große, kuppelförmige Panzer, in die sie sich zurückziehen können.</p>"
+        },
+        "3U8CncG92a7ERIJ0": {
+            "name": "Riese*in",
+            "description": "<p>Ries*innen sind sehr hochgewachsene Humanoide mit breiten Schultern, langen Armen und einem bis drei Augen.</p>"
+        },
+        "RkSFOANAzYlAVv91": {
+            "name": "Gnom*in",
+            "description": "<p>Gnom*innen sind typischerweise kleine Humanoide mit kegelförmigen Köpfen und der Fähigkeit, sich über kurze Entfernungen zu teleportieren.</p>"
+        },
+        "EKPEdIz9lA9grPqH": {
+            "name": "Goblin",
+            "description": "<p>Goblins sind kleine Humanoide, die man an ihren großen Augen und riesigen Ohren erkennt.</p>"
+        },
+        "CtL2jDjvPOJxNJKm": {
+            "name": "Halbling",
+            "description": "<p>Halblinge sind kleine Humanoide mit großen, haarigen Füßen und hervorstehenden, runden Ohren.</p>"
+        },
+        "wtJ5V5qRppLQn61n": {
+            "name": "Mensch",
+            "description": "<p>Menschen sind erkennbar an ihren filigranen Händen, runden Ohren und ihrem auf Ausdauer ausgelegten Körperbau.</p>"
+        },
+        "hyxcuF2I0xcZSGkm": {
+            "name": "Infernis",
+            "description": "<p>Infernis sind Humanoide mit scharfen Reißzähnen, spitzen Ohren und Hörnern. Sie stammen von den Dämonen der Finsteren Stätten ab.</p>"
+        },
+        "yyW0UM8srD9WuwW7": {
+            "name": "Katari",
+            "description": "<p>Katari sind humanoide Katzen mit ausfahrbaren Krallen, schlitzartigen Pupillen und hohen, aufgestellten Ohren.</p>"
+        },
+        "D1RbUsRV9HpTrPuF": {
+            "name": "Ork*in",
+            "description": "<p>Orks sind Humanoide, die sich durch ihr grobschlächtiges Aussehen und ihre wildschweinartigen Hauer auszeichnen, die aus ihrem Unterkiefer wachsen.</p>"
+        },
+        "HwOoBKXOL9Tf5j85": {
+            "name": "Quak",
+            "description": "<p>Quaks sind humanoide Frösche mit hervorstehenden Augen und mit Schwimmhäuten an Händen und Füßen.</p>"
+        },
+        "2yMLxxn7CHEvmShj": {
+            "name": "Simiah",
+            "description": "<p>Simiah sehen aus wie humanoide Affen mit langen Gliedmaßen und Klammerfüßen.</p>"
+        },
+        "8j6sTY4Y2hfeUHyi": {
+            "name": "Himmelsvolk",
+            "description": "<p>Angehörige des Himmelsvolks sind Humanoide, deren Körper aus Fleisch und Luft bestehen.</p>"
+        },
+        "whKWzHY0cC4fAsLs": {
+            "name": "Gezeitenvolk",
+            "description": "<p>Angehörige des Gezeitenvolks sind Humanoide, deren Körper aus Fleisch und Wasser bestehen.</p>"
+        },
+        "BNofV1UC4ZbdFTkb": {
+            "name": "Anpassungsfähig",
+            "description": "<p>Wenn du einen Misserfolg bei einem Wurf erzielst, für den du eine deiner Erfahrungen eingesetzt hast, darfst du <strong>1 Stress markieren</strong>, um erneut zu würfeln.</p>",
+            "actions": {
+                "D7EE2L2Y96nfrfTW": {
+                    "name": "Stress markieren"
+                }
+            }
+        },
+        "GVhmLouGq9GWCsN8": {
+            "name": "Amphibisch",
+            "description": "<p>Du kannst dich problemlos unter Wasser bewegen und atmen.</p>"
+        },
+        "kFuNdXalIInsFRlh": {
+            "name": "Amphibisch",
+            "description": "<p>Du kannst dich problemlos unter Wasser bewegen und atmen.</p>"
+        },
+        "nLL2zuDDDbbyxlrQ": {
+            "name": "Ziegensprung",
+            "description": "<p>Du kannst an jede beliebige Position innerhalb kurzer Distanz springen, als würdest du dich normal dorthin bewegen. Du kannst so Hindernisse, Abgründe oder Barrieren mit Leichtigkeit überqueren.</p>"
+        },
+        "TfolXWFG2W2hx6sK": {
+            "name": "Himmlische Trance",
+            "description": "<p>Während einer Rast kannst du in Trance verfallen, um einen zusätzlichen Auszeit-Zug auszuführen.</p>",
+            "effects": {
+                "LqQvZJJLNMnFkt1D": {
+                    "name": "Himmlische Trance",
+                    "description": "<p>Während einer Rast kannst du in Trance verfallen, um einen zusätzlichen Auszeit-Zug auszuführen.</p>"
+                }
+            }
+        },
+        "qNoIvEtDIA8JkOiq": {
+            "name": "Himmlische Schwingen",
+            "description": "<p>Du hast Flügel, mit denen du fliegen kannst. Einmal pro Szene, während du fliegst, darfst du <strong>1 Hoffnung einsetzen</strong>, statt 1 Rüstungsfeld zu markieren.</p>",
+            "actions": {
+                "UWBrm5byhRrJpu4x": {
+                    "name": "Hoffnung einsetzen"
+                }
+            }
+        },
+        "AA2CZlJSWW8GPhrR": {
+            "name": "Ansturm",
+            "description": "<p>Wenn du bei einem Wurf auf Agilität einen Erfolg erzielst, um dich von weiter oder sehr weiter Distanz in unmittelbare Distanz zu einem oder mehreren Zielen zu bewegen, darfst du <strong>1 Stress markieren</strong>, um allen Zielen in unmittelbarer Distanz <strong>1W12</strong> physischen Schaden zuzufügen.</p>",
+            "actions": {
+                "KLg0T6I1w24sfIbH": {
+                    "name": "Schaden verursachen"
+                }
+            }
+        },
+        "AXqcoxnRoWBbbKpK": {
+            "name": "Gefahrensinn",
+            "description": "<p>Einmal pro Rast darfst du <strong>1 Stress markieren</strong> – ein gegnerisches Ziel, das einen Angriff gegen dich oder einen verbündeten Charakter innerhalb sehr kurzer Distanz durchgeführt hat, muss erneut würfeln.</p>",
+            "actions": {
+                "V2K3pMWOCVwBUnjq": {
+                    "name": "Stress markieren"
+                }
+            }
+        },
+        "WuwXH2r2uM9sDJtj": {
+            "name": "Totenverbindung",
+            "description": "<p>Wenn du eine Leiche berührst, die vor Kurzem verstorben ist, darfst du <strong>1 Stress markieren</strong>, um eine Erinnerung der Leiche zutage zu fördern, die mit einem bestimmten Gefühl oder einer Empfindung deiner Wahl in Verbindung steht.</p>",
+            "actions": {
+                "0RdKeWfbPRTHcAMf": {
+                    "name": "Zutage fördern"
+                }
+            }
+        },
+        "i92lYjDhVB0LyPid": {
+            "name": "Furchterregendes Antlitz",
+            "description": "<p>Du erhältst einen Vorteil auf Würfe, um feindliche Kreaturen einzuschüchtern.</p>",
+            "effects": {
+                "2Gd6iHQX521aAZqC": {
+                    "name": "Furchterregendes Antlitz",
+                    "description": "<p>Du erhältst einen Vorteil auf Würfe, um feindliche Kreaturen einzuschüchtern.</p>",
+                    "system": {
+                        "changes": {
+                            "0": {
+                                "value": "Furchterregendes Antlitz: Würfe, um feindliche Kreaturen einzuschüchtern"
+                            }
+                        }
+                    }
+                }
+            }
+        },
+        "2xlqKOkDxWHbuj4t": {
+            "name": "Effizient",
+            "description": "<p>Wenn du eine kurze Rast einlegst, darfst du einen Zug für eine lange Rast statt eines Zugs für eine kurze Rast wählen.</p>",
+            "effects": {
+                "EEryWN2nE33ppGHi": {
+                    "name": "Effizient",
+                    "description": "<p>Wenn du eine kurze Rast einlegst, darfst du einen Zug für eine lange Rast statt eines Zugs für eine kurze Rast wählen.</p>"
+                }
+            }
+        },
+        "sRaE3CgkgjBF1UpV": {
+            "name": "Elementar-Atem",
+            "description": "<p>Wähle ein Element für deinen Atem aus (z. B. Elektrizität, Feuer, Eis). Du kannst diesen Atem gegen ein oder mehrere Ziele innerhalb sehr kurzer Distanz anwenden. Der Atem zählt als Instinkt-Waffe und bewirkt <strong>W8</strong> magischen Schaden, abhängig von deiner Übung.</p>",
+            "actions": {
+                "a6WROv0OKx0lbYVa": {
+                    "name": "Angriff",
+                    "areas": {
+                        "0": {
+                            "name": "Elementar-Atem"
+                        }
+                    }
+                }
+            }
+        },
+        "tXWEMdLXafUSZTbK": {
+            "name": "Durchhaltevermögen",
+            "description": "<p>Bei der Charaktererschaffung erhältst du ein zusätzliches TP-Feld.</p>",
+            "effects": {
+                "db8W2Q0Qty84XV0x": {
+                    "name": "Durchhaltevermögen",
+                    "description": "<p>Bei der Charaktererschaffung erhältst du ein zusätzliches TP-Feld.</p>"
+                }
+            }
+        },
+        "H18ab3im0cn6gYdC": {
+            "name": "Auge des Sturms",
+            "description": "<p><strong>Setze 2 Hoffnung ein</strong>, um dir oder einem verbündeten Charakter in unmittelbarer Distanz einen Bonus von +1 auf Ausweichen zu gewähren, bis du Schweren Schaden erleidest oder diese Fähigkeit erneut einsetzt.</p>",
+            "actions": {
+                "q5tGBckJzCGyIbmu": {
+                    "name": "Hoffnung einsetzen"
+                }
+            },
+            "effects": {
+                "2XEJf5yXdvk1r81V": {
+                    "name": "Auge des Sturms",
+                    "description": "<p>Bonus von +1 auf Ausweichen.</p>"
+                }
+            }
+        },
+        "IlWvn5kCqCBMuUJn": {
+            "name": "Furchtlos",
+            "description": "<p>Wenn du mit Furcht würfelst, darfst du <strong>2 Stress markieren</strong>, um das Ergebnis in einen Wurf mit Hoffnung umzuwandeln.</p>",
+            "actions": {
+                "G1H7k5RdvS1EJgFu": {
+                    "name": "Stress markieren"
+                }
+            }
+        },
+        "lNgbbYnCKgrdvA85": {
+            "name": "Katzenhafter Instinkt",
+            "description": "<p>Wenn du auf Agilität würfelst, darfst du <strong>2 Hoffnung einsetzen</strong>, um deinen Hoffnungswürfel erneut zu würfeln.</p>",
+            "actions": {
+                "ALsGHOy0q5THGxz5": {
+                    "name": "Hoffnung einsetzen"
+                }
+            }
+        },
+        "zmTuxjHiNDsW4VYa": {
+            "name": "Feuerfest",
+            "description": "<p>Du bist immun gegen Schaden durch magische oder nichtmagische Flammen.</p>"
+        },
+        "puDdIetm05O8andm": {
+            "name": "Flackerschritt",
+            "description": "<p>Einmal pro Szene darfst du dich an einen anderen Punkt innerhalb weiter Distanz teleportieren, den du sehen kannst.</p>",
+            "actions": {
+                "Mm3kdZ1AOYnDY0E9": {
+                    "name": "Teleportieren"
+                }
+            }
+        },
+        "9tmeXm623hl4Qnws": {
+            "name": "Fungril-Netzwerk",
+            "description": "<p>Führe einen <strong>Wurf auf Instinkt (12)</strong> durch. Bei einem Erfolg nutzt du dein Myzel, um mit anderen Charakteren mit Fungril-Abstammung über beliebig weite Distanz hinweg zu kommunizieren.</p>",
+            "actions": {
+                "ZYfigAyUdDUteczO": {
+                    "name": "Kommunizieren"
+                }
+            }
+        },
+        "hgFrDlmnPjhRUxOg": {
+            "name": "Sturmgewalt",
+            "description": "<p><strong>Markiere 1 Stress</strong>, um einen Windstoß zu beschwören, der dich oder einen verbündeten Charakter in sehr kurzer Distanz bis in sehr weite Distanz trägt. Zusätzlich kannst du immer die Geschwindigkeit kontrollieren, mit der du fällst.</p>",
+            "actions": {
+                "3WRpmFBVS5HvCcOG": {
+                    "name": "Stress markieren"
+                }
+            }
+        },
+        "k9hwCXpESBx326PC": {
+            "name": "Geweihte Aura",
+            "description": "<p>Einmal pro langer Rast, wenn ein verbündeter Charakter innerhalb kurzer Distanz mit Furcht würfelt, darfst du das Ergebnis in einen Wurf mit Hoffnung umwandeln.</p>",
+            "actions": {
+                "NBKcarcNqeWCqCHG": {
+                    "name": "Furcht zu Hoffnung"
+                }
+            }
+        },
+        "HMXNJZ7ynzajR2KT": {
+            "name": "Hohe Belastbarkeit",
+            "description": "<p>Bei der Charaktererschaffung erhältst du ein zusätzliches Stress-Feld.</p>",
+            "effects": {
+                "Xl3TsKUJcl6vi1ly": {
+                    "name": "Hohe Belastbarkeit",
+                    "description": "<p>Bei der Charaktererschaffung erhältst du ein zusätzliches Stress-Feld.</p>"
+                }
+            }
+        },
+        "FaHu2yAthY6ZvM2d": {
+            "name": "Entzünden",
+            "description": "<p><strong>Markiere 1 Stress</strong>, um deine Primärwaffe bis zum Ende der Szene in Flammen zu hüllen. Solange die Waffe brennt, strahlt sie helles Licht aus und du erhältst einen Bonus von <strong>1W6</strong> auf Schadenswürfe mit dieser Waffe.</p>",
+            "actions": {
+                "uMtBNRpIZ67EyWxD": {
+                    "name": "Stress markieren"
+                }
+            },
+            "effects": {
+                "YWiD5AGYLBKvajs2": {
+                    "name": "Entzünden",
+                    "description": "<p>Solange die Waffe brennt, strahlt sie helles Licht aus und du erhältst einen Bonus von <strong>1W6</strong> auf Schadenswürfe mit dieser Waffe.</p>"
+                }
+            }
+        },
+        "CvUVZRfxgxhmRQ9I": {
+            "name": "Unverrückbar",
+            "description": "<p>Solange du den Boden berührst, kannst du nicht gegen deinen Willen hochgehoben oder bewegt werden.</p>"
+        },
+        "0RN0baBxh95GT1cm": {
+            "name": "Zähigkeit",
+            "description": "<p><strong>Setze 3 Hoffnung ein</strong>, um physischen Schaden gegen dich zu halbieren.</p>",
+            "actions": {
+                "pFPbjyexOPx5gog6": {
+                    "name": "Hoffnung einsetzen"
+                }
+            }
+        },
+        "e2Cu6exxtvfQzc1e": {
+            "name": "Innerer Kompass",
+            "description": "<p>Wenn du eine 1 auf dem Hoffnungswürfel erzielst, darfst du ihn erneut würfeln.</p>"
+        },
+        "gpW19TfJk0WWFh1S": {
+            "name": "Tritt",
+            "description": "<p>Wenn du bei einem Angriff gegen ein Ziel in unmittelbarer Distanz einen Erfolg erzielst, darfst du <strong>1 Stress markieren</strong>, um dich mit einem Tritt von diesem abzustoßen. Der Tritt verursacht zusätzlich <strong>2W6</strong> Schaden und stößt entweder dich selbst oder das Ziel in sehr kurze Distanz zurück.</p>",
+            "actions": {
+                "bXbQ57CB1Hfj5XrS": {
+                    "name": "Schaden verursachen"
+                }
+            }
+        },
+        "HCyMnY3yW1PBTZvc": {
+            "name": "Lebensquell",
+            "description": "<p>Einmal pro Rast, wenn du Zugang zu einer kleinen Menge Wasser hast, darfst du <strong>1 Stress markieren</strong>, um 1 TP bei dir oder einem verbündeten Charakter innerhalb sehr kurzer Distanz zu löschen.</p>",
+            "actions": {
+                "xIWHvlsLjznMLrGX": {
+                    "name": "Stress markieren"
+                }
+            }
+        },
+        "oWbdlh51ajn1Q5kL": {
+            "name": "Lange Zunge",
+            "description": "<p>Du kannst deine lange Zunge nutzen, um dich an Objekten in kurzer Distanz festzuhalten. Du darfst <strong>1 Stress markieren</strong>, um deine Zunge als Waffe zu verwenden (Geschick, kurze Distanz), die <strong>W12</strong> physischen Schaden verursacht, abhängig von deiner Übung.</p>",
+            "actions": {
+                "MhAWv7tuvkfOf7wQ": {
+                    "name": "Stress markieren"
+                }
+            }
+        },
+        "U6iFjZgLYawlOlQZ": {
+            "name": "Zweite Chance",
+            "description": "<p>Einmal pro Spielsitzung darfst du <strong>3 Hoffnung einsetzen</strong>, um die Dualwürfel erneut zu werfen, nachdem du oder ein gewillter verbündeter Charakter innerhalb kurzer Distanz einen Aktionswurf durchgeführt habt.</p>",
+            "actions": {
+                "l1wUmqMzG8YF9sqb": {
+                    "name": "Hoffnung einsetzen"
+                }
+            }
+        },
+        "8O6SQQMxKWr430QA": {
+            "name": "Glücksbringer",
+            "description": "<p>Am Anfang jeder Spielsitzung erhält jedes Mitglied deiner Gruppe 1 Hoffnung.</p>",
+            "actions": {
+                "8sK3t73bFkpb999C": {
+                    "name": "Hoffnung erhalten"
+                }
+            }
+        },
+        "soQvPL0MrTLLcc31": {
+            "name": "Klettertalent",
+            "description": "<p>Du erhältst einen Vorteil bei Würfen auf Agilität, um zu balancieren oder zu klettern.</p>",
+            "effects": {
+                "HQeQH9gUfrjlWWcg": {
+                    "name": "Klettertalent",
+                    "description": "<p>Du erhältst einen Vorteil bei Würfen auf Agilität, um zu balancieren oder zu klettern.</p>",
+                    "system": {
+                        "changes": {
+                            "0": {
+                                "value": "Würfe auf Agilität, um zu balancieren oder zu klettern"
+                            }
+                        }
+                    }
+                }
+            }
+        },
+        "3lNqft3LmOlEIEkw": {
+            "name": "Wendig",
+            "description": "<p>Bei der Charaktererschaffung erhältst du einen permanenten Bonus von +1 auf Ausweichen.</p>",
+            "effects": {
+                "zaxVYqKzUYDJ3SDq": {
+                    "name": "Wendig",
+                    "description": "<p>Bei der Charaktererschaffung erhältst du einen permanenten Bonus von +1 auf Ausweichen.</p>"
+                }
+            }
+        },
+        "tsX9rZ2JRkzgF8DR": {
+            "name": "Flinke Finger",
+            "description": "<p>Wenn du auf Geschick würfelst, darfst du <strong>2 Hoffnung einsetzen</strong>, um deinen Hoffnungswürfel erneut zu würfeln.</p>",
+            "actions": {
+                "eIaosYhBPLBmFMSr": {
+                    "name": "Hoffnung einsetzen"
+                }
+            }
+        },
+        "g6I4tRUQNgL4vZ6H": {
+            "name": "Funktionales Design",
+            "description": "<p>Lege fest, wer dich zu welchem Zweck gebaut hat. Bei der Charaktererschaffung darfst du eine deiner Erfahrungen wählen, die diesem Zweck am meisten entspricht – du erhältst einen permanenten Bonus von +1 auf diese Erfahrung.</p><section id=\"secret-buVzWddXKTJlXDpq\" class=\"secret\"><p>Hinweis: Der permanente Bonus wird nicht automatisch angewendet. Erhöhe die Erfahrung manuell im entsprechenden Eingabefeld.</p></section>"
+        },
+        "0NSPSuB8KSEYTJIP": {
+            "name": "Geistesgegenwart",
+            "description": "<p>Du darfst <strong>1 Stress markieren</strong>, um einen Vorteil auf einen Reaktionswurf zu erhalten.</p>",
+            "actions": {
+                "6Av1Y8JXWDkteLhc": {
+                    "name": "Stress markieren"
+                }
+            }
+        },
+        "WRs2jvwM0STmkWIW": {
+            "name": "Reichweite",
+            "description": "<p>Du kannst sämtliche Waffen, Fähigkeiten, Zauber und andere Merkmale, die in unmittelbarer Distanz wirken, auch innerhalb sehr kurzer Distanz anwenden.</p>"
+        },
+        "UFR67BUOhNGLFyg9": {
+            "name": "Einigeln",
+            "description": "<p>Du darfst <strong>1 Stress markieren</strong>, um dich in deinen Panzer zurückzuziehen. Während du in deinem Panzer bist, bist du resistent gegen physischen Schaden, erhältst einen Nachteil auf Aktionswürfe und kannst dich nicht bewegen.<br><br>(Wenn du den Stress markiert hast, stelle den Effekt „Einigeln“ im Reiter „Effekte“ manuell auf „Aktiv“ und gib bei allen Aktionswürfen einen Nachteil an. Stelle den Effekt „Einigeln“ dort manuell auf „Inaktiv“, wenn du dich nicht mehr in deinem Panzer befindest.)</p>",
+            "actions": {
+                "HfiAg14hrYt7Yvnj": {
+                    "name": "Stress markieren"
+                }
+            },
+            "effects": {
+                "3V4FPoyjJUnFP9WS": {
+                    "name": "Einigeln",
+                    "description": "<p>Während du in deinem Panzer bist, bist du resistent gegen physischen Schaden, erhältst einen Nachteil auf Aktionswürfe und kannst dich nicht bewegen.</p>",
+                    "system": {
+                        "changes": {
+                            "1": {
+                                "value": "Aktionswürfe"
+                            }
+                        }
+                    }
+                }
+            }
+        },
+        "Zj69cAeb3NjIa8Hn": {
+            "name": "Ausfahrbare Krallen",
+            "description": "<p>Führe einen <strong>Wurf auf Agilität</strong> aus, um ein Ziel in deiner unmittelbaren Distanz zu kratzen. Bei einem Erfolg wird das Ziel vorübergehend Verwundbar.</p>",
+            "actions": {
+                "LcFhDb3sJk8sraAc": {
+                    "name": "Kratzen"
+                }
+            },
+            "effects": {
+                "pO76svFkmWmZ6LjC": {
+                    "name": "Ausfahrbare Krallen"
+                }
+            }
+        },
+        "u8ZhV962rNmUlzkp": {
+            "name": "Schuppen",
+            "description": "<p>Deine Schuppen bieten dir natürlichen Schutz. Wenn du Schweren Schaden erleiden würdest, darfst du <strong>1 Stress markieren</strong>, um 1 TP weniger zu markieren.</p>",
+            "effects": {
+                "b6Pkwwk7pgBeeUTe": {
+                    "name": "Schuppen",
+                    "description": "<p>Wenn du Schweren Schaden erleiden würdest, darfst du 1 Stress markieren, um 1 TP weniger zu markieren.</p>"
+                }
+            }
+        },
+        "A6a87OWA3tx16g9V": {
+            "name": "Panzer",
+            "description": "<p>Du erhältst einen Bonus in Höhe deiner Übung auf deine Schadensschwellen.</p>",
+            "effects": {
+                "41uiZKXzSSomf9YD": {
+                    "name": "Panzer",
+                    "description": "<p>Du erhältst einen Bonus in Höhe deiner Übung auf deine Schadensschwellen.</p>"
+                }
+            }
+        },
+        "THm8khYAtu2vQrdd": {
+            "name": "Steinhaut",
+            "description": "<p>Bei der Charaktererschaffung erhältst du einen permanenten Bonus von +1 auf deinen Rüstungswert und deine Schadensschwellen.</p>",
+            "effects": {
+                "XVc542D7mVNeoRCb": {
+                    "name": "Steinhaut",
+                    "description": "<p>Bei der Charaktererschaffung erhältst du einen permanenten Bonus von +1 auf deinen Rüstungswert und deine Schadensschwellen.</p>"
+                }
+            }
+        },
+        "60o3cKUZzxO9EDQF": {
+            "name": "Robust",
+            "description": "<p>Wenn du nur noch 1 TP übrig hast, erhalten Angriffe gegen dich einen Nachteil.</p>"
+        },
+        "YsJticxv8OFndd4D": {
+            "name": "Trittsicher",
+            "description": "<p>Du erhältst niemals einen Nachteil auf Agilitätswürfe.</p>"
+        },
+        "S0Ww7pYOSREt8qKg": {
+            "name": "Dicke Haut",
+            "description": "<p>Wenn du Leichten Schaden erleidest, darfst du <strong>2 Stress markieren</strong>, statt 1 TP zu markieren.</p>",
+            "effects": {
+                "4Lc40mNnRInTKMC5": {
+                    "name": "Dicke Haut",
+                    "description": "<p>Wenn du Leichten Schaden erleidest, darfst du 2 Stress statt 1 TP markieren.</p>"
+                }
+            }
+        },
+        "YhxD1ujZpftPu19w": {
+            "name": "Hauer",
+            "description": "<p>Wenn du einen Erfolg bei einem Angriff auf ein Ziel in unmittelbarer Distanz erzielst, darfst du <strong>1 Hoffnung einsetzen</strong>, um das Ziel mit deinen Hauern anzugreifen und ihm so zusätzlich <strong>1W6</strong> Schaden zuzufügen.</p>",
+            "actions": {
+                "ytSFDCONRi5L4THz": {
+                    "name": "Hoffnung einsetzen"
+                }
+            },
+            "effects": {
+                "klEyAxQa5YHXVnrl": {
+                    "name": "Hauer",
+                    "description": "<p>Du greifst das Ziel mit deinen Hauern an und fügst ihm bei diesem Angriff zusätzlich 1W6 Schaden zu.</p>"
+                }
+            }
+        },
+        "G5pE8FW94V1W9jJx": {
+            "name": "Unerschütterlich",
+            "description": "<p>Wenn du 1 Stress markieren würdest, darfst du <strong>1W6</strong> würfeln. Würfelst du eine 6, musst du keinen Stress markieren.</p>",
+            "actions": {
+                "x8xbjyCrJ0okOpIU": {
+                    "name": "Benutzen"
+                }
+            }
+        },
+        "WquAjoOcso8lwySW": {
+            "name": "Flügel",
+            "description": "<p>Du kannst fliegen. Während du fliegst und zum Ziel eines Angriffs wirst, darfst du <strong>1 Stress markieren</strong>, um bei diesem Angriff einen Bonus von +2 auf Ausweichen zu erhalten.</p>",
+            "actions": {
+                "dpKxkDSjXsP8kHMI": {
+                    "name": "Stress markieren"
+                }
+            },
+            "effects": {
+                "zD3xVdwkEQi2ivOn": {
+                    "name": "Flügel",
+                    "description": "<p>Du erhältst bei diesem gegnerischen Angriff einen Bonus von +2 auf Ausweichen.</p>"
+                }
+            }
+        }
+    }
 }

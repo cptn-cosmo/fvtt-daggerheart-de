@@ -1,0 +1,158 @@
+{
+    "label": "Verwandlungen",
+    "folders": {
+        "Transformation Features": "Verwandlungsmerkmale"
+    },
+    "mapping": {
+        "name": "name",
+        "description": "system.description",
+        "gmNotes": "system.gmNotes",
+        "examples": "system.examples",
+        "questions": "system.questions",
+        "attack": "system.attack.name",
+        "backgroundQuestions": {
+            "path": "system.backgroundQuestions",
+            "converter": "daggerheartDe"
+        },
+        "connections": {
+            "path": "system.connections",
+            "converter": "daggerheartDe"
+        },
+        "advantageOn": {
+            "path": "system.advantageOn",
+            "converter": "daggerheartDe"
+        },
+        "actions": {
+            "path": "system.actions",
+            "converter": "daggerheartDe"
+        },
+        "effects": {
+            "path": "effects",
+            "converter": "daggerheartDe"
+        }
+    },
+    "entries": {
+        "P1sdtkECFSdLz02W": {
+            "name": "Gestalt wechseln",
+            "description": "<p>Während einer Rast darfst du einen Auszeit-Zug nutzen, um deine aktuelle Abstammung gegen eine andere zu tauschen. Beschreibe dabei, wie sich dein Aussehen verändert.</p>"
+        },
+        "ma7W7ZS1Ro02b7cZ": {
+            "name": "Leichnam",
+            "description": "<p>Während einer Rast darfst du TP nur löschen, wenn du Zugang zu den Überresten einer kürzlich verstorbenen Kreatur hast. Beschreibe, wie du dieses Material verwendest, um deinen Leichnam instand zu halten.</p>"
+        },
+        "ha5HN1sk0JpCG6us": {
+            "name": "Flüchtig",
+            "description": "<p>Dein Körper schwankt zwischen körperlicher und körperloser Gestalt. Du bist resistent gegen physischen Schaden, erleidest doppelten magischen Schaden und darfst <strong>2 Stress markieren</strong>, um dich für einen kurzen Moment durch ein festes Objekt hindurchzubewegen.</p>",
+            "actions": {
+                "pBliCoFhJ1tpOfFN": {
+                    "name": "Stress markieren",
+                    "description": "<p><strong>Markiere 2 Stress</strong>, um dich für einen kurzen Moment durch ein festes Objekt hindurchzubewegen.</p>"
+                }
+            },
+            "effects": {
+                "4G5m6sQQ3npqoK77": {
+                    "name": "Flüchtig",
+                    "description": "<p>Dein Körper schwankt zwischen körperlicher und körperloser Gestalt. Du bist resistent gegen physischen Schaden und erleidest doppelten magischen Schaden.</p>"
+                }
+            }
+        },
+        "ohtlJOWsGtPumnt3": {
+            "name": "Reißzähne",
+            "description": "<p>Führe einen Angriff mit einem Attribut deiner Wahl aus, um ein Ziel in unmittelbarer Distanz zu beißen. Bei einem Erfolg verursachst du <strong>W6</strong> physischen Schaden, abhängig von deiner Übung.</p>"
+        },
+        "zVXqx9HWIIhwky6I": {
+            "name": "Trinken",
+            "description": "<p>Bei einem erfolgreichen Angriff mit „Reißzähne“ gegen eine Kreatur, die bluten kann, darfst du <strong>1 Stress markieren</strong>, um zu trinken. Lege so viele Marker auf diese Karte, wie das Ziel TP markiert. Du darfst höchstens 6 Marker gleichzeitig ansammeln. Bevor du einen Aktionswurf durchführst, darfst du 1 Marker einsetzen, um einen <strong>W20</strong> als deinen Furchtwürfel zu verwenden. Wenn du eine lange Rast einlegst, entferne 1 Marker. Solange keine Marker auf dieser Karte liegen, erhältst du einen Nachteil auf Aktions- und Reaktionswürfe.</p>",
+            "actions": {
+                "aIjaPMtGneklpOgS": {
+                    "name": "Stress markieren",
+                    "description": "<p>Bei einem erfolgreichen Angriff mit „Reißzähne“ gegen eine Kreatur, die bluten kann, darfst du <strong>1 Stress markieren</strong>, um zu trinken. Lege so viele Marker auf diese Karte, wie das Ziel TP markiert.</p>"
+                }
+            }
+        },
+        "mVRmsFUyoULPH3Ku": {
+            "name": "Begabt",
+            "description": "<p>Du erhältst einen Bonus von +1 auf Aktions-, Reaktions- und Schadenswürfe.</p>",
+            "effects": {
+                "W38biQnO2uyIhRny": {
+                    "name": "Begabt",
+                    "description": "<p>Du erhältst einen Bonus von +1 auf Aktions-, Reaktions- und Schadenswürfe.</p>"
+                }
+            }
+        },
+        "po9tIudU8LBRb3um": {
+            "name": "Heulende Raserei",
+            "description": "<p>Wenn du in Wolfsgestalt deinen letzten Stress markierst, verfällst du in Raserei. Wirf eine Anzahl von <strong>W20</strong> in Höhe deines Rangs und füge allen Kreaturen innerhalb sehr kurzer Distanz physischen Schaden in Höhe des Ergebnisses zu. Danach verlässt du die Wolfsgestalt.</p>",
+            "actions": {
+                "aDvVychT2u6QD8xw": {
+                    "areas": {
+                        "0": {
+                            "name": "Heulende Raserei"
+                        }
+                    }
+                }
+            }
+        },
+        "qXA130mgMnvPZfNF": {
+            "name": "Nur oberflächlich",
+            "description": "<p>Du erhältst nur eine der Fähigkeiten deiner gewählten Abstammung. Welche das ist, legst du fest, wenn du die Abstammung wählst. Du darfst einen Auszeit-Zug nutzen, um eine andere Fähigkeit dieser Abstammung zu wählen.</p>"
+        },
+        "Kz85MBLkNbcZB3Us": {
+            "name": "Unerledigte Angelegenheiten",
+            "description": "<p>Lege gemeinsam mit der SL fest, welche Aufgabe oder welches Verlangen dich an das Reich der Sterblichen bindet. Wenn du es erfüllst, durchschreitest du den Schleier des Todes.</p>"
+        },
+        "S03wpIyK6S6qENlu": {
+            "name": "Last der Göttlichkeit",
+            "description": "<p>Wenn du bei einem Wurf einen Misserfolg erzielst, musst du 1 Stress markieren, sonst erhält die SL 1 Furcht.</p>"
+        },
+        "m0lRcWjXdqGW4StE": {
+            "name": "Wolfsgestalt",
+            "description": "<p>Wenn du 1 oder mehr TP markierst, darfst du <strong>1 Stress markieren</strong>, um deine Wolfsgestalt anzunehmen. In dieser Gestalt erhältst du einen Bonus von <strong>1W10</strong> auf Angriffs- und Schadenswürfe. Wenn du in Wolfsgestalt mit Hoffnung würfelst, musst du 1 Stress markieren. Deine Wolfsgestalt hält an, bis du in deine „Heulende Raserei“ verfällst oder eine Rast einlegst.</p>",
+            "actions": {
+                "zWtTSU2L4I0nFmKb": {
+                    "name": "Stress markieren"
+                }
+            },
+            "effects": {
+                "G58SsLg2kER9qcNv": {
+                    "name": "Wolfsgestalt",
+                    "description": "<p>In dieser Gestalt erhältst du einen Bonus von <strong>1W10</strong> auf Angriffs- und Schadenswürfe. Wenn du in Wolfsgestalt mit Hoffnung würfelst, musst du außerdem 1 Stress markieren. Deine Wolfsgestalt hält an, bis du in deine „Heulende Raserei“ verfällst oder eine Rast einlegst.</p>"
+                }
+            }
+        },
+        "vbNJ7JMrVXThS6rf": {
+            "name": "Nicht totzukriegen",
+            "description": "<p>Wenn du den Todeszug „Alles auf eine Karte“ wählst und scheiterst, darfst du <strong>dauerhaft 1 TP markieren</strong>, um stattdessen einen Erfolg zu erzielen. Wenn du das tust, verwendest du weiterhin den Wert des Hoffnungswürfels, um TP und Stress zu löschen. Wenn du deinen letzten TP dauerhaft markierst, durchschreitest du den Schleier des Todes.</p>"
+        },
+        "F3zNFGDbtnnvl3QO": {
+            "name": "Halbgott*Halbgöttin",
+            "description": "<p>Halbgött*innen sind sterbliche Wesen, in deren Adern das Blut der Götter fließt.</p>",
+            "questions": "<ul><li><p>Deine Göttlichkeit hat sich auf einen Aspekt deines Aussehens ausgewirkt. Inwiefern siehst du anders aus als andere?</p></li><li><p>Wer hat dir den Rang einer halbgöttlichen Person verliehen und welche Prüfung hast du bestanden, um dir dieses Geschenk zu verdienen?</p></li><li><p>Als Kind wurdest du wegen deiner göttlichen Abstammung verspottet. Warum?</p></li><li><p>Warum wurde dir viele Jahre lang verheimlicht, dass du halbgöttlich bist? Wer hat dieses Geheimnis bewahrt?</p></li><li><p>Wegen des unsterblichen Blutes, das in deinen Adern fließt, musst du eine Verpflichtung erfüllen. Um welche Pflicht handelt es sich?</p></li><li><p>Auf welche Weise hat sich deine Göttlichkeit zum ersten Mal gezeigt? Warum hat dich das überrascht?</p></li></ul>"
+        },
+        "RPWodzW2U43Oy8V6": {
+            "name": "Geist",
+            "description": "<p>Geister sind die Seelen einst lebender Wesen, die an das Reich der Sterblichen gebunden sind.</p>",
+            "questions": "<ul><li><p>Wie bist du gestorben und welche Angst hat dein Tod in dir hinterlassen?</p></li><li><p>Was hat dich von jenseits des Schleiers des Todes zurückgebracht?</p></li><li><p>Zu Lebzeiten hast du jemanden innig geliebt. Warum musst du diese Person wiederfinden?</p></li><li><p>Was musst du vollbringen, nun da du ins Reich der Sterblichen zurückgekehrt bist? Wie willst du dein Ziel erreichen?</p></li><li><p>Wer hat dir in deinem ersten Leben Leid zugefügt? Wie willst du mit dieser Person umgehen, nun da du zurückgekehrt bist?</p></li><li><p>Um ins Reich der Sterblichen zurückzukehren, musstest du etwas opfern, das dir lieb und teuer war. Was hast du aufgegeben und wem hast du es überlassen?</p></li></ul>"
+        },
+        "xPhDxFEaLc4ybhzS": {
+            "name": "Wiedergänger*in",
+            "description": "<p>Wiedergänger*innen sind Leichname, die ins Leben zurückgeholt wurden.</p>",
+            "questions": "<ul><li><p>Wie bist du das erste Mal gestorben und wie hat dieser Tod deine Sicht auf das Leben beeinflusst?</p></li><li><p>Ein Erinnerungsfetzen aus deinem ersten Leben verfolgt dich. Was ist das für eine Erinnerung und warum hältst du sie für wichtig?</p></li><li><p>Du hattest einen Lebenstraum, von dem du nun glaubst, dass er unerreichbar ist. Was war dein Traum und warum denkst du, dass du ihn dir als Wiedergänger*in nicht mehr erfüllen kannst?</p></li><li><p>Wie wurdest du von den Toten zurückgeholt und wie hat dieser Vorgang deinen Körper verändert?</p></li><li><p>Jemand hat dich aus dem Tod zurückgeholt. Wer war es und wie stehst du zu dieser Person und dem, was sie dir angetan hat?</p></li><li><p>In der kurzen Zeit, in der du den Schleier des Todes durchschritten hattest, hast du etwas gesehen, das dich für immer verändert hat. Was war es?</p></li></ul>"
+        },
+        "MDGd5nTyjjL9NGb2": {
+            "name": "Gestaltwandler*in",
+            "description": "<p>Gestaltwandler*innen sind Wesen, die ihre körperliche Gestalt verändern können.</p>",
+            "questions": "<ul><li><p>Du glaubst, dass du eine „wahre Gestalt“ besitzt, hast sie aber noch nie gesehen. Wie sieht sie deiner Meinung nach aus und woher weißt du, dass es sie gibt?</p></li><li><p>Welchen Trick hast du entwickelt, um andere Gestaltwandler*innen zu erkennen?</p></li><li><p>Eine Person, die du innig geliebt hast, hat dich verlassen, als sie von deiner Fähigkeit erfuhr, die Gestalt zu wechseln. Wer war es und was ist geschehen?</p></li><li><p>Welche Gestalt hast du geschworen, niemals anzunehmen, und warum?</p></li><li><p>In welcher Abstammung lebst du häufiger als in anderen? Warum verbringst du so viel Zeit in dieser Gestalt?</p></li><li><p>Jemand aus deinem Bekanntenkreis erkennt dich sofort, egal in welcher Gestalt. Woran erkennt dich diese Person angeblich und was bedeutet dir diese Vertrautheit?</p></li></ul>"
+        },
+        "nhK5pIYJxVblMxCe": {
+            "name": "Vampir*in",
+            "description": "<p>Vampir*innen sind untote Wesen mit scharfen Reißzähnen, die sich vom Blut der Lebenden ernähren.</p>",
+            "questions": "<ul><li><p>Wen musstest du zurücklassen, als du zum*zur Vampir*in wurdest, und warum fiel es dir so schwer, diese Person loszulassen?</p></li><li><p>Du hast einmal eine unschuldige Person wegen ihres Blutes getötet. Welche ihrer Eigenschaften fällt dir bei anderen am meisten auf?</p></li><li><p>Wogegen bist du durch deinen Vampirismus besonders anfällig?</p></li><li><p>Wen konntest du durch deine vampirische Macht retten? Was ist geschehen und wie steht die Person jetzt zu dir?</p></li><li><p>Wie verändert dich dein Hunger nach Blut?</p></li><li><p>Der*die Vampir*in, der*die dich erschaffen hat, hat noch immer Macht über dich. Wie lautet der Name dieser Person und was sollst du für sie tun?</p></li></ul>"
+        },
+        "2BDDqyqUpDF3JxPN": {
+            "name": "Werwolf*Werwölfin",
+            "description": "<p>Werwölfe und Werwölfinnen sind Wesen, die sich in große, übernatürliche Wölfe verwandeln.</p>",
+            "questions": "<ul><li><p>Jemand macht Jagd auf dich. Wer ist es und warum will die Person deinen Tod?</p></li><li><p>Wovor hattest du Angst, bevor du zum Werwolf oder zur Werwölfin wurdest, und wie hat deine neue Macht diese Angst verändert?</p></li><li><p>Du hörst deine Wolfsgestalt in deinem Kopf, als wäre sie ein eigenes Wesen. Welche Lüge erzählt sie dir über dich selbst und warum beginnst du, ihr zu glauben?</p></li><li><p>Was hat dazu geführt, dass du während deiner Raserei eine geliebte Person getötet hast?</p></li><li><p>Wer hat dich mit dem Werwolfsfluch belegt?</p></li><li><p>Du wurdest einst inständig gebeten, dich einem Rudel anderer Werwölfe und Werwölfinnen anzuschließen. Wie hast du reagiert?</p></li></ul>"
+        }
+    }
+}

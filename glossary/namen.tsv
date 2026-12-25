@@ -1,0 +1,798 @@
+# Klassen
+Bard	Barde*in
+Druid	Druide*in
+Guardian	Wächter*in
+Ranger	Waldläufer*in
+Rogue	Schurke*in
+Seraph	Seraph
+Sorcerer	Zauberer*in
+Warrior	Krieger*in
+Wizard	Magier*in
+Assassin~	Assassine*in
+Brawler~	Faustkämpfer*in
+Warlock~	Hexenmeister*in
+Witch~	Hexe*r
+# Subklassen
+Troubadour	Minnesang
+Wordsmith	Wortkunst
+Warden of the Elements	Obhut der Elemente
+Warden of Renewal	Born der Erneuerung
+Stalwart	Bollwerk
+Vengeance	Rache
+Beastbound	Bestienbund
+Wayfinder	Pfadsuche
+Nightwalker	Schattenpfad
+Syndicate	Syndikat
+Divine Wielder	Göttlicher Zorn
+Winged Sentinel	Geflügelte Schildwache
+Elemental Origin	Elementarquell
+Primal Origin	Urquell
+Call Of The Brave	Ruf der Tapferkeit
+Call Of The Slayer	Ruf der Schlacht
+School Of Knowledge	Schule des Wissens
+School Of War	Schule des Krieges
+Executioners Guild~	Gilde der Henker*innen
+Poisoners Guild~	Gilde der Giftmischer*innen
+Juggernaut~	Naturgewalt
+Martial Artist~	Kampfkunst
+Pact of the Endless~	Pakt der Endlosen
+Pact of the Wrathful~	Pakt der Zornigen
+Hedge~	Heckenmagie
+Moon~	Mond
+# Klassen- und Subklassenfähigkeiten
+Make a Scene	Eine Szene machen
+Rally	Inspirieren
+Evolution	Evolution
+Beastform	Bestiengestalt
+Wildtouch	Naturberührung
+Frontline Tank	Vorderste Front
+Unstoppable	Unaufhaltsam
+Hold Them Off	Rundumschlag
+Ranger's Focus	Jagdfokus
+Rogue's Dodge	Flinkes Ausweichen
+Cloaked	Getarnt
+Sneak Attack	Schleichangriff
+Life Support	Lebenserhaltung
+Prayer Dice	Gebetswürfel
+Volatile Magic	Launenhafte Magie
+Arcane Sense	Arkanes Gespür
+Minor Illusion	Einfache Illusion
+Channel Raw Power	Pure Macht kanalisieren
+No Mercy	Keine Gnade
+Attack Of Opportunity	Gelegenheitsangriff
+Combat Training	Kampfausbildung
+Not This Time	Diesmal nicht
+Prestidigitation	Taschenspielerei
+Strange Patterns	Seltsame Muster
+Gifted Performer	Bühnentalent
+Maestro	Maestro
+Virtuoso	Virtuos
+Rousing Speech	Mitreißende Rede
+Heart of a Poet	Kraft der Poesie
+Eloquent	Eloquent
+Epic Poetry	Epische Poesie
+Elemental Incarnation	Elementar-Inkarnation
+Elemental Aura	Elementar-Aura
+Elemental Dominion	Elementar-Herrschaft
+Clarity of Nature	Friede der Natur
+Regeneration	Regeneration
+Regenerative Reach	Aura der Regeneration
+Warden's Protection	Schutzmantel
+Defender	Defensive
+Unwavering	Unnachgiebig
+Iron Will	Eiserner Wille
+Unrelenting	Unerbittlich
+Partner-in-Arms	Kampfgefährten
+Undaunted	Unerschrocken
+Loyal Protector	Schutzengel
+At Ease	Ruhiges Gemüt
+Revenge	Vergeltung
+Act of Reprisal	Vergeltungsschlag
+Nemesis	Nemesis
+Companion	Seelentier
+Expert Training	Sonderausbildung
+Battle-Bonded	Im Kampf verbunden
+Advanced Training	Fortgeschrittenes Training
+Loyal Friend	Loyal bis zum Schluss
+Ruthless Predator	Erbarmungslose Jagd
+Path Forward	Den Weg weisen
+Elusive Predator	Geschmeidige Jagd
+Apex Predator	Vollkommene Jagd
+Shadow Stepper	Schattenschritt
+Dark Cloud	Dunkle Wolke
+Adrenaline	Adrenalin
+Fleeting Shadow	Flüchtiger Schatten
+Vanishing Act	Entschwinden
+Well-Connected	Gut vernetzt
+Contacts Everywhere	Überall Kontakte
+Reliable Backup	Verlässliche Verstärkung
+Spirit Weapon	Seelenwaffe
+Sparing Touch	Schonende Berührung
+Devout	Gottesfürchtig
+Sacred Resonance	Heilige Resonanz
+Wings of Light	Flügel des Lichts
+Ethereal Visage	Himmlisches Antlitz
+Ascendant	Aszendenz
+Power of the Gods	Göttliche Macht
+Elementalist	Elementalismus
+Natural Evasion	Natürliches Ausweichen
+Transcendence	Transzendenz
+Manipulate Magic	Magie manipulieren
+Enchanted Aid	Magische Unterstützung
+Arcane Charge	Arkane Aufladung
+Courage	Courage
+Battle Ritual	Kampfritual
+Rise to the Challenge	Der Herausforderung stellen
+Comaraderie	Kameradschaft
+Slayer	Berserker
+Weapon Specialist	Waffenkoryphäe
+Martial Preparation	Kampfvorbereitung
+Prepared	Vorbereitet
+Adept	Geübt
+Accomplished	Versiert
+Perfect Recall	Perfekter Rückruf
+Brilliant	Brillant
+Honed Expertise	Ausgefeilte Expertise
+Battlemage	Kampfmagie
+Face Your Fear	Der Furcht entgegen
+Conjure Shield	Schild beschwören
+Fueled by Fear	Von Furcht getrieben
+Thrive in Chaos	Im Chaos aufblühen
+Have No Fear	Furchtlos
+Deadly Determination~	Tödliche Entschlossenheit
+Marked for Death~	Dem Tod geweiht
+Get In & Get Out~	Rein und wieder raus
+Square Up~	In Kampfstellung
+I Am the Weapon~	Ich bin die Waffe
+Combo Strike~	Kombo-Schlag
+Patron's Boon~	Segen des Patrons
+Patron's Pact~	Pakt mit dem Patron
+Favor~	Gunst
+Witch's Charm~	Hexenzauber
+Hex~	Verhexen
+Commune~	Zwiesprache
+First Strike~	Erstschlag
+Ambush~	Aus dem Hinterhalt
+Death Strike~	Todesstoß
+Scorpion's Poise~	Haltung des Skorpions
+True Strike~	Zielsicherer Stoß
+Backstab~	Meucheln
+Herbal Remedies~	Kräuterheilkunde
+Enchanted Talisman~	Verzauberter Talisman
+Walk Between Worlds~	Zwischen den Welten wandeln
+Vexing Malison~	Quälender Fluch
+Circle of Power~	Kreis der Macht
+Rugged~	Zäher Brocken
+Overwhelm~	Überwältigen
+Surrounded~	Umzingelt
+Eye for an Eye~	Auge um Auge
+Pummeljoy~	Prügelfreude
+Not Done Yet~	Noch nicht am Ende
+Stance Fighter~	Haltungskampf
+Keen Defenses~	Geschärfte Abwehr
+Focus Cannon~	Konzentrationsstoß
+Limit Breaker~	Grenzen sprengen
+Flow State~	Im Fluss
+Night's Glamour~	Trugbild der Nacht
+Moonbeam~	Mondstrahl
+Ire of Pale Light~	Zorn des fahlen Lichts
+Lunar Phases~	Mondphasen
+Patron's Mantle~	Mantel des Patrons
+Deathless Embrace~	Umarmung der Unsterblichkeit
+Harrowing Invocation~	Schaurige Anrufung
+Damage Sink~	Schadensschlucker
+Dark Aegis~	Dunkle Ägide
+Draining Bane~	Zehrender Fluch
+Patron's Fury~	Zorn des Patrons
+Deadly Vengeance~	Tödliche Rache
+Menacing Reach~	Bedrohliche Reichweite
+Diminish My Foes~	Schwächt meine Feinde
+Fearsome Attack~	Furchterregender Angriff
+Otherworldly Ire~	Jenseitiger Zorn
+Toxic Concoctions~	Toxische Gebräue
+Poison Compendium~	Giftkompendium
+Twin Fang~	Zwillingszahn
+Venomancer~	Giftmagie
+Adder's Blessing~	Segen der Natter
+# Abstammungen
+Clank	Klonk
+Drakona	Drakona
+Dwarf	Zwerg*in
+Elf	Elf*e
+Faerie	Fee
+Faun	Faun
+Firbolg	Firbolg
+Fungril	Fungril
+Galapa	Galapa
+Giant	Riese*in
+Goblin	Goblin
+Halfling	Halbling
+Human	Mensch
+Infernis	Infernis
+Katari	Katari
+Orc	Ork*in
+Ribbet	Quak
+Simiah	Simiah
+Aetheris~	Aetheris
+Earthkin~	Erdvolk
+Emberkin~	Glutvolk
+Skykin~	Himmelsvolk
+Tidekin~	Gezeitenvolk
+Gnome~	Gnom*in
+Purposeful Design	Funktionales Design
+Efficient	Effizient
+Scales	Schuppen
+Elemental Breath	Elementar-Atem
+Thick Skin	Dicke Haut
+Increased Fortitude	Zähigkeit
+Quick Reactions	Geistesgegenwart
+Celestial Trance	Himmlische Trance
+Luckbender	Zweite Chance
+Wings	Flügel
+Caprine Leap	Ziegensprung
+Kick	Tritt
+Charge	Ansturm
+Unshakeable	Unerschütterlich
+Fungril Network	Fungril-Netzwerk
+Death Connection	Totenverbindung
+Shell	Panzer
+Retract	Einigeln
+Endurance	Durchhaltevermögen
+Reach	Reichweite
+Surefooted	Trittsicher
+Danger Sense	Gefahrensinn
+Luckbringer	Glücksbringer
+Internal Compass	Innerer Kompass
+High Stamina	Hohe Belastbarkeit
+Adaptability	Anpassungsfähig
+Fearless	Furchtlos
+Dread Visage	Furchterregendes Antlitz
+Feline Instincts	Katzenhafter Instinkt
+Retracting Claws	Ausfahrbare Krallen
+Sturdy	Robust
+Tusks	Hauer
+Amphibious	Amphibisch
+Long Tongue	Lange Zunge
+Natural Climber	Klettertalent
+Nimble	Wendig
+Hallowed Aura~	Geweihte Aura
+Celestial Wings~	Himmlische Schwingen
+Stoneskin~	Steinhaut
+Immovable~	Unverrückbar
+Fireproof~	Feuerfest
+Ignition~	Entzünden
+Nimble Fingers~	Flinke Finger
+Flicker Step~	Flackerschritt
+Gale Force~	Sturmgewalt
+Eye of the Storm~	Auge des Sturms
+Lifespring~	Lebensquell
+# Gemeinschaften
+Highborne	Von den Noblen
+Loreborne	Von den Weisen
+Orderborne	Von der Ordnung
+Ridgeborne	Aus den Bergen
+Seaborne	Von den Wassern
+Slyborne	Aus den Schatten
+Underborne	Aus den Höhlen
+Wanderborne	Von den Wegen
+Wildborne	Aus der Wildnis
+Duneborne~	Aus den Dünen
+Freeborne~	Von den Freien
+Frostborne~	Aus dem Frost
+Hearthborne~	Vom Herdfeuer
+Reborne~	Von den Wiedergeborenen
+Warborne~	Aus dem Krieg
+Privilege	Privilegiert
+Well-Read	Belesen
+Dedicated	Hingabe
+Steady	Standhaft
+Know the Tide	Gezeiten verstehen
+Scoundrel	Halunke
+Low-Light Living	Leben im Dunkeln
+Nomadic Pack	Nomadisches Gepäck
+Lightfoot	Leichtfüßig
+Oasis~	Oase
+Unbound~	Ungebunden
+Hardy~	Abgehärtet
+Close-Knit~	Eng verbunden
+Found Family~	Wahlfamilie
+Brave Face~	Tapfere Miene
+# Verwandlungen
+Demigod~	Halbgott*Halbgöttin
+Ghost~	Geist
+Reanimated~	Wiedergänger*in
+Shapeshifter~	Gestaltwandler*in
+Vampire~	Vampir*in
+Werewolf~	Werwolf*Werwölfin
+Gifted~	Begabt
+Weight of Divinity~	Last der Göttlichkeit
+Unfinished Business~	Unerledigte Angelegenheiten
+Ephemeral~	Flüchtig
+Corpse~	Leichnam
+Won't Stay Dead~	Nicht totzukriegen
+Change Shape~	Gestalt wechseln
+Only Skin Deep~	Nur oberflächlich
+Fangs~	Reißzähne
+Feed~	Trinken
+Wolf Form~	Wolfsgestalt
+Howling Rampage~	Heulende Raserei
+# Bestiengestalten
+Agile Scout	Flinke Nase
+Household Friend	Treues Haustier
+Nimble Grazer	Wendiges Weidetier
+Pack Predator	Rudelraubtier
+Aquatic Scout	Schlüpfriges Wasserwesen
+Stalking Arachnid	Staksendes Spinnentier
+Armored Sentry	Gepanzerte Schildwache
+Powerful Beast	Mächtige Bestie
+Mighty Strider	Stattliches Huftier
+Striking Serpent	Zischelnde Schlange
+Pouncing Predator	Geschmeidiges Raubtier
+Winged Beast	Schnelle Schwinge
+Great Predator	Großraubtier
+Mighty Lizard	Mächtige Echse
+Great Winged Beast	Riesiger Raubvogel
+Aquatic Predator	Meeresraubtier
+Legendary Beast	Legendäres Tier
+Legendary Hybrid	Legendäres Hybridwesen
+Massive Behemoth	Gewaltiger Koloss
+Terrible Lizard	Schreckliche Echse
+Mythic Aerial Hunter	Mythisches Flugraubtier
+Epic Aquatic Beast	Episches Wasserwesen
+Mythic Beast	Mythisches Tier
+Mythic Hybrid	Mythisches Hybridwesen
+Agile	Flink
+Fragile	Zerbrechlich
+Elusive Prey	Fluchtreflex
+Hobbling Strike	Zu Boden reißen
+Pack Hunting	Rudeljagd
+Aquatic	Aquatisch
+Venomous Bite	Giftiger Biss
+Webslinger	Netzbau
+Armored Shell	Harte Schale
+Cannonball	Kanonenkugel
+Rampage	Umrennen
+Thick Hide	Dickes Fell
+Carrier	Reittier
+Trample	Niedertrampeln
+Venomous Strike	Giftangriff
+Warning Hiss	Warnendes Zischeln
+Fleet	Geschwind
+Takedown	Sprungangriff
+Bird's-Eye View	Vogelperspektive
+Hollow Bones	Hohle Knochen
+Vicious Maul	Zerfleischen
+Physical Defense	Panzerhaut
+Snapping Strike	Schnappen
+Evolved	Weiterentwickelt
+Hybrid Features	Hybridmerkmale
+Demolish	Niederwalzen
+Devastating Strikes	Verheerender Angriff
+Massive Stride	Riesenschritt
+Deadly Raptor	Tödlicher Sturzflug
+Ocean Master	Meeresherrschaft
+Unyielding	Zäh
+Companion	Treue Seele
+Undaunted	Nicht zu bremsen
+# Gegner*innen
+Acid Burrower	Säurewühler
+Construct	Konstrukt
+Bear	Bär
+Cave Ogre	Höhlenoger
+Courtier	Höfling
+Deeproot Defender	Wehrwurz
+Dire Wolf	Schattenwolf
+Giant Mosquitoes	Riesenmoskitos
+Giant Rat	Riesenratte
+Giant Scorpion	Riesenskorpion
+Glass Snake	Glasschlange
+Harrier	Plänkler
+Archer Guard	Wache mit Bogen
+Bladed Guard	Wache mit Schwert
+Head Guard	Oberwache
+Jagged Knife Bandit	Blitzdolch-Banditin
+Jagged Knife Hexer	Blitzdolch-Hexer
+Jagged Knife Kneebreaker	Blitzdolch-Knochenbrecherin
+Jagged Knife Lackey	Blitzdolch-Lakai
+Jagged Knife Lieutenant	Blitzdolch-Leutnant
+Jagged Knife Shadow	Blitzdolch-Schatten
+Jagged Knife Sniper	Blitzdolch-Heckenschütze
+Merchant	Händlerin
+Minor Chaos Elemental	Kleiner Chaos-Elementar
+Minor Fire Elemental	Kleiner Feuer-Elementar
+Minor Demon	Kleiner Dämon
+Minor Treant	Kleiner Baumhirte
+Green Ooze	Grüner Schleim
+Tiny Green Ooze	Winziger Grüner Schleim
+Red Ooze	Roter Schleim
+Tiny Red Ooze	Winziger Roter Schleim
+Petty Noble	Unbedeutender Adliger
+Pirate Captain	Piratenkapitänin
+Pirate Raiders	Piratenmeute
+Pirate Tough	Prügelpirat
+Sellsword	Mietschwert
+Skeleton Archer	Skelettbogenschütze
+Skeleton Dredge	Skelettoid
+Skeleton Knight	Skelettritter
+Skeleton Warrior	Skelettkrieger
+Spellblade	Arkane Söldnerin
+Swarm of Rats	Rattenrudel
+Sylvan Soldier	Waldsoldat
+Tangle Bramble Swarm	Dorngestrüpp-Schwarm
+Tangle Bramble	Dorngestrüpp
+Weaponmaster	Waffenmeisterin
+Young Dryad	Junge Dryade
+Brawny Zombie	Zombiehüne
+Patchwork Zombie Hulk	Zusammengeflickter Zombiekoloss
+Rotted Zombie	Verrotteter Zombie
+Shambling Zombie	Schlurfender Zombie
+Zombie Pack	Zombiehorde
+Archer Squadron	Bogenstaffel
+Apprentice Assassin	Assassinenlehrling
+Assassin Poisoner	Giftmischer-Assassine
+Master Assassin	Meister-Assassinin
+Battle Box	Kampfkubus
+Chaos Skull	Chaosschädel
+Conscript	Zwangsverpflichtete
+Courtesan	Kurtisan
+Cult Adept	Kult-Adeptin
+Cult Fang	Kult-Vollstrecker
+Cult Initiate	Kult-Novizin
+Demonic Hound Pack	Dämonenhunderudel
+Electric Eels	Zitteraale
+Elite Soldier	Elitesoldat
+Failed Experiment	Gescheitertes Experiment
+Giant Beastmaster	Riesen-Tierbändigerin
+Giant Brawler	Riesen-Raufbold
+Giant Recruit	Riesen-Rekrutin
+Giant Eagle	Riesenadler
+Gorgon	Gorgone
+Juvenile Flickerfly	Junge Blitzlibelle
+Knight of the Realm	Ritterin des Königreichs
+Masked Thief	Maskierter Dieb
+Merchant Baron	Handelsbaronin
+Minotaur Wrecker	Minotaurenkrieger
+Mortal Hunter	Jägerin der Sterblichen
+Royal Advisor	Königlicher Berater
+Secret-Keeper	Geheimniswahrerin
+Shark	Hai
+Siren	Sirene
+Stonewraith	Steinlöwe
+Spectral Archer	Geisterbogenschütze
+Spectral Captain	Geisterkommandantin
+Spectral Guardian	Geisterwache
+Spy	Spionin
+War Wizard	Kampfmagierin
+Adult Flickerfly	Ausgewachsene Blitzlibelle
+Demon of Avarice	Dämon der Habgier
+Demon of Despair	Dämon der Verzweiflung
+Demon of Hubris	Dämon des Hochmuts
+Demon of Jealousy	Dämon des Neids
+Demon of Wrath	Dämon des Zorns
+Dire Bat	Schattenfledermaus
+Dryad	Dryade
+Elemental Spark	Elementarfunke
+Greater Earth Elemental	Großer Erd-Elementar
+Greater Water Elemental	Großer Wasser-Elementar
+Huge Green Ooze	Riesiger Grüner Schleim
+Hydra	Hydra
+Monarch	Monarch
+Stag Knight	Hirschritterin
+Oak Treant	Eichen-Baumhirte
+Treant Sapling	Baumhirten-Schössling
+Head Vampire	Obervampirin
+Vampire	Vampir
+Vault Guardian Gaoler	Gruftbehüterfalle
+Vault Guardian Sentinel	Gruftbehüterwache
+Vault Guardian Turret	Gruftbehüterturm
+Young Ice Dragon	Junger Eisdrache
+Arch-Necromancer	Erznekromantin
+Fallen Shock Troop	Schocktrupp der Gefallenen
+Fallen Sorcerer	Zauberer der Gefallenen
+Fallen Warlord: Realm-Breaker	Warlord der Gefallenen: Sphärenbrecher
+Fallen Warlord: Undefeated Champion	Warlord der Gefallenen: Unbesiegter Champion
+Hallowed Archer	Himmlische Bogenschützin
+Hallowed Soldier	Himmlischer Soldat
+High Seraph	Hochseraph
+Kraken	Riesenkraken
+Oracle of Doom	Orakel der Verdammnis
+Outer Realms Abomination	Gräuel der Äußeren Sphären
+Outer Realms Corrupter	Verderbnis der Äußeren Sphären
+Outer Realms Thrall	Leibeigener der Äußeren Sphären
+Volcanic Dragon: Obsidian Predator	Vulkandrache: Obsidianbestie
+Volcanic Dragon: Molten Scourge	Vulkandrache: Lavageißel
+Volcanic Dragon: Ashen Tyrant	Vulkandrache: Aschentyrann
+Perfected Zombie	Vollkommener Zombie
+Zombie Legion	Zombielegion
+# Schauplätze
+Abandoned Grove	Verlassener Hain
+Ambushed	Falle
+Ambushers	Hinterhalt
+Bustling Marketplace	Belebter Marktplatz
+Cliffside Ascent	Steile Klippe
+Local Tavern	Wirtshaus
+Outpost Town	Abgelegene Siedlung
+Raging River	Reißender Fluss
+Cult Ritual	Kultisches Ritual
+Hallowed Temple	Heiliger Tempel
+Haunted City	Geisterstadt
+Mountain Pass	Gebirgspass
+Burning Heart of the Woods	Brennendes Herz des Waldes
+Castle Siege	Belagerung
+Pitched Battle	Offene Feldschlacht
+Chaos Realm	Reich des Chaos
+Divine Usurpation	Göttlicher Umsturz
+Imperial Court	Kaiserlicher Hof
+Necromancer's Ossuary	Nekromantisches Beinhaus
+# Domänenkarten
+Rune Ward	Runensiegel
+Unleash Chaos	Entfesseltes Chaos
+Wall Walk	Wandlauf
+Cinder Grasp	Zundergriff
+Floating Eye	Schwebendes Auge
+Counterspell	Zauberbruch
+Flight	Flug
+Blink Out	Hier und Dort
+Preservation Blast	Schützende Druckwelle
+Chain Lightning	Kettenblitz
+Premonition	Vorahnung
+Rift Walker	Portalwandeln
+Telekinesis	Telekinese
+Arcana-Touched	Segen der Arkana
+Cloaking Blast	Verhüllender Angriff
+Arcane Reflection	Arkane Reflexion
+Confusing Aura	Aura der Verwirrung
+Earthquake	Erdbeben
+Sensory Projection	Projektion der Sinne
+Adjust Reality	Neue Realität
+Falling Sky	Himmelsfall
+Get Back Up	Wieder aufstehen
+Not Good Enough	Nicht gut genug
+Whirlwind	Wirbelwind
+A Soldier's Bond	Kompanie-Bande
+Reckless	Wagehals
+Scramble	Gerangel
+Versatile Fighter	Vielseitiges Kampftalent
+Deadly Focus	Tödlicher Fokus
+Fortified Armor	Verstärkte Rüstung
+Champion's Edge	Meisterlicher Vorteil
+Vitality	Vitalität
+Battle-Hardened	Abgehärtet
+Rage Up	Furore
+Blade-Touched	Segen der Klinge
+Glancing Blow	Flüchtiger Treffer
+Battle Cry	Kampfschrei
+Frenzy	Blutrausch
+Gore and Glory	Blut und Ehre
+Reaper's Strike	Guillotine
+Battle Monster	Kampfmonster
+Onslaught	Schlachtruf
+Deft Maneuvers	Flinkes Manöver
+I See It Coming	Ich habe es kommen sehen
+Untouchable	Unantastbar
+Ferocity	Hitze des Gefechts
+Strategic Approach	Taktische Annäherung
+Brace	Wappnen
+Tactician	Taktieren
+Boost	Abflug
+Redirect	Umlenken
+Know Thy Enemy	Kenne deine Feinde
+Signature Move	Markenzeichen
+Rapid Riposte	Flinker Gegenschlag
+Recovery	Erholung
+Bone-Touched	Segen der Knochen
+Cruel Precision	Brutale Präzision
+Breaking Blow	Zerschmettern
+Wrangle	Rangeln
+On the Brink	Am Abgrund
+Splintering Strike	Splitterschlag
+Deathrun	Todeslauf
+Swift Step	Schneller Schritt
+Book of Ava	Buch von Ava
+Book of Illiat	Buch von Illiat
+Book of Tyfar	Buch von Tyfar
+Book of Sitil	Buch von Sitil
+Book of Vagras	Buch von Vagras
+Book of Korvax	Buch von Korvax
+Book of Norai	Buch von Norai
+Book of Exota	Buch von Exota
+Book of Grynn	Buch von Grynn
+Manifest Wall	Wand beschwören
+Teleport	Teleport
+Banish	Verbannen
+Sigil of Retribution	Siegel der Vergeltung
+Book of Homet	Buch von Homet
+Codex-Touched	Segen des Kodex
+Book of Vyola	Buch von Vyola
+Safe Haven	Sicherer Hafen
+Book of Ronin	Buch von Ronin
+Disintegration Wave	Woge der Auflösung
+Book of Yarrow	Buch von Yarrow
+Transcendent Union	Vereinigung
+Deft Deceiver	Geschickte Täuschung
+Enrapture	Entzücken
+Inspirational Words	Inspirierende Worte
+Tell No Lies	Keine Lügen
+Troublemaker	Stunk machen
+Hypnotic Shimmer	Hypnotischer Schimmer
+Invisibility	Unsichtbarkeit
+Soothing Speech	Lindernde Worte
+Through Your Eyes	Durch deine Augen
+Thought Delver	Gedankenlesen
+Words of Discord	Worte der Zwietracht
+Never Upstaged	Unübertroffen
+Share the Burden	Geteiltes Leid
+Endless Charisma	Maßloser Charme
+Grace-Touched	Segen der Anmut
+Astral Projection	Astrale Projektion
+Mass Enrapture	Großes Entzücken
+Copycat	Mimikry
+Master of the Craft	Meister meines Fachs
+Encore	Zugabe
+Notorious	Weltbekannt
+Pick and Pull	Langfinger
+Rain of Blades	Klingenregen
+Uncanny Disguise	Fantastische Fassade
+Midnight Spirit	Mitternachtsgeist
+Shadowbind	Schattenbindung
+Chokehold	Würgegriff
+Veil of Night	Schleier der Nacht
+Stealth Expertise	Tarnungsexpertise
+Glyph of Nightfall	Glyphe der Nacht
+Hush	Stille
+Phantom Retreat	Phantom-Rückzug
+Dark Whispers	Flüstern aus dem Dunkel
+Mass Disguise	Gruppen-Verwandlung
+Midnight-Touched	Segen der Mitternacht
+Vanishing Dodge	In die Schatten ausweichen
+Shadowhunter	Auge der Schatten
+Spellcharge	Zauber aufladen
+Night Terror	Nachtschrecken
+Twilight Toll	Zoll des Zwielichts
+Eclipse	Finsternis
+Specter of the Dark	Schemen der Nacht
+Gifted Tracker	Spurensuche
+Nature's Tongue	Sprache der Natur
+Vicious Entangle	Wilde Fessel
+Conjure Swarm	Schwarm beschwören
+Natural Familiar	Vertrauter Naturgeist
+Corrosive Projectile	Säure-Schuss
+Towering Stalk	Gewaltige Ranke
+Death Grip	Todesgriff
+Healing Field	Heilendes Feld
+Thorn Skin	Dornenhaut
+Wild Fortress	Rankendom
+Conjured Steeds	Beschwöre Reittiere
+Forager	Sammeln
+Sage-Touched	Segen der Natur
+Wild Surge	Wilde Woge
+Forest Sprites	Waldgeister
+Rejuvenation Barrier	Barriere der Linderung
+Fane of the Wilds	Heiligtum der Wildnis
+Plant Dominion	Flora beherrschen
+Force of Nature	Kraft der Natur
+Tempest	Sturm
+Bolt Beacon	Leuchtfeuer
+Mending Touch	Sanfte Berührung
+Reassurance	Zuspruch
+Final Words	Letzte Worte
+Healing Hands	Heilende Hände
+Second Wind	Energieschub
+Voice of Reason	Stimme der Vernunft
+Divination	Weissagung
+Life Ward	Schutz des Lebens
+Shape Material	Material formen
+Smite	Peinigung
+Restoration	Wiederherstellung
+Zone of Protection	Schutzzone
+Healing Strike	Heilender Schlag
+Splendor-Touched	Segen des Lebens
+Shield Aura	Schild-Aura
+Stunning Sunlight	Sonnenlicht-Schock
+Overwhelming Aura	Überwältigende Aura
+Salvation Beam	Strahl der Erlösung
+Invigoration	Kräftigen
+Resurrection	Wiederbeleben
+Bare Bones	Wer braucht schon Rüstung?
+Forceful Push	Mächtiger Stoß
+I Am Your Shield	Ich bin dein Schild
+Body Basher	Körpereinsatz
+Bold Presence	Mächtige Präsenz
+Critical Inspiration	Mächtige Inspiration
+Lean on Me	Ich bin für dich da
+Goad Them On	Anstacheln
+Support Tank	Unterstützende Front
+Armorer	Rüstungsschmiede
+Rousing Strike	Weckruf
+Inevitable	Unausweichlich
+Rise Up	Erheben
+Shrug It Off	Verschmerzen
+Valor-Touched	Segen des Mutes
+Full Surge	Volle Power
+Ground Pound	Erdbebenschlag
+Hold the Line	Stellung halten
+Lead by Example	Vorbildfunktion
+Unbreakable	Unbezwingbar
+Unyielding Armor	Unzerstörbare Rüstung
+Blighting Strike~	Verderbender Schlag
+Umbral Veil~	Schattenschleier
+Voice of Dread~	Stimme des Grauens
+Hideous Retribution~	Grässliche Vergeltung
+Siphon Essence~	Essenz entziehen
+Shared Trauma~	Geteiltes Trauma
+Terrify~	In Schrecken versetzen
+Chains of Affliction~	Ketten der Pein
+Summon Horror~	Schrecken beschwören
+Dire Strike~	Unheilvoller Schlag
+Spectral Mist~	Geisternebel
+Darkfire~	Dunkelfeuer
+Jump Scare~	Schreckmoment
+Dread-Touched~	Segen des Grauens
+Wall of Hunger~	Mauer des Hungers
+Dark Army~	Dunkle Armee
+Eldritch Flesh~	Unheimliches Fleisch
+Damnation~	Verdammnis
+Savor the Anguish~	Die Qual auskosten
+Avatar of Terror~	Avatar des Schreckens
+Invoke Torment~	Qualen heraufbeschwören
+# Beute
+Premium Bedroll	Hochwertiges Bettzeug
+Piper Whistle	Trillerpfeife
+Charging Quiver	Angriffsköcher
+Alistair's Torch	Alistairs Fackel
+Speaking Orbs	Sprechkugeln
+Manacles	Handfesseln
+Arcane Cloak	Arkaner Umhang
+Woven Net	Gewebtes Netz
+Fire Jar	Feuergefäß
+Suspended Rod	Schwebender Stab
+Glamour Stone	Wandelstein
+Empty Chest	Leere Kiste
+Companion Case	Seelentierdose
+Piercing Arrows	Mörderpfeile
+Valorstone	Mutstein
+Skeleton Key	Skelettschlüssel
+Arcane Prism	Arkanes Prisma
+Minor Stamina Potion Recipe	Rezept für kleinen Ausdauertrank
+Minor Health Potion Recipe	Rezept für kleinen Lebenstrank
+Homing Compasses	Gepaarte Kompasse
+Corrector Sprite	Taktikgeist
+Gecko Gloves	Geckohandschuhe
+Lorekeeper	Bestienkladde
+Vial of Darksmoke Recipe	Rezept für Phiole mit Dunkelrauch
+Bloodstone	Blutstein
+Greatstone	Machtstein
+Glider	Gleiter
+Ring of Silence	Ring der Stille
+Calming Pendant	Beruhigungsamulett
+Dual Flask	Doppelflasche
+Bag of Ficklesand	Beutel Wankelsand
+Ring of Resistance	Ring des Widerstands
+Phoenix Feather	Phönixfeder
+Box of Many Goods	Wunderkästchen
+Airblade Charm	Reichweitentalisman
+Portal Seed	Portalsaat
+Paragon's Chain	Herzblutkette
+Elusive Amulet	Unsichtbarkeitsamulett
+Hopekeeper Locket	Hoffnungsmedaillon
+Infinite Bag	Bodenloser Beutel
+Stride Relic	Reliquie der Gewandtheit
+Bolster Relic	Reliquie der Stärkung
+Control Relic	Reliquie der Kontrolle
+Attune Relic	Reliquie der Einstimmung
+Charm Relic	Reliquie des Charmes
+Enlighten Relic	Reliquie der Erleuchtung
+Honing Relic	Reliquie der Verfeinerung
+Flickerfly Pendant	Libellenanhänger
+Lakestrider Boots	Wasserwanderstiefel
+Clay Companion	Tönernes Seelentier
+Mythic Dust Recipe	Rezept für Mythischen Staub
+Shard of Memory	Scherbe der Erinnerung
+Gem of Alacrity	Juwel der Schnelligkeit
+Gem of Might	Juwel der Kraft
+Gem of Precision	Juwel der Präzision
+Gem of Insight	Juwel der Einsicht
+Gem of Audacity	Juwel der Verwegenheit
+Gem of Sagacity	Juwel der Klugheit
+Ring of Unbreakable Resolve	Ring der unumstößlichen Entschlossenheit
+Belt of Unity	Gürtel der Einigkeit

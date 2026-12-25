@@ -1,0 +1,928 @@
+{
+    "label": "Gegenstände",
+    "folders": {},
+    "mapping": {
+        "name": "name",
+        "description": "system.description",
+        "gmNotes": "system.gmNotes",
+        "examples": "system.examples",
+        "questions": "system.questions",
+        "attack": "system.attack.name",
+        "backgroundQuestions": {
+            "path": "system.backgroundQuestions",
+            "converter": "daggerheartDe"
+        },
+        "connections": {
+            "path": "system.connections",
+            "converter": "daggerheartDe"
+        },
+        "advantageOn": {
+            "path": "system.advantageOn",
+            "converter": "daggerheartDe"
+        },
+        "actions": {
+            "path": "system.actions",
+            "converter": "daggerheartDe"
+        },
+        "effects": {
+            "path": "effects",
+            "converter": "daggerheartDe"
+        }
+    },
+    "entries": {
+        "cTYvyaSKBxosM9Y9": {
+            "name": "Reichweitentalisman",
+            "description": "<p>Du kannst diesen Talisman an einer Waffe befestigen, deren Distanz unmittelbar ist. Dreimal pro Rast kannst du den Talisman aktivieren und ein Ziel innerhalb kurzer Distanz angreifen.</p>",
+            "actions": {
+                "nlAfmdgfHTmsOdPb": {
+                    "name": "Aktivieren"
+                }
+            }
+        },
+        "MeEg57T6MKpw3sme": {
+            "name": "Alistairs Fackel",
+            "description": "<p>Du kannst diese magische Fackel nach Belieben entfachen. Das Licht der Flamme erstreckt sich ungewöhnlich weit und kann eine Höhle taghell erleuchten.</p>"
+        },
+        "4STt98biZwjFoKOe": {
+            "name": "Arkaner Umhang",
+            "description": "<p>Wenn ein Charakter mit einem Zauberattribut diesen Umhang trägt, kann er seine Farbe, Beschaffenheit und Größe nach Belieben ändern.</p>"
+        },
+        "Mn1eo2Mdtu1kzyxB": {
+            "name": "Arkanes Prisma",
+            "description": "<p>Platziere dieses Prisma an einen Ort deiner Wahl und aktiviere es. Alle verbündeten Charaktere innerhalb kurzer Distanz erhalten einen +1 Bonus auf ihre Zauberwürfe. Solange das Prisma aktiviert ist, kann es nicht bewegt werden. Nachdem es deaktiviert wurde, kann es erst nach deiner nächsten langen Rast wieder aktiviert werden.</p>",
+            "actions": {
+                "QgBDJh0laEvOB94w": {
+                    "name": "Aktivieren"
+                }
+            },
+            "effects": {
+                "Ee3Z0PnyERiNFgjU": {
+                    "name": "Arkanes Prisma"
+                }
+            }
+        },
+        "vK6bKyQTT3m8WvMh": {
+            "name": "Reliquie der Einstimmung",
+            "description": "<p>Du erhältst einen Bonus von +1 auf deinen Instinkt. Du kannst nur eine Reliquie gleichzeitig bei dir haben.</p>",
+            "effects": {
+                "KmoJVnCQJUGyrZIk": {
+                    "name": "Reliquie der Einstimmung",
+                    "description": "<p>Du erhältst einen Bonus von +1 auf deinen Instinkt.</p>"
+                }
+            }
+        },
+        "J8pp36Kta0WZ5n72": {
+            "name": "Reliquie der Weissagung",
+            "description": "<p>Einmal pro langer Rast kannst du deine Hoffnungsfähigkeit aktivieren, ohne Hoffnung einzusetzen. Du kannst nur eine Reliquie gleichzeitig bei dir haben.</p>",
+            "actions": {
+                "liWsgZGKy0Jk9BVb": {
+                    "name": "Aktivieren"
+                }
+            }
+        },
+        "v758j4FwNVAurhYK": {
+            "name": "Beutel Wankelsand",
+            "description": "<p>Mit einem erfolgreichen <code>[[/dr trait=\"presence\" difficulty=\"10\"]]</code> kannst du diesen kleinen Beutel Sand überreden, sehr viel schwerer oder leichter zu werden. Außerdem kannst du mit einem erfolgreichen <code>[[/dr trait=\"finesse\" difficulty=\"10\"]]</code> etwas Sand in die Augen einer gegnerischen Kreatur blasen, um diese vorübergehend Verwundbar zu machen.</p>",
+            "actions": {
+                "vPXp3uifPTpZxcvt": {
+                    "name": "Sand blasen"
+                }
+            },
+            "effects": {
+                "Ouq3xWzj5rf6olVs": {
+                    "name": "Beutel Wankelsand"
+                }
+            }
+        },
+        "nQ0dhnzdqm8pz9Fp": {
+            "name": "Kugellagerkugeln",
+            "description": "<p>Dieser Beutel enthält vollkommen glatte Metallkugeln.</p>"
+        },
+        "gFzkUGCjkRJtyoe9": {
+            "name": "Gürtel der Einigkeit",
+            "description": "<p>Einmal pro Spielsitzung kannst du 5 Hoffnung einsetzen, um einen Teamwurf mit drei statt zwei SC durchzuführen.</p>",
+            "actions": {
+                "SuaYNEUO9U9TIZWb": {
+                    "name": "Benutzen"
+                }
+            }
+        },
+        "TjB0iNuD9IDZhCOu": {
+            "name": "Schwarzschwingen-Feder",
+            "description": "<p>Dieser Schreibfeder geht nie die Tinte aus und sie muss nie angespitzt werden.</p>"
+        },
+        "oMd78vhL2x2NO8Mg": {
+            "name": "Blutstein",
+            "description": "<p>Du kannst diesen Stein an einer Waffe befestigen, die kein Merkmal besitzt. Die Waffe erhält das folgende Merkmal.</p><p><strong>Brutal</strong>: Wenn du auf einem Schadenswürfel die höchstmögliche Zahl würfelst, würfle einen zusätzlichen Schadenswürfel.</p>"
+        },
+        "m3EpxlDgxn2tCDDR": {
+            "name": "Reliquie der Stärkung",
+            "description": "<p>Du erhältst einen Bonus von +1 auf deine Stärke. Du kannst nur eine Reliquie gleichzeitig bei dir haben.</p>",
+            "effects": {
+                "ByYXvJNr5YbXqn8I": {
+                    "name": "Reliquie der Stärkung",
+                    "description": "<p>Du erhältst einen Bonus von +1 auf deine Stärke.</p>"
+                }
+            }
+        },
+        "JKh1fnnBNgse8HyG": {
+            "name": "Stiefel der geschmeidigen Mystik",
+            "description": "<p>Solange du diese Stiefel trägst, hinterlässt du weder Spuren noch Fußabdrücke.</p>"
+        },
+        "qgjb2uYxqLwp4JHM": {
+            "name": "Dose mit Drachenstaub",
+            "description": "<p>Diese Schnupftabakdose ist mit brennbarem Pulver gefüllt.</p>"
+        },
+        "bZyT7Qw7iafswlTY": {
+            "name": "Wunderkästchen",
+            "description": "<p>Einmal pro langer Rast kannst du dieses kleine Kästchen öffnen und einen [[/r d12]] würfeln. Bei einem Ergebnis von 1–6 ist es leer. Bei 7–10 enthält es ein zufälliges gewöhnliches Verbrauchsgut. Bei 11–12 enthält es zwei zufällige gewöhnliche Verbrauchsgüter.</p>",
+            "actions": {
+                "lt1iEma1OVUNZ77o": {
+                    "name": "Öffnen"
+                }
+            }
+        },
+        "hNCCPH0wV2GLFKT6": {
+            "name": "Brosche",
+            "description": "<p>Bei einem erfolgreichen Waffenangriff kannst du dein Ziel von seinem Standort aus bis in kurze Distanz zurückstoßen.</p>"
+        },
+        "tgFFMxpuRSiRrrEB": {
+            "name": "Beruhigungsamulett",
+            "description": "<p>Wenn du deinen letzten Stresspunkt markieren musst, würfle einen [[/r d6]]. Bei einer 5 oder höher brauchst du ihn nicht zu markieren.</p>",
+            "actions": {
+                "wIlkGuUddWSUp4nN": {
+                    "name": "Benutzen"
+                }
+            }
+        },
+        "MHtVtO1J2ikzvRgZ": {
+            "name": "Krähenfüße",
+            "description": "<p>Du kannst diese Krähenfüße in einem Bereich sehr kurzer Distanz um dich herum verstreuen. Eine Kreatur, die durch diesen Bereich eilt, muss 1 Stress markieren.</p>",
+            "actions": {
+                "6vD0Gcej6Xn0s7Do": {
+                    "name": "Krähenfüße verstreuen",
+                    "areas": {
+                        "0": {
+                            "name": "Krähenfüße"
+                        }
+                    }
+                }
+            }
+        },
+        "gsUDP90d4SRtLEUn": {
+            "name": "Angriffsköcher",
+            "description": "<p>Wenn du mit einem Pfeil, der in diesem Köcher verwahrt wurde, bei einem Angriff erfolgreich bist, erhältst du einen Bonus auf den Schadenswurf in Höhe deines aktuellen Ranges.</p>",
+            "effects": {
+                "0zebbOsyjkm9IqE6": {
+                    "name": "Angriffsköcher"
+                }
+            }
+        },
+        "9P9jqGSlxVCbTdLe": {
+            "name": "Reliquie des Charmes",
+            "description": "<p>Du erhältst einen Bonus von +1 auf deine Präsenz. Du kannst nur eine Reliquie gleichzeitig bei dir haben.</p>",
+            "effects": {
+                "2yr8Ps6wvaG3b1qy": {
+                    "name": "Reliquie des Charmes",
+                    "description": "<p>Du erhältst einen Bonus von +1 auf deine Präsenz.</p>"
+                }
+            }
+        },
+        "Gf9ux8Vo2LGfEr6e": {
+            "name": "Falschspielermünze",
+            "description": "<p>Wenn du diese Münze wirfst, kannst du 1 Hoffnung einsetzen, um zu bestimmen, auf welcher Seite sie landet.</p>",
+            "actions": {
+                "UlWs1OJaoBtyhF2b": {
+                    "name": "Schummeln"
+                }
+            }
+        },
+        "lGIk9vBNz0jvskXD": {
+            "name": "Tönernes Seelentier",
+            "description": "<p>Wenn du diese Tonkugel zu einem tönernen Seelentier formst, verhält es sich genau wie das entsprechende Tier. Zum Beispiel kann eine Tonspinne tönerne Netze spinnen und ein Tonvogel kann fliegen. Das tönerne Seelentier behält seine Erinnerungen und seine Identität auch in unterschiedlichen Formen, kann aber mit jeder neuen Form andere Verhaltensweisen annehmen.</p>"
+        },
+        "XyrBFqsVDHgrRpVk": {
+            "name": "Zerlegbare Stange",
+            "description": "<p>Du kannst diese 5,4 Meter lange Stange in sechs zusammensteckbare Segmente von je 90 Zentimetern zerlegen.</p>"
+        },
+        "XrpNqMnZBOFPBhc4": {
+            "name": "Halsband des Aufstiegs",
+            "description": "<p>Ein Tier, das dieses Halsband trägt, erhält die Fähigkeit, die gemeinsame Sprache zu sprechen und zu verstehen.</p>"
+        },
+        "AHqRDhPuWAdecutZ": {
+            "name": "Reliquie der Verbundenheit",
+            "description": "<p>Einmal pro Rast kannst du 1 Hoffnung einsetzen, um die Erfahrung eines verbündeten Charakters zu nutzen, als wäre es deine eigene. Du kannst nur eine Reliquie gleichzeitig bei dir haben.</p>",
+            "actions": {
+                "f9OftUibtcsKJv94": {
+                    "name": "Hoffnung einsetzen"
+                }
+            }
+        },
+        "V25uXkAQvK3hUta4": {
+            "name": "Seelentierdose",
+            "description": "<p>Diese Dose bietet Platz für ein kleines Seelentier. Während sich das Seelentier darin befindet, sind Tier und Dose immun gegen jeden Schaden und schädliche Effekte.</p>"
+        },
+        "QPGBDItjrRhXU6iJ": {
+            "name": "Reliquie der Kontrolle",
+            "description": "<p>Du erhältst einen Bonus von +1 auf dein Geschick. Du kannst nur eine Reliquie gleichzeitig bei dir haben.</p>",
+            "effects": {
+                "OwjK2TqOizTiRGxD": {
+                    "name": "Reliquie der Kontrolle",
+                    "description": "<p>Du erhältst einen Bonus von +1 auf dein Geschick.</p>"
+                }
+            }
+        },
+        "G0RktbmtnuAlKCRH": {
+            "name": "Taktikgeist",
+            "description": "<p>Dieser winzige Geist sitzt in deinem Gehörgang und flüstert dir während eines Kampfes nützliche Ratschläge zu. Einmal pro kurzer Rast kannst du bei einem Angriffswurf einen Vorteil erhalten.</p>",
+            "actions": {
+                "saCkJzt1fb9GnEre": {
+                    "name": "Zuhören"
+                }
+            }
+        },
+        "2kv7bVMaveULmJIE": {
+            "name": "Brille der Feuerprobe",
+            "description": "<p>Diese Brille enthüllt Schwachstellen von Objekten und Kreaturen. Dreimal pro Rast kannst du 1 Hoffnung einsetzen, um bei einem Angriffswurf einen Vorteil zu erhalten.</p>",
+            "actions": {
+                "pOrtB09wEkZiihkg": {
+                    "name": "Hoffnung einsetzen"
+                }
+            }
+        },
+        "o5cWoYVRjaGdFRb6": {
+            "name": "Dagginaes Obsidiantafel",
+            "description": "<p>Diese hauchdünne Platte aus vulkanischem Glas wird in Archiven für Notizen verwendet. Alle in ihre Oberfläche geritzten Informationen verschwinden, können aber mit einem von dir festgelegten Befehl wieder abgerufen werden.</p>"
+        },
+        "HCvcAu3sdHCspGMP": {
+            "name": "Doppelflasche",
+            "description": "<p>Diese kleine Flasche kann zwei verschiedene Flüssigkeiten enthalten. Mittels eines kleinen Hebels an der Seite der Flasche kannst du zwischen ihnen wechseln.</p>"
+        },
+        "fEd9wEKp1AwG6nio": {
+            "name": "Finsternismünze",
+            "description": "<p>Einmal pro Rast kannst du [[/r 1d2]]{eine Münze werfen.} Bei Kopf erhältst du bis zu deinem nächsten erfolgreichen Angriff einen Bonus von +1 auf Angriffswürfe. Bei Zahl erhältst du +1 auf dein Ausweichen, bis ein Angriff gegen dich misslingt.</p>",
+            "actions": {
+                "82pnPzZykFw7Xhci": {
+                    "name": "Kopf"
+                },
+                "zOi26P1bxyLh8S39": {
+                    "name": "Zahl"
+                }
+            },
+            "effects": {
+                "1thJk2e2snAmyvq3": {
+                    "name": "Kopf",
+                    "description": "<p>Bonus von +1 auf Angriffswürfe bis zu deinem nächsten erfolgreichen Angriff.</p>"
+                },
+                "oGs7nvr3uO52GVTI": {
+                    "name": "Zahl",
+                    "description": "<p>+1 auf dein Ausweichen, bis ein Angriff gegen dich misslingt.</p>"
+                }
+            }
+        },
+        "PkmTZXRMZL022O75": {
+            "name": "Unsichtbarkeitsamulett",
+            "description": "<p>Einmal pro langer Rast kannst du dieses Amulett aktivieren, um Versteckt zu sein, bis du dich bewegst. Solange du auf diese Weise Versteckt bist, kannst du auch dann nicht gesehen werden, wenn ein gegnerischer Charakter sich in eine Position bewegt, von der aus er dich normalerweise sehen müsste.</p>",
+            "actions": {
+                "vitnEzfU3gCzsRem": {
+                    "name": "Aktivieren"
+                }
+            },
+            "effects": {
+                "YBkYjxU0Vn5JEsMK": {
+                    "name": "Unsichtbarkeitsamulett",
+                    "description": "<p>Du bist Versteckt, bis du dich bewegst. Solange du auf diese Weise Versteckt bist, kannst du auch dann nicht gesehen werden, wenn ein gegnerischer Charakter sich in eine Position bewegt, von der aus er dich normalerweise sehen müsste.</p>"
+                }
+            }
+        },
+        "Zt9K4eHv2etzau6v": {
+            "name": "Elfisches Fernrohr",
+            "description": "<p>Du kannst mit diesem Fernrohr deine Sicht um das Hundertfache vergrößern.</p>"
+        },
+        "p2yy61uKsyIsl8cU": {
+            "name": "Leere Kiste",
+            "description": "<p>Diese magische Kiste scheint leer zu sein. Wenn du ein bestimmtes Wort aussprichst oder eine bestimmte Aktion ausführst und dann die Kiste öffnest, kannst du die darin verwahrten Gegenstände sehen.</p>"
+        },
+        "YGxlijXbEIT4UDZf": {
+            "name": "Lupe der Verzauberung",
+            "description": "<p>Du kannst mit dieser Lupe Illusionen und Verzauberungen durchschauen.</p>"
+        },
+        "vSGx1f9SYUiA29L3": {
+            "name": "Reliquie der Erleuchtung",
+            "description": "<p>Du erhältst einen Bonus von +1 auf dein Wissen. Du kannst nur eine Reliquie gleichzeitig bei dir haben.</p>",
+            "effects": {
+                "aWOGlmqC9l86GlFV": {
+                    "name": "Reliquie der Erleuchtung",
+                    "description": "<p>Du erhältst einen Bonus von +1 auf dein Wissen.</p>"
+                }
+            }
+        },
+        "vGHO8frU0XsfPBQY": {
+            "name": "Eschers Spiegelkugel",
+            "description": "<p>Einmal pro langer Rast kannst du dieser faustgroßen silbernen Kugel befehlen, auf ihrer Oberfläche ein Rundumbild ihrer Umgebung festzuhalten. Dieses Bild bleibt bis zu deiner nächsten langen Rast bestehen.</p>",
+            "effects": {
+                "V5vAUbBIXfaUmMKi": {
+                    "name": "Festgehaltenes Bild",
+                    "description": "<p>Dieses Bild bleibt bis zu deiner nächsten langen Rast bestehen.</p>"
+                }
+            }
+        },
+        "X6RMkIt89wf7qX2E": {
+            "name": "Feuergefäß",
+            "description": "<p>Du kannst den seltsamen flüssigen Inhalt dieses Gefäßes ausgießen, um augenblicklich ein Feuer zu erzeugen. Der Inhalt regeneriert sich, wenn du eine lange Rast einlegst.</p>",
+            "actions": {
+                "nzXMuxD8DpT1dMXF": {
+                    "name": "Ausgießen"
+                }
+            }
+        },
+        "9VKYSBQxN9XFWlAm": {
+            "name": "Libellenanhänger",
+            "description": "<p>Wenn du diesen Anhänger trägst, sind deine Waffen mit unmittelbarer Distanz, die physischen Schaden zufügen, mit einem hauchdünnen Schimmer überzogen und können Ziele innerhalb sehr kurzer Distanz angreifen.</p>"
+        },
+        "ABuNwIdACvsxSyNP": {
+            "name": "Kraftscheibe",
+            "description": "<p>Diese schimmernde zweidimensionale Scheibe aus magischer Kraft hat einen Durchmesser von 1,2 Metern und ist magisch an einen Kieselstein gebunden. Die Scheibe schwebt immer 90 Zentimeter nördlich des Kieselsteins und auf gleicher Höhe mit ihm. Der Kieselstein hat eine Masse, die einem Hundertstel der von der Scheibe getragenen Gesamtmasse entspricht.</p>"
+        },
+        "rEfqo2aKAGcG1h1j": {
+            "name": "Fellknäuelbeutel",
+            "description": "<p>Einmal pro Rast kannst du aus diesem Beutel [[/r 2d20]] harmlose, katzengroße Fellkreaturen unbestimmter Herkunft und Art hervorholen.</p>",
+            "actions": {
+                "bIr96Iej1iMgJ1cw": {
+                    "name": "Kreaturen hervorholen"
+                }
+            }
+        },
+        "CyefGILogUehSTe0": {
+            "name": "Gadimans Rucksack",
+            "description": "<p>Einmal pro Rast kannst du 1 Hoffnung einsetzen, um in diesem Ranzen einen nicht-magischen Gegenstand von bis zu 30 Zentimetern Kantenlänge heraufzubeschwören.</p>",
+            "actions": {
+                "ERENWVE5XQzIUQfz": {
+                    "name": "Hoffnung einsetzen"
+                }
+            }
+        },
+        "CGzjBpHJRG8KSt5Y": {
+            "name": "Geckohandschuhe",
+            "description": "<p>Du kannst dich an senkrechten Oberflächen und an Raumdecken bewegen.</p>"
+        },
+        "zecFwBUSWtB3HW8X": {
+            "name": "Juwel der Schnelligkeit",
+            "description": "<p>Wenn du dieses Juwel an einer Waffe anbringst, kannst du bei einem Angriff mit dieser Waffe deine Agilität verwenden.</p>"
+        },
+        "hMu9It3ThCLCXuCA": {
+            "name": "Juwel der Verwegenheit",
+            "description": "<p>Wenn du dieses Juwel an einer Waffe anbringst, kannst du bei einem Angriff mit dieser Waffe deine Präsenz verwenden.</p>"
+        },
+        "TbgeT9ZxKHqFqJSN": {
+            "name": "Juwel der Einsicht",
+            "description": "<p>Wenn du dieses Juwel an einer Waffe anbringst, kannst du bei einem Angriff mit dieser Waffe deinen Instinkt verwenden.</p>"
+        },
+        "rtSInNPc4B3ChBUZ": {
+            "name": "Juwel der Kraft",
+            "description": "<p>Wenn du dieses Juwel an einer Waffe anbringst, kannst du bei einem Angriff mit dieser Waffe deine Stärke verwenden.</p>"
+        },
+        "CrvJ7vb4s40YgEcy": {
+            "name": "Juwel der Präzision",
+            "description": "<p>Wenn du dieses Juwel an einer Waffe anbringst, kannst du bei einem Angriff mit dieser Waffe dein Geschick verwenden.</p>"
+        },
+        "ua351S7CsH22X1x2": {
+            "name": "Juwel der Klugheit",
+            "description": "<p>Wenn du dieses Juwel an einer Waffe anbringst, kannst du bei einem Angriff mit dieser Waffe dein Wissen verwenden.</p>"
+        },
+        "80vWRBNeMZ7JXa9F": {
+            "name": "Ghulhauthandschuhe",
+            "description": "<p>Wenn du mit einer physischen Waffe angreifst, während du diese Handschuhe trägst, gilt der Schaden sowohl als physisch als auch als magisch.</p>"
+        },
+        "Pj17cvdJ1XG1jv6I": {
+            "name": "Wandelstein",
+            "description": "<p>Aktiviere diesen kieselgroßen Stein, um das Erscheinungsbild einer Person, die du sehen kannst, zu speichern. Wenn du 1 Hoffnung einsetzt, kannst du eine magische Illusion wirken, die dir das Aussehen dieser Person verschafft.</p>",
+            "actions": {
+                "ATQgH12mufTOQLKs": {
+                    "name": "Illusion erschaffen"
+                }
+            },
+            "effects": {
+                "K5SB6tfuDkdVaQYe": {
+                    "name": "Wandelstein",
+                    "description": "<p>Aktiviere diesen kieselgroßen Stein, um das Erscheinungsbild einer Person, die du sehen kannst, zu speichern. Wenn du 1 Hoffnung einsetzt, kannst du eine magische Illusion wirken, die dir das Aussehen dieser Person verschafft.</p>"
+                }
+            }
+        },
+        "CiXwelozmBDcPY48": {
+            "name": "Gleiter",
+            "description": "<p>Wenn du fällst, kannst du während des Falls <strong>1 Stress markieren</strong>, um diesen kleinen Fallschirm zu entfalten und sicher zu Boden zu gleiten.</p>",
+            "actions": {
+                "Adz50oihGEMJxbyA": {
+                    "name": "Stress markieren"
+                }
+            }
+        },
+        "meZiyR86vH97h8pJ": {
+            "name": "Handschuhe der Schnelligkeit",
+            "description": "<p>Wenn du 1 Stress markieren müsstest, um eine Waffe nachzuladen, markierst du ihn nicht.</p>"
+        },
+        "1MnroDYoDbw2AQxZ": {
+            "name": "Gourmet-Granulat",
+            "description": "<p>Dieses würzige Pulver macht jedes Essen, über das es gestreut wird, köstlich und gesund, ganz gleich, wie fade oder verdorben es ist.</p>"
+        },
+        "RcYICit5t9dnMhzi": {
+            "name": "Kletterhaken",
+            "description": "<p>Du erhältst einen Vorteil bei Aktionswürfen, mit denen du steile Oberflächen erklimmen willst.</p>",
+            "effects": {
+                "GdW5jIrTba4dr4Rv": {
+                    "name": "Kletterhaken",
+                    "description": "<p>Du erhältst einen Vorteil bei Aktionswürfen, mit denen du steile Oberflächen erklimmen willst.</p>",
+                    "system": {
+                        "changes": {
+                            "0": {
+                                "value": "Aktionswürfe, um steile Oberflächen zu erklimmen"
+                            }
+                        }
+                    }
+                }
+            }
+        },
+        "BeEFlJ3Q1jnmH2nn": {
+            "name": "Glocke der Grabwacht",
+            "description": "<p>Diese Glocke läutet, wenn sich ein Geist oder eine untote Kreatur innerhalb weiter Distanz zu ihr bewegt.</p>"
+        },
+        "y7zABzR0Q2fRskTw": {
+            "name": "Machtstein",
+            "description": "<p>Du kannst diesen Stein an einer Waffe befestigen, die kein Merkmal besitzt. Die Waffe erhält das folgende Merkmal.</p><p><strong>Mächtig</strong>: Würfle bei einem erfolgreichen Angriff einen zusätzlichen Schadenswürfel und sortiere das niedrigste Ergebnis aus.</p>"
+        },
+        "kKl1YqFQASZWlcal": {
+            "name": "Heldenhelm",
+            "description": "<p>Wenn du bei einem Angriff einen kritischen Erfolg erzielst, erhalten alle verbündeten Charaktere innerhalb kurzer Distanz 1 Hoffnung.</p>",
+            "actions": {
+                "SpZw1xs8sk4c8Hn9": {
+                    "name": "Hoffnung geben",
+                    "areas": {
+                        "0": {
+                            "name": "Heldenhelm"
+                        }
+                    }
+                }
+            }
+        },
+        "9zgvj1CQaOmvdodC": {
+            "name": "Hohlrindenhorn",
+            "description": "<p>Du kannst in dieses Horn blasen, um eine kleine Waldkreatur herbeizurufen, die eine einfache Aufgabe erledigt.</p>"
+        },
+        "yrAGYlDyoe4OYl7d": {
+            "name": "Gepaarte Kompasse",
+            "description": "<p>Diese beiden Kompasse zeigen immer auf den jeweils anderen, egal wie weit sie auseinander sind.</p>"
+        },
+        "SAAnEAeXDnhBbLjB": {
+            "name": "Reliquie der Verfeinerung",
+            "description": "<p>Du erhältst einen Bonus von +1 auf eine Erfahrung deiner Wahl. Du kannst nur eine Reliquie gleichzeitig bei dir haben.</p>"
+        },
+        "9DcFR75tsnBYIp6Z": {
+            "name": "Hoffnungsmedaillon",
+            "description": "<p>Während einer langen Rast kannst du, wenn du 6 Hoffnung hast, 1 Hoffnung einsetzen, um dieses Medaillon mit deiner überbordenden Entschlossenheit zu erfüllen.</p><p>Wenn du irgendwann 0 Hoffnung hast, kannst du dieses Medaillon verwenden, um sofort 1 Hoffnung zu erhalten. Anschließend muss das Medaillon wieder neu aufgeladen werden.</p>",
+            "actions": {
+                "iwDm6P1ABr7vojGr": {
+                    "name": "Aufladen"
+                },
+                "xof31iSNIfxhbZH9": {
+                    "name": "Benutzen"
+                }
+            }
+        },
+        "Iedjw1LVWEozVh0J": {
+            "name": "Bodenloser Beutel",
+            "description": "<p>Wenn du Gegenstände in diesem Beutel verwahrst, werden sie in einer Nebendimension gelagert, die ein unendliches Fassungsvermögen hat. Du kannst die Gegenstände jederzeit herausholen.</p>"
+        },
+        "o9aFNNwFJkEeyWel": {
+            "name": "Talisman der Schlaflosigkeit",
+            "description": "<p>Wenn du eine Rast einlegst, ohne Trefferpunkte oder Stress zu löschen, erhältst du bis zu deiner nächsten Rast einen Bonus von +2 auf Angriffs- und Schadenswürfe.</p>",
+            "actions": {
+                "c4teM6lMrHR7170V": {
+                    "name": "Benutzen"
+                }
+            },
+            "effects": {
+                "lQGyhpLsjSIa2IFI": {
+                    "name": "Schlaflos",
+                    "description": "<p>Du erhältst bis zu deiner nächsten Rast einen Bonus von +2 auf Angriffs- und Schadenswürfe.</p>"
+                }
+            }
+        },
+        "P6Hhrc69G0X6Mpg4": {
+            "name": "Eisendolch-Anhänger",
+            "description": "<p>Einmal pro langer Rast kannst du 1 Hoffnung einsetzen, um dem Anhänger den Namen einer Kreatur zu nennen. Der Anhänger zieht dich bis zu deiner nächsten langen Rast sanft in Richtung des aktuellen Aufenthaltsortes dieser Kreatur.</p>",
+            "actions": {
+                "yLsPSAceq9zCOWbV": {
+                    "name": "Aktivieren"
+                }
+            },
+            "effects": {
+                "s4bAygaEXKL5YTRQ": {
+                    "name": "Eisendolch-Anhänger",
+                    "description": "<p>Der Anhänger zieht dich bis zu deiner nächsten langen Rast sanft in Richtung des aktuellen Aufenthaltsortes dieser Kreatur.</p>"
+                }
+            }
+        },
+        "oB9zqrcM1jCKBK6U": {
+            "name": "Eisenschleier",
+            "description": "<p>Diese Kopfbedeckung aus Kettengliedern macht die Person, die sie trägt, für Feenwesen unsichtbar.</p>"
+        },
+        "6TfnwNWZJTiR0194": {
+            "name": "Eisvogelnetz",
+            "description": "<p>Einmal pro langer Rast kannst du mit diesem Netz einen lebenden Fisch aus einer beliebigen Menge Wasser schöpfen, ganz gleich, wie unwahrscheinlich es ist, dass sich darin Fische befinden.</p>"
+        },
+        "2gaZtAAs0KRtAE7c": {
+            "name": "Rückstoß-Armbänder",
+            "description": "<p>Bei einem erfolgreichen Waffenangriff kannst du dein Ziel von seinem Standort aus bis in kurze Distanz zurückstoßen.</p>"
+        },
+        "NgvmrJYKpA2PrRSo": {
+            "name": "Wasserwanderstiefel",
+            "description": "<p>Du kannst auf einer Wasseroberfläche gehen, als wäre es ein weicher, sandartiger Boden.</p>"
+        },
+        "KZ6EMEXj3sBl69Ko": {
+            "name": "Gezinkte Würfel",
+            "description": "<p>Mit einem erfolgreichen Geschickwurf (14) kannst du bestimmen, welches Ergebnis diese beschwerten Würfel zeigen. Bei einem Wurf mit Furcht merken alle, die zusehen, dass die Würfel gezinkt sind.</p>"
+        },
+        "JsPYzrqpITqGj23I": {
+            "name": "Bestienkladde",
+            "description": "<p>Du kannst die Namen und Beschreibungen dreier feindlicher Kreaturen in diesem Buch verzeichnen. Du erhältst einen +1 Bonus auf Aktionswürfe gegen diese Kreaturen.</p>"
+        },
+        "GkmATIuemyFtQX1D": {
+            "name": "Handfesseln",
+            "description": "<p>Ein Paar Handschellen mit Schlüssel.</p>"
+        },
+        "kE0lB97shhgr3DuE": {
+            "name": "Mandragorische Fackel",
+            "description": "<p>Diese Fackel spendet Licht, das nur die Person sehen kann, die sie trägt.</p>"
+        },
+        "fVhsN8pSVE9t7wjP": {
+            "name": "Karte der Enthüllung",
+            "description": "<p>Du kannst diese Karte auf jeweils eine Kreatur gleichzeitig einstimmen. Die Karte zeigt immer den Aufenthaltsort der eingestimmten Kreatur.</p>"
+        },
+        "PQxvxAVBbkt0TleC": {
+            "name": "Rezept für kleinen Lebenstrank",
+            "description": "<p>Als Auszeit-Zug kannst du eine Phiole Blut benutzen, um einen leichten Lebenstrank zu brauen.</p>"
+        },
+        "1TLpFsp3PLDsqoTw": {
+            "name": "Rezept für kleinen Ausdauertrank",
+            "description": "<p>Als Auszeit-Zug kannst du den Knochen einer Kreatur benutzen, um einen leichten Ausdauertrank zu brauen.</p>"
+        },
+        "KzRYiDcJeVHPXf8d": {
+            "name": "Maulwurfspfoten-Fäustlinge",
+            "description": "<p>Setze 1 Hoffnung ein, um dich für die nächsten 10 Minuten schwimmend durch Erde zu bewegen, als wäre sie Wasser.</p>",
+            "actions": {
+                "SzsYjhQY2sZ7VdtD": {
+                    "name": "Hoffnung einsetzen"
+                }
+            },
+            "effects": {
+                "zhPgjJuW4MWl7Lb9": {
+                    "name": "Maulwurfspfoten-Fäustlinge",
+                    "description": "<p>Du kannst dich für die nächsten 10 Minuten schwimmend durch Erde bewegen, als wäre sie Wasser.</p>"
+                }
+            }
+        },
+        "5YZls8XH3MB7twNa": {
+            "name": "Rezept für Mythischen Staub",
+            "description": "<p>Als Auszeit-Zug kannst du eine Handvoll feinen Goldstaub verwenden, um Mythischen Staub herzustellen.</p>"
+        },
+        "OhdOU8yLpq6Wj4jl": {
+            "name": "Orakel der Namen",
+            "description": "<p>Einmal pro Spielsitzung kannst du diese Runenwürfel würfeln, um den vollständigen Namen der Person zu erfahren, die du zuletzt berührt hast.</p>",
+            "actions": {
+                "M3YbDPW9w7rIXZG1": {
+                    "name": "Würfel werfen"
+                }
+            }
+        },
+        "E7iVLwAEHiTccm3A": {
+            "name": "Nachtschwärmerring",
+            "description": "<p>Setze 1 Hoffnung ein, um den Edelstein in diesem Ring bis zum Ende der Szene zu aktivieren. Solange er aktiv ist, zeigt der Edelstein durch seine Farbe an, wie nah du einem verborgenen Schatz bist: warme Farben für nah, kühle Farben für fern.</p>",
+            "actions": {
+                "dZni6lym19ljT67O": {
+                    "name": "Hoffnung einsetzen"
+                }
+            },
+            "effects": {
+                "EUPb3chDFCISikV4": {
+                    "name": "Nachtschwärmerring",
+                    "description": "<p>Solange er aktiv ist, zeigt der Edelstein durch seine Farbe an, wie nah du einem verborgenen Schatz bist: warme Farben für nah, kühle Farben für fern.</p>"
+                }
+            }
+        },
+        "F4hoRfvVdZq5bhhI": {
+            "name": "Herzblutkette",
+            "description": "<p>Als Auszeit-Zug kannst du über ein Ideal oder Prinzip meditieren, das dir sehr am Herzen liegt, und deinen Willen auf diese Kette fokussieren.</p><p>Einmal pro langer Rast kannst du 1 Hoffnung einsetzen, um bei Würfen, die direkt mit diesem Ideal oder Prinzip zusammenhängen, einen W20 als Hoffnungswürfel zu verwenden.</p>",
+            "actions": {
+                "esnUuqMcvyOvI6PV": {
+                    "name": "Benutzen"
+                }
+            }
+        },
+        "ERL0eMaAW1Akx6Nn": {
+            "name": "Stirnreif des Phobophagen",
+            "description": "<p>Wenn die SL 1 Furcht einsetzt, würfle einen W4. Einmal pro Szene kannst du bei einer gewürfelten 4 einen Stress löschen.</p>",
+            "actions": {
+                "2s4ofx7L65OGBX6I": {
+                    "name": "W4 würfeln"
+                }
+            }
+        },
+        "QNtzJSVENww63THa": {
+            "name": "Phönixfeder",
+            "description": "<p>Hast du mindestens eine Phönixfeder bei dir, wenn du bewusstlos wirst, erhältst du einen Bonus von +1 für den Wurf zur Bestimmung, ob du eine Narbe davonträgst.</p>"
+        },
+        "I63LTFD6GXHgyGpR": {
+            "name": "Mörderpfeile",
+            "description": "<p>Dreimal pro Rast kannst du, wenn du mit einem dieser Pfeile einen erfolgreichen Angriff ausführst, deine Übung zum Schadenswurf hinzuaddieren.</p>",
+            "actions": {
+                "DW5AqEM0F8XaUqpn": {
+                    "name": "Benutzen"
+                }
+            },
+            "effects": {
+                "lRfqfbwlfxzPbE6U": {
+                    "name": "Mörderpfeile",
+                    "description": "<p>Addiere deine Übung zum Schadenswurf dieses Angriffs.</p>"
+                }
+            }
+        },
+        "v4PIoCCEjeE3acys": {
+            "name": "Trillerpfeife",
+            "description": "<p>Diese handgefertigte Pfeife hat einen unverwechselbaren Klang. Wenn du sie bläst, ist ihr durchdringender Ton innerhalb eines Radius von 1,5 Kilometern zu hören.</p>"
+        },
+        "fLXPb6LWb2NdS3L7": {
+            "name": "Portalrahmen",
+            "description": "<p>Diese beiden kleinen verzierten Rahmen, einer rot und einer blau, sind miteinander verbunden. Alles, was in den einen hineingelangt, kommt aus dem anderen wieder heraus.</p>"
+        },
+        "eRd5Gk7J7hPCqp11": {
+            "name": "Portalsaat",
+            "description": "<p>Du kannst diese Saat in den Boden stecken, um an der Stelle ein Portal wachsen zu lassen. Das Portal ist nach 24 Stunden einsatzbereit. Du kannst durch dieses Portal zu einem anderen Ort reisen, an dem du eine Portalsaat gepflanzt hast. Es kann zerstört werden, indem ihm magischer Schaden zugefügt wird.</p>"
+        },
+        "QGYPNBIufpBguwjC": {
+            "name": "Hochwertiges Bettzeug",
+            "description": "<p>Während einer Auszeit löschst du automatisch 1 Stress.</p>",
+            "actions": {
+                "Xe0zhVbSzZLgX1nC": {
+                    "name": "Ein Nickerchen machen"
+                }
+            }
+        },
+        "HE6Ka3DD2jdreiVO": {
+            "name": "Stachelschal",
+            "description": "<p>Wenn ein gegnerischer Charakter dich in unmittelbarer Distanz angreift, muss er einen erfolgreichen Reaktionswurf (12) schaffen oder 1 Trefferpunkt markieren.</p>",
+            "actions": {
+                "bOTGYms5yiburnW8": {
+                    "name": "Reaktionswurf"
+                }
+            }
+        },
+        "PAZL4sEq7UB5sLsA": {
+            "name": "Reliquiar der blinden Heiligen",
+            "description": "<p>Du erhältst einen Bonus von +1 auf deinen Hoffnungswürfel, wenn du den Todeszug „Alles auf eine Karte“ ausführst.</p>"
+        },
+        "qhzvGqgRLeTCAHGH": {
+            "name": "Ring der Wiederkehr",
+            "description": "<p>Wenn du deine Primärwaffe wirfst, während du diesen Ring trägst, erscheint die Waffe nach dem Angriff sofort wieder in deiner Hand.</p>"
+        },
+        "aUqRifqR5JXXa1dN": {
+            "name": "Ring des Widerstands",
+            "description": "<p>Einmal pro langer Rast kannst du diesen Ring nach einem erfolgreichen Angriff gegen dich aktivieren, um den Schaden zu halbieren.</p>",
+            "actions": {
+                "4swwe8SZeh2KyPtl": {
+                    "name": "Aktivieren"
+                }
+            },
+            "effects": {
+                "Sj7uGf560T7u4rlX": {
+                    "name": "Ring des Widerstands",
+                    "description": "<p>Einmal pro langer Rast kannst du diesen Ring nach einem erfolgreichen Angriff gegen dich aktivieren, um den Schaden zu halbieren.</p>"
+                }
+            }
+        },
+        "K1ysGnTpNyxPu5Au": {
+            "name": "Ring der Stille",
+            "description": "<p>Setze 1 Hoffnung ein, um diesen Ring zu aktivieren. Deine Schritte sind bis zu deiner nächsten Rast unhörbar.</p>",
+            "actions": {
+                "Y4mvuJ4tncrKhyjY": {
+                    "name": "Aktivieren",
+                    "description": "<p><strong>Setze 1 Hoffnung ein</strong>, um diesen Ring zu aktivieren. Deine Schritte sind bis zu deiner nächsten Rast unhörbar.</p>"
+                }
+            },
+            "effects": {
+                "9JSLRu7amQ4iuIO7": {
+                    "name": "Ring der Stille",
+                    "description": "<p>Deine Schritte sind bis zu deiner nächsten Rast unhörbar.</p>"
+                }
+            }
+        },
+        "kn71qCQY0DnjmQBJ": {
+            "name": "Ring der unumstößlichen Entschlossenheit",
+            "description": "<p>Einmal pro Spielsitzung kannst du, wenn die SL 1 Furcht einsetzt, 4 Hoffnung einsetzen, um die Wirkung der eingesetzten Furcht zu neutralisieren.</p>",
+            "actions": {
+                "R92d0DSVEwmqNJhM": {
+                    "name": "Benutzen"
+                }
+            }
+        },
+        "GK0z0U4xxxOgQPC3": {
+            "name": "Ringe des Bündnisses",
+            "description": "<p>Zwei Kreaturen können dieses Paar Ringe aus Roségold tragen. Einmal pro Spielsitzung kannst du einen Teamwurf mit der Person einleiten, die den anderen Ring trägt, ohne Hoffnung einzusetzen und ohne dass dies auf euer Limit für Teamwürfe pro Spielsitzung angerechnet wird.</p>",
+            "actions": {
+                "maCcwSIizfVArFmH": {
+                    "name": "Aktivieren"
+                }
+            }
+        },
+        "w7TqGqwJCyy5Wp6u": {
+            "name": "Ringe der Kameradschaft",
+            "description": "<p>Zwei Kreaturen können dieses Paar Holzringe tragen. Du kannst den Stress der Person, die den anderen Ring trägt, (mit ihrer Erlaubnis) markieren, als wäre es dein eigener.</p>"
+        },
+        "1A81VlHXrWPwtUF0": {
+            "name": "Ringe der Freundschaft",
+            "description": "<p>Zwei Kreaturen können dieses Paar Ringe in Form zusammengerollter Schlangen tragen. Du kannst die Hoffnung der Person, die den anderen Ring trägt, (mit ihrer Erlaubnis) einsetzen, als wäre es deine eigene.</p>"
+        },
+        "7xDQMVBapm45BrcP": {
+            "name": "Selbstknotendes Seil",
+            "description": "<p>Du kannst diesem Seil befehlen, sich selbst zu verknoten oder zu lösen.</p>"
+        },
+        "2ULPgNyqCrxea0v0": {
+            "name": "Scherbe der Erinnerung",
+            "description": "<p>Einmal pro langer Rast kannst du eine Domänenkarte aus deiner Reserve zurückrufen, indem du <strong>2 Hoffnung einsetzt</strong>, statt die Rückrufkosten der Karte zu bezahlen.</p>",
+            "actions": {
+                "YNRybKQC51muVHYH": {
+                    "name": "Benutzen"
+                }
+            }
+        },
+        "xwZiqqwNYUJMiWjZ": {
+            "name": "Silees Klappmesser",
+            "description": "<p>Diese 7,5 Zentimeter lange Klinge hat eine Schneide, die mühelos durch alles schneidet, außer durch den Griff, in dem sie verwahrt wird.</p>"
+        },
+        "edkNgwy4xghZreBa": {
+            "name": "Skelettschlüssel",
+            "description": "<p>Wenn du mit diesem Schlüssel eine verschlossene Tür zu öffnen versuchst, erhältst du einen Vorteil für den Wurf auf Geschick.</p>",
+            "actions": {
+                "lV6W9M1CX6N8jSpt": {
+                    "name": "Schlüssel benutzen"
+                }
+            }
+        },
+        "mYYeonjHFDgoUKAi": {
+            "name": "Zauberhut",
+            "description": "<p>Dieser kegelförmige blaue Hut ist mit silbernen Sternen übersät. Einmal pro Rast kannst du einen Zauber aus deiner Reserve wirken, dessen Rückrufkosten höchstens deinem Rang entsprechen. Dies funktioniert nicht bei Karten, die dauerhaft in der Reserve liegen.</p>",
+            "actions": {
+                "GqZbEhbCJOCok3Ph": {
+                    "name": "Benutzen"
+                }
+            }
+        },
+        "xxDDzhcODh98kcTC": {
+            "name": "Seelenzwillings-Stirnreife",
+            "description": "<p>Zwei Kreaturen können dieses Paar Stirnreife tragen. Du kannst 1 Hoffnung einsetzen, um mit der Person, die den anderen Stirnreif trägt, den Platz zu tauschen.</p>",
+            "actions": {
+                "2a8CN94tQarhPBO7": {
+                    "name": "Hoffnung einsetzen"
+                }
+            }
+        },
+        "LZrG6CFiSjpLA2F1": {
+            "name": "Sprechkugeln",
+            "description": "<p>Ein Paar Kugeln, die es zwei Personen ermöglichen, über beliebige Entfernungen zu kommunizieren.</p>"
+        },
+        "FfJISMzYATaPQPLc": {
+            "name": "Reliquie der Gewandtheit",
+            "description": "<p>Du erhältst einen Bonus von +1 auf deine Agilität. Du kannst nur eine Reliquie gleichzeitig bei dir haben.</p>",
+            "effects": {
+                "7lHIbMyCDonSxSZf": {
+                    "name": "Reliquie der Gewandtheit",
+                    "description": "<p>Du erhältst einen Bonus von +1 auf deine Agilität.</p>"
+                }
+            }
+        },
+        "nnj12RiFanq7s5zv": {
+            "name": "Schwebender Stab",
+            "description": "<p>Dieser flache Stab ist mit Runen beschriftet. Wenn du ihn aktivierst, verbleibt er sofort unverrückbar an der Stelle, an der er sich befindet. Bis er wieder deaktiviert wird, kann er nicht bewegt werden, unterliegt nicht den Gesetzen der Schwerkraft und verändert nicht seine Position.</p>"
+        },
+        "3t5jyhCi2hs6YJMg": {
+            "name": "Zeitliches Refugium",
+            "description": "<p>SC, die im Zeitlichen Refugium eine Rast einlegen, können einen zusätzlichen Auszeit-Zug wählen.</p>",
+            "effects": {
+                "K1ZreKqxSLXvANm5": {
+                    "name": "Zeitliches Refugium",
+                    "description": "<p>SC, die im Zeitlichen Refugium eine Rast einlegen, können einen zusätzlichen Auszeit-Zug wählen.</p>"
+                }
+            }
+        },
+        "hhdFEfPzAcTGL8QR": {
+            "name": "Diebeskompass",
+            "description": "<p>Dieser Kompass weist dir in Innenräumen den Weg zum nächsten Ausgang und im Freien den Weg zum nächsten Eingang.</p>"
+        },
+        "4qUp8YWnsgi7ws8Q": {
+            "name": "Zeithüter-Anhänger",
+            "description": "<p>Du kannst bei jeder Rast einen zusätzlichen Auszeit-Zug wählen.</p>",
+            "effects": {
+                "RaFL9RF6M2Oa1Mc0": {
+                    "name": "Zeithüter-Anhänger",
+                    "description": "<p>Du kannst bei jeder Rast einen zusätzlichen Auszeit-Zug wählen.</p>"
+                }
+            }
+        },
+        "rJN3uu8KSC3CELzw": {
+            "name": "Titanengürtel",
+            "description": "<p>Einmal pro Szene kannst du diesen Gürtel aktivieren, um für deinen nächsten Angriff einen Bonus von +1 auf deine Übung zu erhalten.</p>",
+            "actions": {
+                "bdJqnWHYKhzkQg7j": {
+                    "name": "Gürtel aktivieren"
+                }
+            },
+            "effects": {
+                "YQFUsFB2APojHKbh": {
+                    "name": "Aktiver Gürtel",
+                    "description": "<p>Bonus von +1 auf deine Übung für deinen nächsten Angriff.</p>"
+                }
+            }
+        },
+        "FXwxp9lScDnjA1Yl": {
+            "name": "Glocke der Reisenden",
+            "description": "<p>Einmal pro langer Rast kannst du diese Glocke läuten, um auf magische Weise für 1 Stunde den kürzesten sicheren Weg durch unwegsames Gelände zu öffnen.</p>",
+            "actions": {
+                "U3U0FAL95FouCQ8P": {
+                    "name": "Glocke läuten"
+                }
+            }
+        },
+        "LYiCqC7yYu60be4X": {
+            "name": "Zweigesichtige Ägidenbrosche",
+            "description": "<p>Einmal pro Rast kannst du [[/r 1d2]]{eine Münze werfen}. Bei Kopf wirst du immun gegen den nächsten physischen Schaden, den du erleidest. Bei Zahl wirst du immun gegen den nächsten magischen Schaden, den du erleidest.</p>",
+            "actions": {
+                "jO0d2urVgS7Sam8O": {
+                    "name": "Kopf"
+                },
+                "MFe6wYWZt1D95fIU": {
+                    "name": "Zahl"
+                }
+            },
+            "effects": {
+                "v4B2AXAw5ipJ3KG6": {
+                    "name": "Kopf",
+                    "description": "<p>Bei Kopf wirst du immun gegen den nächsten physischen Schaden, den du erleidest.</p>"
+                },
+                "pxrbpDOlTozFmTnr": {
+                    "name": "Zahl",
+                    "description": "<p>Bei Zahl wirst du immun gegen den nächsten magischen Schaden, den du erleidest.</p>"
+                }
+            }
+        },
+        "7yywua9TmQ4WP5WH": {
+            "name": "Mutstein",
+            "description": "<p>Du kannst diesen Stein an einer Rüstung befestigen, die kein Merkmal besitzt. Die Rüstung erlangt folgendes Merkmal.</p><p><strong>Widerstandsfähig</strong>: Bevor du dein letztes Rüstungsfeld markierst, würfle einen W6. Bei einer 6: Senke die Schwere des Schadens um eine Schwelle, ohne ein Rüstungsfeld zu markieren.</p>"
+        },
+        "MhCo8i0cRXzdnXbA": {
+            "name": "Rezept für Phiole mit Dunkelrauch",
+            "description": "<p>Als Auszeit-Zug kannst du 1 Stress markieren, um eine Phiole mit Dunkelrauch zu brauen.</p>"
+        },
+        "C2lZrVCqXZ09t7U5": {
+            "name": "Raumsprung-Anhänger",
+            "description": "<p>Einmal pro Rast kannst du 1 Stress markieren, um dich an einen Ort zu teleportieren, den du deutlich sehen kannst.</p>",
+            "actions": {
+                "B1xcdTjpaoK4TxI5": {
+                    "name": "Stress markieren"
+                }
+            }
+        },
+        "0e8FMOaUGOJHdalZ": {
+            "name": "Flüsterschritt-Fußkettchen",
+            "description": "<p>Dieses Fußkettchen macht deine Schritte unhörbar, solange du dich nicht schneller als in Schrittgeschwindigkeit bewegst.</p>"
+        },
+        "iZ89q3CsjITHcuVs": {
+            "name": "Wildreitsattel",
+            "description": "<p>Dieser Sattel verleiht jedem Tier, dem er angelegt wird, die Fähigkeit, die Befehle der Person zu verstehen, die es reitet.</p>"
+        },
+        "vgwamE2rjHL2BJ95": {
+            "name": "Aufziehspielzeug",
+            "description": "<p>Dieses kleine mechanische Gerät hat die Form eines Strixwolfwelpen und kann darauf programmiert werden, einfache Kunststücke vorzuführen.</p>"
+        },
+        "ARuv48PWUGJGBC4n": {
+            "name": "Gewebtes Netz",
+            "description": "<p>Mit einem Wurf auf Geschick kannst du dieses Netz dazu verwenden, eine kleine Kreatur einzufangen. Die gefangene Kreatur kann sich mit einem erfolgreichen Angriffswurf (16) befreien.</p>",
+            "actions": {
+                "yv0l43uUDB2gWFd1": {
+                    "name": "Werfen"
+                }
+            },
+            "effects": {
+                "KjAianGutrQuJNs3": {
+                    "name": "Gewebtes Netz"
+                },
+                "nY2UFMPZdoSUr6Ps": {
+                    "name": "Gewebtes Netz"
+                }
+            }
+        },
+        "SxfSavCJXnj7gSIm": {
+            "name": "Krug des Zephyrs",
+            "description": "<p>Du kannst diesen leeren Krug bei Unwetter öffnen, um den Sturm einzufangen und einen klaren Himmel zu hinterlassen. Der Sturm bleibt darin, bis er durch erneutes Öffnen des Krugs entfesselt wird.</p>"
+        }
+    }
+}
