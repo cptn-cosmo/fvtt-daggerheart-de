@@ -761,14 +761,14 @@
         },
         "iuqAzugTIf7Ipcmb": {
             "name": "Im Fluss",
-            "description": "<p>Du darfst <strong>1 Stress markieren</strong>, statt 1 Konzentration einzusetzen, um in eine andere Haltung zu wechseln. Zusätzlich darfst du <strong>1 Konzentration einsetzen</strong>, statt 1 Stress zu markieren, um einen Kombo-Schlag zu beginnen.</p>"
+            "description": "<p>Du darfst <strong>1 Stress markieren</strong>, statt 1 Fokus einzusetzen, um in eine andere Haltung zu wechseln. Zusätzlich darfst du <strong>1 Fokus einsetzen</strong>, statt 1 Stress zu markieren, um einen Kombo-Schlag zu beginnen.</p>"
         },
         "fMiu9xPbBVDizZEB": {
-            "name": "Konzentrationsstoß",
-            "description": "<p><strong>Setze 1 Konzentration ein</strong>, um einen Wurf auf Instinkt gegen ein gegnerisches Ziel innerhalb weiter Distanz durchzuführen. Bei einem Erfolg verursachst du <strong>W20+3</strong> magischen Schaden, abhängig von deiner Übung.</p>",
+            "name": "Fokusstoß",
+            "description": "<p><strong>Setze 1 Fokus ein</strong>, um einen Wurf auf Instinkt gegen ein gegnerisches Ziel innerhalb weiter Distanz durchzuführen. Bei einem Erfolg verursachst du <strong>W20+3</strong> magischen Schaden, abhängig von deiner Übung.</p>",
             "actions": {
                 "5L3mq00RlEDPC0oQ": {
-                    "name": "Konzentration einsetzen"
+                    "name": "Fokus einsetzen"
                 }
             }
         },
@@ -808,7 +808,7 @@
         },
         "aN9OhwIJXTCDc11u": {
             "name": "Ringend",
-            "description": "<p>Bei einem erfolgreichen Angriff in unmittelbarer Distanz darfst du <strong>1 Konzentration einsetzen</strong> oder <strong>1 Stress markieren</strong>, um das Ziel vorübergehend <em>Festzusetzen</em> oder es bis in kurze Distanz zu werfen.</p>",
+            "description": "<p>Bei einem erfolgreichen Angriff in unmittelbarer Distanz darfst du <strong>1 Fokus einsetzen</strong> oder <strong>1 Stress markieren</strong>, um das Ziel vorübergehend <em>Festzusetzen</em> oder es bis in kurze Distanz zu werfen.</p>",
             "actions": {
                 "K7VYEEaUWQN0hifO": {
                     "name": "Haltung einnehmen"
@@ -820,7 +820,7 @@
             "effects": {
                 "zmML95HUwWUM8RqY": {
                     "name": "Haltung: Ringend",
-                    "description": "<p>Bei einem erfolgreichen Angriff in unmittelbarer Distanz darfst du <strong>1 Konzentration einsetzen</strong> oder <strong>1 Stress markieren</strong>, um das Ziel vorübergehend <em>Festzusetzen</em> oder es bis in kurze Distanz zu werfen.</p>"
+                    "description": "<p>Bei einem erfolgreichen Angriff in unmittelbarer Distanz darfst du <strong>1 Fokus einsetzen</strong> oder <strong>1 Stress markieren</strong>, um das Ziel vorübergehend <em>Festzusetzen</em> oder es bis in kurze Distanz zu werfen.</p>"
                 },
                 "0aPQdN2Anbw7WLph": {
                     "name": "Gepackt"
@@ -870,19 +870,19 @@
         },
         "aJKTuq1Ja5o9lB16": {
             "name": "Geschärft",
-            "description": "<p><strong>Setze 1 Konzentration ein</strong>, bevor du einen Angriffswurf durchführst, um für diesen Angriff einen Bonus von +1 auf deine Übung zu erhalten.</p>",
+            "description": "<p><strong>Setze 1 Fokus ein</strong>, bevor du einen Angriffswurf durchführst, um für diesen Angriff einen Bonus von +1 auf deine Übung zu erhalten.</p>",
             "actions": {
                 "Xs4xgmFwibfOp6Ky": {
                     "name": "Haltung einnehmen"
                 },
                 "InclNwt5wzExUNUc": {
-                    "name": "Konzentration einsetzen"
+                    "name": "Fokus einsetzen"
                 }
             },
             "effects": {
                 "HkFjCOTppPwFhoDD": {
                     "name": "Haltung: Geschärft",
-                    "description": "<p><strong>Setze 1 Konzentration ein</strong>, bevor du einen Angriffswurf durchführst, um für diesen Angriff einen Bonus von +1 auf deine Übung zu erhalten.</p>"
+                    "description": "<p><strong>Setze 1 Fokus ein</strong>, bevor du einen Angriffswurf durchführst, um für diesen Angriff einen Bonus von +1 auf deine Übung zu erhalten.</p>"
                 },
                 "dyHrEgxlTrZPrV0p": {
                     "name": "Geschärft",
@@ -892,7 +892,7 @@
         },
         "ewgpPblJAcHCHPUO": {
             "name": "Belebend",
-            "description": "<p>Wirf bei einem erfolgreichen Angriff einen W4. Bei einem Ergebnis von 4 erhältst du 1 Konzentration.</p>",
+            "description": "<p>Wirf bei einem erfolgreichen Angriff einen W4. Bei einem Ergebnis von 4 erhältst du 1 Fokus.</p>",
             "actions": {
                 "1xtWty9JmQwHDr5p": {
                     "name": "Haltung einnehmen"
@@ -904,7 +904,7 @@
             "effects": {
                 "ZW4pQL4QoTFKL7Ry": {
                     "name": "Haltung: Belebend",
-                    "description": "<p>Wirf bei einem erfolgreichen Angriff einen W4. Bei einem Ergebnis von 4 erhältst du 1 Konzentration.</p>"
+                    "description": "<p>Wirf bei einem erfolgreichen Angriff einen W4. Bei einem Ergebnis von 4 erhältst du 1 Fokus.</p>"
                 }
             }
         },
@@ -951,10 +951,10 @@
         },
         "pv1hw4kJ1Q28xSiG": {
             "name": "Geschärfte Abwehr",
-            "description": "<p>Wenn du zum Ziel eines Angriffs wirst, darfst du <strong>1 Konzentration einsetzen</strong>, um bei diesem Angriff einen Bonus in Höhe deines Rangs auf Ausweichen zu erhalten.</p>",
+            "description": "<p>Wenn du zum Ziel eines Angriffs wirst, darfst du <strong>1 Fokus einsetzen</strong>, um bei diesem Angriff einen Bonus in Höhe deines Rangs auf Ausweichen zu erhalten.</p>",
             "actions": {
                 "QWp62rFUuDVqGqOe": {
-                    "name": "Konzentration einsetzen"
+                    "name": "Fokus einsetzen"
                 }
             },
             "effects": {
@@ -1276,7 +1276,7 @@
         },
         "bGXfEQV5TLujvgp7": {
             "name": "Schnell",
-            "description": "<p>Wenn du einen Angriff ausführst, darfst du 1 Konzentration einsetzen oder <strong>1 Stress markieren</strong>, um mit diesem Angriff eine weitere Kreatur innerhalb der Distanz anzugreifen.</p>",
+            "description": "<p>Wenn du einen Angriff ausführst, darfst du 1 Fokus einsetzen oder <strong>1 Stress markieren</strong>, um mit diesem Angriff eine weitere Kreatur innerhalb der Distanz anzugreifen.</p>",
             "actions": {
                 "PQCbbHf8YZVe6Xqr": {
                     "name": "Haltung einnehmen"
@@ -1285,7 +1285,7 @@
             "effects": {
                 "E3nMTwKEtVGuqaqS": {
                     "name": "Haltung: Schnell",
-                    "description": "<p>Wenn du einen Angriff ausführst, darfst du 1 Konzentration einsetzen oder <strong>1 Stress markieren</strong>, um mit diesem Angriff eine weitere Kreatur innerhalb der Distanz anzugreifen.</p>"
+                    "description": "<p>Wenn du einen Angriff ausführst, darfst du 1 Fokus einsetzen oder <strong>1 Stress markieren</strong>, um mit diesem Angriff eine weitere Kreatur innerhalb der Distanz anzugreifen.</p>"
                 }
             }
         },
@@ -1461,7 +1461,7 @@
         },
         "mfuYkv8RpcSh8SfG": {
             "name": "Stabil",
-            "description": "<p>Du darfst 1 Konzentration statt eines Rüstungsfelds einsetzen, um Schaden zu reduzieren.</p>",
+            "description": "<p>Du darfst 1 Fokus statt eines Rüstungsfelds einsetzen, um Schaden zu reduzieren.</p>",
             "actions": {
                 "txkpaqhmPRDGtFV2": {
                     "name": "Haltung einnehmen"
@@ -1470,7 +1470,7 @@
             "effects": {
                 "td74xw7ic4NbaYl0": {
                     "name": "Haltung: Stabil",
-                    "description": "<p>Du darfst 1 Konzentration statt eines Rüstungsfelds einsetzen, um Schaden zu reduzieren.</p>"
+                    "description": "<p>Du darfst 1 Fokus statt eines Rüstungsfelds einsetzen, um Schaden zu reduzieren.</p>"
                 }
             }
         },

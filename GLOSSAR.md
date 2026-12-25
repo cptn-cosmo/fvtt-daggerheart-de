@@ -199,7 +199,7 @@ Quelle dieser Datei: `glossary/*.tsv`, erzeugt mit `npm run glossary`.
 | Englisch | Deutsch |
 | --- | --- |
 | Dread | Grauen \* |
-| Focus (Ressource) | Konzentration \* |
+| Focus (Ressource) | Fokus \* |
 | Favor | Gunst \* |
 | Patron | Patron\*in \* |
 | Combo Die | Kombowürfel \* |
@@ -391,7 +391,7 @@ Quelle dieser Datei: `glossary/*.tsv`, erzeugt mit `npm run glossary`.
 | Not Done Yet | Noch nicht am Ende \* |
 | Stance Fighter | Haltungskampf \* |
 | Keen Defenses | Geschärfte Abwehr \* |
-| Focus Cannon | Konzentrationsstoß \* |
+| Focus Cannon | Fokusstoß \* |
 | Limit Breaker | Grenzen sprengen \* |
 | Flow State | Im Fluss \* |
 | Night's Glamour | Trugbild der Nacht \* |
@@ -1070,7 +1070,7 @@ Quelle dieser Datei: `glossary/*.tsv`, erzeugt mit `npm run glossary`.
 | Advanced Dualstaff | Meisterlicher Dualstab |
 | Advanced Enchanted Chakram | Meisterliches Verzaubertes Chakram \* |
 | Advanced Fighting Cloak | Meisterlicher Kampfumhang \* |
-| Advanced Focus Runes | Meisterliche Konzentrationsrunen \* |
+| Advanced Focus Runes | Meisterliche Fokusrunen \* |
 | Advanced Glowing Rings | Meisterliche Leuchtende Ringe |
 | Advanced Grappler | Meisterlicher Enterhaken |
 | Advanced Greatstaff | Meisterlicher Großstab |
@@ -1165,7 +1165,7 @@ Quelle dieser Datei: `glossary/*.tsv`, erzeugt mit `npm run glossary`.
 | Firestaff | Feuerstab |
 | Flickerfly Blade | Libellenschwert |
 | Floating Bladeshards | Schwebende Klingen |
-| Focus Runes | Konzentrationsrunen \* |
+| Focus Runes | Fokusrunen \* |
 | Fury Gem | Juwel des Zorns \* |
 | Fusion Gloves | Verschmelzungshandschuhe |
 | Ghostblade | Geisterklinge |
@@ -1204,7 +1204,7 @@ Quelle dieser Datei: `glossary/*.tsv`, erzeugt mit `npm run glossary`.
 | Improved Dualstaff | Verbesserter Dualstab |
 | Improved Enchanted Chakram | Verbessertes Verzaubertes Chakram \* |
 | Improved Fighting Cloak | Verbesserter Kampfumhang \* |
-| Improved Focus Runes | Verbesserte Konzentrationsrunen \* |
+| Improved Focus Runes | Verbesserte Fokusrunen \* |
 | Improved Glowing Rings | Verbesserte Leuchtende Ringe |
 | Improved Grappler | Verbesserter Enterhaken |
 | Improved Greatstaff | Verbesserter Großstab |
@@ -1265,7 +1265,7 @@ Quelle dieser Datei: `glossary/*.tsv`, erzeugt mit `npm run glossary`.
 | Legendary Dualstaff | Legendärer Dualstab |
 | Legendary Enchanted Chakram | Legendäres Verzaubertes Chakram \* |
 | Legendary Fighting Cloak | Legendärer Kampfumhang \* |
-| Legendary Focus Runes | Legendäre Konzentrationsrunen \* |
+| Legendary Focus Runes | Legendäre Fokusrunen \* |
 | Legendary Glowing Rings | Legendäre Leuchtende Ringe |
 | Legendary Grappler | Legendärer Enterhaken |
 | Legendary Greatstaff | Legendärer Großstab |
