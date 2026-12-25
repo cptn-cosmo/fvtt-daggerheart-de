@@ -33,7 +33,6 @@ Bereits in der Welt vorhandene Akteure und Gegenstände bleiben unverändert. Er
 | `translations/overrides.json` | Ausnahmen für einzelne Felder |
 | `compendium/` | Erzeugte Babele-Dateien, nicht von Hand ändern |
 | `glossary/`, [GLOSSAR.md](GLOSSAR.md) | Wörterbuch der Regelbegriffe und Namen |
-| `SRC/` | Lokale Quell-PDFs, von Git ausgeschlossen |
 
 ## Übersetzung ändern
 
